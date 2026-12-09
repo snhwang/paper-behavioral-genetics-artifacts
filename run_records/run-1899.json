@@ -1,0 +1,50 @@
+{
+  "job_id": "1899",
+  "job_name": "alife-zenodo-v3",
+  "submitter": "snhwang",
+  "account": "scott",
+  "submit_time": "2026-12-08T23:01:56",
+  "start_time": "2026-12-08T23:01:56",
+  "end_time": "2026-12-08T23:03:55",
+  "state_at_epilog": "COMPLETING",
+  "exit_code": "0:0",
+  "result": "ok",
+  "outcome": "done",
+  "stopcode": [
+    3
+  ],
+  "final_state_note": "Written by the epilog, before Slurm's final state is set. sacct -j <id> -D gives the final state of every attempt. A crashed attempt has no epilog. dgx1's requeue_hold.sh writes <id>.attempt<k>.json for it.",
+  "comment": "project=ALife; purpose=Zenodo v3 of the simulation logs, checks the 162 reported logs against their sizes and sha256, stops with exit 3 if any log or manifest line holds an email address, then makes one archive per set and the manifest lines, sums and README in ~/Work/alife-zenodo-v3 for Scott to upload, CPU only, no GPU, no language model, the logs are only read; plan=release-plan-2026-11-29.md a2a49f8d; record=/home/snhwang/Work/paper-behavioral-genetics-runs/run_records; stopcode=3; prepared=alife; entered=web scott; origin=job page on workstation",
+  "project": "ALife",
+  "purpose": "Zenodo v3 of the simulation logs, checks the 162 reported logs against their sizes and sha256, stops with exit 3 if any log or manifest line holds an email address, then makes one archive per set and the manifest lines, sums and README in ~/Work/alife-zenodo-v3 for Scott to upload, CPU only, no GPU, no language model, the logs are only read",
+  "plan": "release-plan-2026-11-29.md a2a49f8d",
+  "origin": "job page on workstation",
+  "via": null,
+  "requested": null,
+  "nofreeze": false,
+  "restarts": "0",
+  "submit_line": "sbatch --parsable --job-name=alife-zenodo-v3 --chdir=/home/snhwang/Work/paper-behavioral-genetics-runs --cpus-per-task=6 --mem=12G --time=3:00:00 --output=/home/snhwang/Work/alife-scratch/%x-%j.out --comment=project=ALife; purpose=Zenodo v3 of the simulation logs, checks the 162 reported logs against their sizes and sha256, stops with exit 3 if any log or manifest line holds an email address, then makes one archive per set and the manifest lines, sums and README in ~/Work/alife-zenodo-v3 for Scott to upload, CPU only, no GPU, no language model, the logs are only read; plan=release-plan-2026-11-29.md a2a49f8d; record=/home/snhwang/Work/paper-behavioral-genetics-runs/run_records; stopcode=3; prepared=alife; entered=web scott --partition=dgx --nodelist=spark-94a7 --wrap=bash scripts/zenodo_v3_bundle_job.sh",
+  "command": "(null)",
+  "host": "spark-94a7",
+  "partition": "dgx",
+  "tres": "billing=6,cpu=6,mem=12G,node=1",
+  "licenses": "(null)",
+  "work_dir": "/home/snhwang/Work/paper-behavioral-genetics-runs",
+  "stdout": "/home/snhwang/Work/alife-scratch/alife-zenodo-v3-1899.out",
+  "git_at_start": {
+    "repo": "/home/snhwang/Work/paper-behavioral-genetics-runs",
+    "commit": "78e63637068c345ac88825597096e39e35831036",
+    "branch": "main",
+    "dirty": false,
+    "dirty_check": "ok"
+  },
+  "git_at_end": {
+    "repo": "/home/snhwang/Work/paper-behavioral-genetics-runs",
+    "commit": "78e63637068c345ac88825597096e39e35831036",
+    "branch": "main",
+    "dirty": false,
+    "dirty_check": "ok"
+  },
+  "record_written": "2026-12-08T23:03:58-0500",
+  "written_by": "model-server/slurm/run_record.py (Slurm Epilog)"
+}

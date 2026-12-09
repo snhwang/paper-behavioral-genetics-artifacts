@@ -1,0 +1,22 @@
+{
+ "strengths": {
+  "hungry foraging find food eat": 0.795,
+  "survive starvation endurance resilience": 0.7066,
+  "hide conceal stealth avoid detection": 0.8208,
+  "fight aggression territorial combat": 0.8012,
+  "mate reproduce offspring eager breed": 0.556
+ },
+ "stats": {
+  "speed": 0.5683,
+  "damage": 0.4453,
+  "defense": 0.6476,
+  "attractiveness": 0.6651,
+  "breed_drive": 0.8663,
+  "food_finding": 0.599,
+  "climate_resist": 0.6199,
+  "aggression": 0.7036,
+  "sociability": 0.5949,
+  "exploration_drive": 0.5128
+ },
+ "speed_base": 1.4087
+}

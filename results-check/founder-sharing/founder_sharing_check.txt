@@ -1,0 +1,14 @@
+# Founder sharing check, 7 Dec 2026. Why: the manuscript said arms with the same seed share founders (ALife design/DECISIONS.md).
+# Script scripts/founder_sharing_check.py, sha256 prefix 84e291f19c1f, run by the alife session over ssh on dgx1, reading the logs only:
+#   python3 -I founder_sharing_check.py behavioral-genetics-logs-final behavioral-genetics-logs-h3-all
+Second campaign (first set), seeds 1 to 6
+  seed 1: std-hap = fixed-hap True, std-hap = std-dip False, std-hap = H3 conserve-pred True, founders 30
+  seed 2: std-hap = fixed-hap True, std-hap = std-dip False, std-hap = H3 conserve-pred True, founders 30
+  seed 3: std-hap = fixed-hap True, std-hap = std-dip False, std-hap = H3 conserve-pred True, founders 30
+  seed 4: std-hap = fixed-hap True, std-hap = std-dip False, std-hap = H3 conserve-pred True, founders 30
+  seed 5: std-hap = fixed-hap True, std-hap = std-dip False, std-hap = H3 conserve-pred True, founders 30
+  seed 6: std-hap = fixed-hap True, std-hap = std-dip False, std-hap = H3 conserve-pred True, founders 30
+H3, four cells, seeds 1 to 30
+  seeds whose four cells differ in founder genotypes: []
+exit=0
+2026-12-07T10:16:12-05:00

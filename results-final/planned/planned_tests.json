@@ -1,0 +1,556 @@
+{
+  "plan": "d641daad141b8d3354cd8b670556ae18d17a3215b902c6fc4da4ce42e2195d0a",
+  "family": 16,
+  "alpha": 0.05,
+  "tests": {
+    "A1 behavior flee": {
+      "estimate": 0.10837447352338925,
+      "ci95": [
+        -0.17580209486007092,
+        0.3925510419068494
+      ],
+      "df": 6.392705913887653,
+      "p": 0.3912379793348108,
+      "n": [
+        6,
+        6
+      ],
+      "prediction": "above 0",
+      "test": "Welch, situation haploid minus situation diploid, raw slope",
+      "p_holm": 1.0,
+      "reading": "not shown",
+      "leave_one_seed_out": {
+        "1": 0.10445189609398287,
+        "2": 0.07422022202235767,
+        "3": 0.07637171860171699,
+        "4": 0.20666131740792437,
+        "5": 0.07813090172585024,
+        "6": 0.11041078528850301
+      },
+      "fragile": false,
+      "sign_flips_without_seed": []
+    },
+    "A1 behavior rally": {
+      "estimate": 0.3122592089177467,
+      "ci95": [
+        0.12469092172912283,
+        0.4998274961063706
+      ],
+      "df": 5.415966030063625,
+      "p": 0.007257319603361369,
+      "n": [
+        6,
+        6
+      ],
+      "prediction": "above 0",
+      "test": "Welch, situation haploid minus situation diploid, raw slope",
+      "p_holm": 0.08441209550560405,
+      "reading": "not shown",
+      "leave_one_seed_out": {
+        "1": 0.3509385387328646,
+        "2": 0.24598311543521245,
+        "3": 0.3090995572324424,
+        "4": 0.34299582118899963,
+        "5": 0.33122827475046324,
+        "6": 0.2933099461664981
+      },
+      "fragile": false,
+      "sign_flips_without_seed": []
+    },
+    "A1 behavior freeze": {
+      "estimate": 0.3049259505532713,
+      "ci95": [
+        0.09755600496969641,
+        0.5122958961368462
+      ],
+      "df": 6.2233595353604505,
+      "p": 0.011121342575739396,
+      "n": [
+        6,
+        6
+      ],
+      "prediction": "above 0",
+      "test": "Welch, situation haploid minus situation diploid, raw slope",
+      "p_holm": 0.10009208318165456,
+      "reading": "not shown",
+      "leave_one_seed_out": {
+        "1": 0.3132996480633473,
+        "2": 0.25889415705564967,
+        "3": 0.33848619556677484,
+        "4": 0.3176564095337241,
+        "5": 0.31950137396052625,
+        "6": 0.2817179191396052
+      },
+      "fragile": false,
+      "sign_flips_without_seed": []
+    },
+    "A1 assay flee": {
+      "estimate": 0.15925868219253858,
+      "ci95": [
+        9.474241731469157e-05,
+        0.3184226219677625
+      ],
+      "df": 6.6744962991613805,
+      "p": 0.04989795958395471,
+      "n": [
+        6,
+        6
+      ],
+      "prediction": "above 0",
+      "test": "Welch, situation haploid minus situation diploid, raw slope",
+      "p_holm": 0.34928571708768297,
+      "reading": "not shown",
+      "leave_one_seed_out": {
+        "1": 0.15179777893109814,
+        "2": 0.1493802135106309,
+        "3": 0.14636750163911516,
+        "4": 0.21966435555174646,
+        "5": 0.1280956974632862,
+        "6": 0.16024654605935484
+      },
+      "fragile": false,
+      "sign_flips_without_seed": []
+    },
+    "A1 assay rally": {
+      "estimate": 0.27427055093479324,
+      "ci95": [
+        0.15359449261217684,
+        0.39494660925740965
+      ],
+      "df": 5.27521286461478,
+      "p": 0.0018650228432218522,
+      "n": [
+        6,
+        6
+      ],
+      "prediction": "above 0",
+      "test": "Welch, situation haploid minus situation diploid, raw slope",
+      "p_holm": 0.027975342648327784,
+      "reading": "supported",
+      "leave_one_seed_out": {
+        "1": 0.2995486391305192,
+        "2": 0.24493827886852582,
+        "3": 0.2713610563030858,
+        "4": 0.29730105227849246,
+        "5": 0.28009464604807355,
+        "6": 0.2523796329800624
+      },
+      "fragile": false,
+      "sign_flips_without_seed": []
+    },
+    "A1 assay freeze": {
+      "estimate": 0.30470070045888265,
+      "ci95": [
+        0.12577067759704444,
+        0.4836307233207209
+      ],
+      "df": 5.3954337458602835,
+      "p": 0.0066080624952963435,
+      "n": [
+        6,
+        6
+      ],
+      "prediction": "above 0",
+      "test": "Welch, situation haploid minus situation diploid, raw slope",
+      "p_holm": 0.08441209550560405,
+      "reading": "not shown",
+      "leave_one_seed_out": {
+        "1": 0.3097577113794511,
+        "2": 0.2594067166109707,
+        "3": 0.34537543077950195,
+        "4": 0.3149191320411511,
+        "5": 0.3048894652815449,
+        "6": 0.29385574666067593
+      },
+      "fragile": false,
+      "sign_flips_without_seed": []
+    },
+    "A3 flee conserve": {
+      "estimate": 0.3321211618019608,
+      "ci95": [
+        0.11740510891333658,
+        0.546837214690585
+      ],
+      "df": 9.449247544939052,
+      "p": 0.006509108190256299,
+      "n": [
+        6,
+        6
+      ],
+      "prediction": "above 0",
+      "test": "Welch, predator minus no predator, real-minus-shadow slope",
+      "p_holm": 0.08441209550560405,
+      "reading": "not shown",
+      "leave_one_seed_out": {
+        "1": 0.380116195674155,
+        "2": 0.3717596482785954,
+        "3": 0.32799892023472216,
+        "4": 0.3689030828320002,
+        "5": 0.25807560383714656,
+        "6": 0.28587351995514554
+      },
+      "fragile": false,
+      "sign_flips_without_seed": []
+    },
+    "A3 rally conserve": {
+      "estimate": -0.28895105530660686,
+      "ci95": [
+        -0.47652213671225807,
+        -0.10137997390095568
+      ],
+      "df": 9.813113061175674,
+      "p": 0.006493238115815696,
+      "n": [
+        6,
+        6
+      ],
+      "prediction": "below 0",
+      "test": "Welch, predator minus no predator, real-minus-shadow slope",
+      "p_holm": 0.08441209550560405,
+      "reading": "not shown",
+      "leave_one_seed_out": {
+        "1": -0.24701529132635977,
+        "2": -0.2977685200981864,
+        "3": -0.2709242580331123,
+        "4": -0.33712202727790225,
+        "5": -0.2665136314427041,
+        "6": -0.3143626036613764
+      },
+      "fragile": false,
+      "sign_flips_without_seed": []
+    },
+    "A3 freeze conserve": {
+      "estimate": -0.06803112274402959,
+      "ci95": [
+        -0.3277083922330676,
+        0.19164614674500843
+      ],
+      "df": 5.29578990894022,
+      "p": 0.5355185980347371,
+      "n": [
+        6,
+        6
+      ],
+      "prediction": "none",
+      "test": "Welch, predator minus no predator, real-minus-shadow slope",
+      "p_holm": 1.0,
+      "reading": "not shown",
+      "leave_one_seed_out": {
+        "1": -0.14981999143891933,
+        "2": -0.08818831480955683,
+        "3": -0.03245180802532846,
+        "4": -0.05790637952696236,
+        "5": -0.04618663288624483,
+        "6": -0.033633609777165646
+      },
+      "fragile": false,
+      "sign_flips_without_seed": []
+    },
+    "A3 flee interpret": {
+      "estimate": 0.16222503661239995,
+      "ci95": [
+        -0.09657955108136335,
+        0.42102962430616325
+      ],
+      "df": 9.197793994342545,
+      "p": 0.19049271948054974,
+      "n": [
+        6,
+        6
+      ],
+      "prediction": "above 0",
+      "test": "Welch, predator minus no predator, real-minus-shadow slope",
+      "p_holm": 0.761970877922199,
+      "reading": "not shown",
+      "leave_one_seed_out": {
+        "1": 0.2410608899675956,
+        "2": 0.16086319829192133,
+        "3": 0.09732512224175215,
+        "4": 0.13427541318081038,
+        "5": 0.21702260462518405,
+        "6": 0.12280299136713622
+      },
+      "fragile": false,
+      "sign_flips_without_seed": []
+    },
+    "A3 rally interpret": {
+      "estimate": -0.052538257204313876,
+      "ci95": [
+        -0.2359342306849765,
+        0.13085771627634873
+      ],
+      "df": 8.343411828796189,
+      "p": 0.5295522901126892,
+      "n": [
+        6,
+        6
+      ],
+      "prediction": "below 0",
+      "test": "Welch, predator minus no predator, real-minus-shadow slope",
+      "p_holm": 1.0,
+      "reading": "not shown",
+      "leave_one_seed_out": {
+        "1": -0.13743784454048727,
+        "2": -0.06864537033114017,
+        "3": -0.01880275645612886,
+        "4": -0.06457558471077758,
+        "5": -0.008011202933812772,
+        "6": -0.017756784253536606
+      },
+      "fragile": false,
+      "sign_flips_without_seed": []
+    },
+    "A3 freeze interpret": {
+      "estimate": -0.13447166787373782,
+      "ci95": [
+        -0.30726702889801677,
+        0.03832369315054113
+      ],
+      "df": 9.203988143853605,
+      "p": 0.11249276033053603,
+      "n": [
+        6,
+        6
+      ],
+      "prediction": "none",
+      "test": "Welch, predator minus no predator, real-minus-shadow slope",
+      "p_holm": 0.5624638016526802,
+      "reading": "not shown",
+      "leave_one_seed_out": {
+        "1": -0.14381399151729266,
+        "2": -0.14201882886689113,
+        "3": -0.1046370659837608,
+        "4": -0.11270105983217507,
+        "5": -0.16079795629429114,
+        "6": -0.14286110474801605
+      },
+      "fragile": false,
+      "sign_flips_without_seed": []
+    },
+    "A5 lost": {
+      "estimate": -0.04715057813362056,
+      "ci95": [
+        -0.08366152875088546,
+        -0.010639627516355651
+      ],
+      "df": 11,
+      "p": 0.01601375853979326,
+      "n": 12,
+      "prediction": "below 0",
+      "test": "paired t, real minus shadow, persist_lost, interpret H3 runs",
+      "p_holm": 0.1281100683183461,
+      "reading": "not shown",
+      "leave_one_seed_out": {
+        "1": -0.046838067965087306,
+        "2": -0.060253769958716695,
+        "3": -0.04765941433955377,
+        "4": -0.03639832010174967,
+        "5": -0.042341105126947644,
+        "6": -0.04941279130966828
+      },
+      "fragile": false,
+      "sign_flips_without_seed": [],
+      "note": "the kept-marker control is not supported, so this can't be read as selection on function"
+    },
+    "A5 gained": {
+      "estimate": -0.04692824806544369,
+      "ci95": [
+        -0.0752839293809394,
+        -0.018572566749947977
+      ],
+      "df": 11,
+      "p": 0.0038704586299737553,
+      "n": 12,
+      "prediction": "below 0",
+      "test": "paired t, real minus shadow, persist_gained, interpret H3 runs",
+      "p_holm": 0.054186420819632576,
+      "reading": "not shown",
+      "leave_one_seed_out": {
+        "1": -0.04278518202146524,
+        "2": -0.0517517476225414,
+        "3": -0.0448659487049687,
+        "4": -0.05021783544000458,
+        "5": -0.052440348258764535,
+        "6": -0.039508426344917726
+      },
+      "fragile": false,
+      "sign_flips_without_seed": [],
+      "note": "the kept-marker control is not supported, so this can't be read as selection on function"
+    },
+    "A5 kept": {
+      "estimate": -0.04482930770678265,
+      "ci95": [
+        -0.0954805284245406,
+        0.005821913010975302
+      ],
+      "df": 11,
+      "p": 0.07738054106169483,
+      "n": 12,
+      "prediction": "zero",
+      "test": "paired t, real minus shadow, persist_kept, interpret H3 runs",
+      "p_holm": 0.46428324637016893,
+      "reading": "not shown",
+      "leave_one_seed_out": {
+        "1": -0.03801836752908822,
+        "2": -0.052318122112137,
+        "3": -0.03767914229585683,
+        "4": -0.040464962276352934,
+        "5": -0.042846908792998,
+        "6": -0.05764834323426293
+      },
+      "fragile": false,
+      "sign_flips_without_seed": []
+    },
+    "A5 distance": {
+      "estimate": -0.0321729912912102,
+      "ci95": [
+        -0.04405655669221161,
+        -0.02028942589020879
+      ],
+      "df": 11,
+      "p": 9.470754413999715e-05,
+      "n": 12,
+      "prediction": "below 0",
+      "test": "paired t, real minus shadow, distance_change, interpret H3 runs",
+      "p_holm": 0.0015153207062399544,
+      "reading": "supported",
+      "leave_one_seed_out": {
+        "1": -0.02950363013556656,
+        "2": -0.03641391449143168,
+        "3": -0.03258628677288177,
+        "4": -0.03305587648582406,
+        "5": -0.032496348642886544,
+        "6": -0.02898189121867061
+      },
+      "fragile": false,
+      "sign_flips_without_seed": []
+    }
+  },
+  "A2": {
+    "std-hap": {
+      "runs": 6,
+      "more than one locus": {
+        "breeding": {
+          "n": 6,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "no choice": true
+        },
+        "danger": {
+          "n": 6,
+          "mean": 0.014331791978651818,
+          "ci95": [
+            0.0012568728469161978,
+            0.027406711110387436
+          ],
+          "no choice": true
+        },
+        "general": {
+          "n": 6,
+          "mean": 0.1560940489351875,
+          "ci95": [
+            0.018270834970720295,
+            0.2939172628996547
+          ],
+          "no choice": false
+        },
+        "hunger": {
+          "n": 6,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "no choice": true
+        },
+        "weather": {
+          "n": 6,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "no choice": true
+        }
+      },
+      "danger predator-defense share": {
+        "n": 6,
+        "mean": 0.9844755899872593,
+        "ci95": [
+          0.9709768805019052,
+          0.9979742994726133
+        ],
+        "single gene": true
+      },
+      "H2 null attributable to the configuration": true
+    },
+    "fixed-hap": {
+      "runs": 6,
+      "more than one locus": {
+        "breeding": {
+          "n": 6,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "no choice": true
+        },
+        "danger": {
+          "n": 6,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "no choice": true
+        },
+        "enraged": {
+          "n": 1,
+          "mean": 0.0,
+          "no choice": false
+        },
+        "general": {
+          "n": 6,
+          "mean": 0.088873670998825,
+          "ci95": [
+            0.04306163790749101,
+            0.13468570409015898
+          ],
+          "no choice": false
+        },
+        "hunger": {
+          "n": 6,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "no choice": true
+        },
+        "weather": {
+          "n": 6,
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "no choice": true
+        }
+      },
+      "danger predator-defense share": {
+        "n": 6,
+        "mean": 0.9965982950980784,
+        "ci95": [
+          0.9929950858439229,
+          1.0002015043522339
+        ],
+        "single gene": true
+      },
+      "H2 null attributable to the configuration": true
+    }
+  }
+}

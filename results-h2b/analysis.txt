@@ -1,0 +1,58 @@
+Slurm job 1862, plan 2bd53a97
+runs repo 2c8feba Job 1816 ended: H2 in configuration B, 24 runs, record and manifest
+started 2026-12-08T08:08:44-05:00
+=== 1. The known answer: the first set's H2 logs
+== /home/snhwang/Work/alife-venv/bin/python scripts/h2b_analysis.py --known-answer --logs /home/snhwang/Work/behavioral-genetics-logs-final --out results-h2b/known-answer started 2026-12-08T08:08:44-05:00
+  h12-std-hap-s1: epoch V 0.1818, within 0.0101
+  h12-fixed-hap-s1: epoch V 0.1563, within 0.0000
+  h12-std-hap-s2: epoch V 0.2623, within 0.0112
+  h12-fixed-hap-s2: epoch V 0.1853, within 0.0045
+  h12-std-hap-s3: epoch V 0.2098, within 0.0022
+  h12-fixed-hap-s3: epoch V 0.2411, within 0.0016
+  h12-std-hap-s4: epoch V 0.1790, within 0.0026
+  h12-fixed-hap-s4: epoch V 0.1630, within 0.0010
+  h12-std-hap-s5: epoch V 0.1815, within 0.0178
+  h12-fixed-hap-s5: epoch V 0.1985, within 0.0026
+  h12-std-hap-s6: epoch V 0.1775, within 0.0045
+  h12-fixed-hap-s6: epoch V 0.1724, within 0.0039
+H2 epoch effect: +0.0126 [-0.0289, +0.0540] p=0.515 Holm p=0.515: not shown
+H2 within a creature: +0.0058 [-0.0006, +0.0122] p=0.0677 Holm p=0.135: not shown
+A2 std-hap: more than one locus danger 0.014, hunger 0.000, weather 0.000, breeding 0.000, general 0.156; predator-defense share 0.984
+A2 fixed-hap: more than one locus danger 0.000, hunger 0.000, weather 0.000, breeding 0.000, general 0.089; predator-defense share 0.997
+A2 choice in the runs (lower bound above 5%, expression by situation): {'danger': False, 'hunger': False, 'weather': False, 'breeding': False, 'general': False}
+known answer: every per-run value matches results-final/h12
+== finished 2026-12-08T08:08:56-05:00
+=== 2. Sameness, then H2 and A2 in configuration B, seeds 31 to 42
+== /home/snhwang/Work/alife-venv/bin/python scripts/h2b_analysis.py --first /home/snhwang/Work/behavioral-genetics-logs-final --logs /home/snhwang/Work/behavioral-genetics-logs-h2b --seeds 31-42 --out results-h2b started 2026-12-08T08:08:56-05:00
+sameness: all 24 logs match the first set's in every field but the seed, the founder file and its physiology. Physiology {'same_in_all_B_logs': True, 'max_abs_diff_from_check': 0.0}
+  h12-std-hap-s31: epoch V 0.1927, within 0.0605
+  h12-fixed-hap-s31: epoch V 0.1623, within 0.0026
+  h12-std-hap-s32: epoch V 0.1685, within 0.0680
+  h12-fixed-hap-s32: epoch V 0.1720, within 0.0000
+  h12-std-hap-s33: epoch V 0.1879, within 0.0240
+  h12-fixed-hap-s33: epoch V 0.1821, within 0.0014
+  h12-std-hap-s34: epoch V 0.2152, within 0.0541
+  h12-fixed-hap-s34: epoch V 0.1573, within 0.0054
+  h12-std-hap-s35: epoch V 0.2168, within 0.0238
+  h12-fixed-hap-s35: epoch V 0.1829, within 0.0015
+  h12-std-hap-s36: epoch V 0.1929, within 0.0368
+  h12-fixed-hap-s36: epoch V 0.1823, within 0.0000
+  h12-std-hap-s37: epoch V 0.1940, within 0.0513
+  h12-fixed-hap-s37: epoch V 0.2016, within 0.0000
+  h12-std-hap-s38: epoch V 0.1599, within 0.0565
+  h12-fixed-hap-s38: epoch V 0.1952, within 0.0013
+  h12-std-hap-s39: epoch V 0.2002, within 0.0620
+  h12-fixed-hap-s39: epoch V 0.1972, within 0.0026
+  h12-std-hap-s40: epoch V 0.1831, within 0.0572
+  h12-fixed-hap-s40: epoch V 0.1800, within 0.0024
+  h12-std-hap-s41: epoch V 0.1471, within 0.0546
+  h12-fixed-hap-s41: epoch V 0.1651, within 0.0011
+  h12-std-hap-s42: epoch V 0.1811, within 0.0492
+  h12-fixed-hap-s42: epoch V 0.2044, within 0.0000
+H2 epoch effect: +0.0047 [-0.0108, +0.0203] p=0.533 Holm p=0.533: not shown
+H2 within a creature: +0.0483 [+0.0392, +0.0574] p=1.28e-07 Holm p=2.55e-07: supported
+A2 std-hap: more than one locus danger 0.172, hunger 0.199, weather 0.000, breeding 0.000, general 0.115; predator-defense share 0.558
+A2 fixed-hap: more than one locus danger 0.001, hunger 0.007, weather 0.000, breeding 0.000, general 0.086; predator-defense share 0.777
+A2 choice in the runs (lower bound above 5%, expression by situation): {'danger': True, 'hunger': True, 'weather': False, 'breeding': False, 'general': True}
+== finished 2026-12-08T08:09:37-05:00
+finished 2026-12-08T08:09:37-05:00

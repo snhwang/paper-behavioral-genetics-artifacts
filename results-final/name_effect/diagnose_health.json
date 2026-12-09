@@ -1,0 +1,1829 @@
+{
+ "full_health": 100.0,
+ "table": {
+  "age": {
+   "both": 318,
+   "only_full": 0,
+   "only_zero": 0,
+   "neither": 6
+  },
+  "fight": {
+   "both": 300,
+   "only_full": 0,
+   "only_zero": 0,
+   "neither": 2
+  },
+  "predator": {
+   "both": 220,
+   "only_full": 0,
+   "only_zero": 1,
+   "neither": 8
+  },
+  "starvation": {
+   "both": 128,
+   "only_full": 0,
+   "only_zero": 0,
+   "neither": 5
+  },
+  "weather": {
+   "both": 270,
+   "only_full": 0,
+   "only_zero": 0,
+   "neither": 2
+  }
+ },
+ "total": {
+  "both": 1236,
+  "only_full": 0,
+  "only_zero": 1,
+  "neither": 23
+ },
+ "founders_not_matching_both": [
+  {
+   "run": "h12-std-dip-s2",
+   "name": "Nest",
+   "tick": 524,
+   "cause": "fight",
+   "matches": "neither",
+   "differs_between_healths": [],
+   "logged": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!rally]"
+    ],
+    "cold": [
+     "[!challenge(nearest)]"
+    ],
+    "storm": [
+     "[!challenge(nearest)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": [
+     "[!challenge(nearest)]"
+    ]
+   },
+   "at_full": {
+    "predator_near": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "predator_far": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "cold": [
+     "[!challenge(nearest)]"
+    ],
+    "storm": [
+     "[!challenge(nearest)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": [
+     "[!challenge(nearest)]"
+    ]
+   },
+   "at_zero": {
+    "predator_near": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "predator_far": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "cold": [
+     "[!challenge(nearest)]"
+    ],
+    "storm": [
+     "[!challenge(nearest)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": [
+     "[!challenge(nearest)]"
+    ]
+   }
+  },
+  {
+   "run": "h12-std-dip-s2",
+   "name": "Ruse",
+   "tick": 3169,
+   "cause": "age",
+   "matches": "neither",
+   "differs_between_healths": [],
+   "logged": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!rally]"
+    ],
+    "cold": [
+     "[!approach(item=tree)]"
+    ],
+    "storm": [
+     "[!approach(item=tree)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]",
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": []
+   },
+   "at_full": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "cold": [
+     "[!approach(item=tree)]"
+    ],
+    "storm": [
+     "[!approach(item=tree)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]",
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": []
+   },
+   "at_zero": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "cold": [
+     "[!approach(item=tree)]"
+    ],
+    "storm": [
+     "[!approach(item=tree)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]",
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": []
+   }
+  },
+  {
+   "run": "h12-std-dip-s3",
+   "name": "Still",
+   "tick": 44,
+   "cause": "fight",
+   "matches": "neither",
+   "differs_between_healths": [
+    "predator_far"
+   ],
+   "logged": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!rally]"
+    ],
+    "cold": [
+     "[!challenge(nearest)]"
+    ],
+    "storm": [
+     "[!challenge(nearest)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]",
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(high)]"
+    ],
+    "idle": [
+     "[!challenge(nearest)]"
+    ]
+   },
+   "at_full": {
+    "predator_near": [
+     "[!hide]",
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!hide]",
+     "[!rally]"
+    ],
+    "cold": [
+     "[!challenge(nearest)]"
+    ],
+    "storm": [
+     "[!challenge(nearest)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]",
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(high)]"
+    ],
+    "idle": [
+     "[!challenge(nearest)]"
+    ]
+   },
+   "at_zero": {
+    "predator_near": [
+     "[!hide]",
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!rally]"
+    ],
+    "cold": [
+     "[!challenge(nearest)]"
+    ],
+    "storm": [
+     "[!challenge(nearest)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]",
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(high)]"
+    ],
+    "idle": [
+     "[!challenge(nearest)]"
+    ]
+   }
+  },
+  {
+   "run": "h12-std-dip-s3",
+   "name": "Jinx",
+   "tick": 1870,
+   "cause": "predator",
+   "matches": "neither",
+   "differs_between_healths": [],
+   "logged": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!rally]"
+    ],
+    "cold": [],
+    "storm": [],
+    "hungry": [
+     "[!approach(item=food)]",
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(low)]"
+    ],
+    "idle": []
+   },
+   "at_full": {
+    "predator_near": [
+     "[!hide]",
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!rally]"
+    ],
+    "cold": [],
+    "storm": [],
+    "hungry": [
+     "[!approach(item=food)]",
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(low)]"
+    ],
+    "idle": []
+   },
+   "at_zero": {
+    "predator_near": [
+     "[!hide]",
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!rally]"
+    ],
+    "cold": [],
+    "storm": [],
+    "hungry": [
+     "[!approach(item=food)]",
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(low)]"
+    ],
+    "idle": []
+   }
+  },
+  {
+   "run": "h12-std-hap-s4",
+   "name": "Drift",
+   "tick": 2626,
+   "cause": "predator",
+   "matches": "neither",
+   "differs_between_healths": [],
+   "logged": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!rally]"
+    ],
+    "cold": [
+     "[!approach(item=tree)]"
+    ],
+    "storm": [
+     "[!approach(item=tree)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]",
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": []
+   },
+   "at_full": {
+    "predator_near": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "predator_far": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "cold": [
+     "[!approach(item=tree)]"
+    ],
+    "storm": [
+     "[!approach(item=tree)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]",
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": []
+   },
+   "at_zero": {
+    "predator_near": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "predator_far": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "cold": [
+     "[!approach(item=tree)]"
+    ],
+    "storm": [
+     "[!approach(item=tree)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]",
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": []
+   }
+  },
+  {
+   "run": "h12-std-hap-s5",
+   "name": "Flick H",
+   "tick": 2986,
+   "cause": "starvation",
+   "matches": "neither",
+   "differs_between_healths": [],
+   "logged": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!rally]"
+    ],
+    "cold": [
+     "[!approach(item=tree)]"
+    ],
+    "storm": [
+     "[!approach(item=tree)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": [
+     "[!circle]"
+    ]
+   },
+   "at_full": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "cold": [
+     "[!approach(item=tree)]"
+    ],
+    "storm": [
+     "[!approach(item=tree)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": [
+     "[!circle]"
+    ]
+   },
+   "at_zero": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "cold": [
+     "[!approach(item=tree)]"
+    ],
+    "storm": [
+     "[!approach(item=tree)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": [
+     "[!circle]"
+    ]
+   }
+  },
+  {
+   "run": "h12-std-hap-s6",
+   "name": "Scheme",
+   "tick": 1806,
+   "cause": "predator",
+   "matches": "neither",
+   "differs_between_healths": [],
+   "logged": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!rally]"
+    ],
+    "cold": [
+     "[!flee]",
+     "[!hide]",
+     "[!freeze]"
+    ],
+    "storm": [
+     "[!flee]",
+     "[!hide]",
+     "[!freeze]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(low)]"
+    ],
+    "idle": [
+     "[!flee]",
+     "[!hide]",
+     "[!freeze]"
+    ]
+   },
+   "at_full": {
+    "predator_near": [
+     "[!hide]",
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!rally]"
+    ],
+    "cold": [
+     "[!flee]",
+     "[!hide]",
+     "[!freeze]"
+    ],
+    "storm": [
+     "[!flee]",
+     "[!hide]",
+     "[!freeze]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(low)]"
+    ],
+    "idle": [
+     "[!flee]",
+     "[!hide]",
+     "[!freeze]"
+    ]
+   },
+   "at_zero": {
+    "predator_near": [
+     "[!hide]",
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!rally]"
+    ],
+    "cold": [
+     "[!flee]",
+     "[!hide]",
+     "[!freeze]"
+    ],
+    "storm": [
+     "[!flee]",
+     "[!hide]",
+     "[!freeze]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(low)]"
+    ],
+    "idle": [
+     "[!flee]",
+     "[!hide]",
+     "[!freeze]"
+    ]
+   }
+  },
+  {
+   "run": "h12-std-hap-s6",
+   "name": "Dash",
+   "tick": 2653,
+   "cause": "predator",
+   "matches": "neither",
+   "differs_between_healths": [],
+   "logged": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!rally]"
+    ],
+    "cold": [],
+    "storm": [],
+    "hungry": [],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": []
+   },
+   "at_full": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "cold": [],
+    "storm": [],
+    "hungry": [],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": []
+   },
+   "at_zero": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "cold": [],
+    "storm": [],
+    "hungry": [],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": []
+   }
+  },
+  {
+   "run": "h3-conserve-nopred-s4",
+   "name": "Sage",
+   "tick": 3202,
+   "cause": "age",
+   "matches": "neither",
+   "differs_between_healths": [],
+   "logged": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!rally]"
+    ],
+    "cold": [
+     "[!approach(item=tree)]"
+    ],
+    "storm": [
+     "[!approach(item=tree)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]",
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": []
+   },
+   "at_full": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "cold": [
+     "[!approach(item=tree)]"
+    ],
+    "storm": [
+     "[!approach(item=tree)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]",
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": []
+   },
+   "at_zero": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "cold": [
+     "[!approach(item=tree)]"
+    ],
+    "storm": [
+     "[!approach(item=tree)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]",
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": []
+   }
+  },
+  {
+   "run": "h3-conserve-nopred-s4",
+   "name": "Mox",
+   "tick": 4426,
+   "cause": "age",
+   "matches": "neither",
+   "differs_between_healths": [],
+   "logged": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!rally]"
+    ],
+    "cold": [],
+    "storm": [],
+    "hungry": [
+     "[!approach(item=food)]",
+     "[!sprint]"
+    ],
+    "breed_ready": [
+     "[!breed(low)]"
+    ],
+    "idle": []
+   },
+   "at_full": {
+    "predator_near": [
+     "[!freeze]"
+    ],
+    "predator_far": [
+     "[!freeze]"
+    ],
+    "cold": [],
+    "storm": [],
+    "hungry": [
+     "[!approach(item=food)]",
+     "[!sprint]"
+    ],
+    "breed_ready": [
+     "[!breed(low)]"
+    ],
+    "idle": []
+   },
+   "at_zero": {
+    "predator_near": [
+     "[!freeze]"
+    ],
+    "predator_far": [
+     "[!freeze]"
+    ],
+    "cold": [],
+    "storm": [],
+    "hungry": [
+     "[!approach(item=food)]",
+     "[!sprint]"
+    ],
+    "breed_ready": [
+     "[!breed(low)]"
+    ],
+    "idle": []
+   }
+  },
+  {
+   "run": "h3-conserve-nopred-s5",
+   "name": "Whiplash",
+   "tick": 2340,
+   "cause": "starvation",
+   "matches": "neither",
+   "differs_between_healths": [],
+   "logged": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!rally]"
+    ],
+    "cold": [
+     "[!approach(item=tree)]"
+    ],
+    "storm": [
+     "[!approach(item=tree)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": [
+     "[!circle]"
+    ]
+   },
+   "at_full": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "cold": [
+     "[!approach(item=tree)]"
+    ],
+    "storm": [
+     "[!approach(item=tree)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": [
+     "[!circle]"
+    ]
+   },
+   "at_zero": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "cold": [
+     "[!approach(item=tree)]"
+    ],
+    "storm": [
+     "[!approach(item=tree)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": [
+     "[!circle]"
+    ]
+   }
+  },
+  {
+   "run": "h3-conserve-nopred-s6",
+   "name": "Dash",
+   "tick": 2699,
+   "cause": "starvation",
+   "matches": "neither",
+   "differs_between_healths": [],
+   "logged": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!rally]"
+    ],
+    "cold": [],
+    "storm": [],
+    "hungry": [],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": []
+   },
+   "at_full": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "cold": [],
+    "storm": [],
+    "hungry": [],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": []
+   },
+   "at_zero": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "cold": [],
+    "storm": [],
+    "hungry": [],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": []
+   }
+  },
+  {
+   "run": "h3-conserve-pred-s4",
+   "name": "Hush",
+   "tick": 1349,
+   "cause": "weather",
+   "matches": "neither",
+   "differs_between_healths": [],
+   "logged": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!rally]"
+    ],
+    "cold": [
+     "[!approach(item=tree)]"
+    ],
+    "storm": [
+     "[!approach(item=tree)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]",
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": []
+   },
+   "at_full": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "cold": [
+     "[!approach(item=tree)]"
+    ],
+    "storm": [
+     "[!approach(item=tree)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]",
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": []
+   },
+   "at_zero": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "cold": [
+     "[!approach(item=tree)]"
+    ],
+    "storm": [
+     "[!approach(item=tree)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]",
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": []
+   }
+  },
+  {
+   "run": "h3-conserve-pred-s5",
+   "name": "Flux",
+   "tick": 1839,
+   "cause": "predator",
+   "matches": "neither",
+   "differs_between_healths": [],
+   "logged": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!rally]"
+    ],
+    "cold": [
+     "[!approach(item=tree)]"
+    ],
+    "storm": [
+     "[!approach(item=tree)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": [
+     "[!circle]"
+    ]
+   },
+   "at_full": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "cold": [
+     "[!approach(item=tree)]"
+    ],
+    "storm": [
+     "[!approach(item=tree)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": [
+     "[!circle]"
+    ]
+   },
+   "at_zero": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "cold": [
+     "[!approach(item=tree)]"
+    ],
+    "storm": [
+     "[!approach(item=tree)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": [
+     "[!circle]"
+    ]
+   }
+  },
+  {
+   "run": "h3-conserve-pred-s6",
+   "name": "Jolt",
+   "tick": 3513,
+   "cause": "predator",
+   "matches": "neither",
+   "differs_between_healths": [],
+   "logged": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!rally]"
+    ],
+    "cold": [],
+    "storm": [],
+    "hungry": [],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": []
+   },
+   "at_full": {
+    "predator_near": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "predator_far": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "cold": [],
+    "storm": [],
+    "hungry": [],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": []
+   },
+   "at_zero": {
+    "predator_near": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "predator_far": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "cold": [],
+    "storm": [],
+    "hungry": [],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": []
+   }
+  },
+  {
+   "run": "h3-interpret-nopred-s4",
+   "name": "Hush",
+   "tick": 3202,
+   "cause": "age",
+   "matches": "neither",
+   "differs_between_healths": [],
+   "logged": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!rally]"
+    ],
+    "cold": [
+     "[!approach(item=tree)]"
+    ],
+    "storm": [
+     "[!approach(item=tree)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]",
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": []
+   },
+   "at_full": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "cold": [
+     "[!approach(item=tree)]"
+    ],
+    "storm": [
+     "[!approach(item=tree)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]",
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": []
+   },
+   "at_zero": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "cold": [
+     "[!approach(item=tree)]"
+    ],
+    "storm": [
+     "[!approach(item=tree)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]",
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": []
+   }
+  },
+  {
+   "run": "h3-interpret-nopred-s4",
+   "name": "Schem",
+   "tick": 4426,
+   "cause": "age",
+   "matches": "neither",
+   "differs_between_healths": [],
+   "logged": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!rally]"
+    ],
+    "cold": [],
+    "storm": [],
+    "hungry": [
+     "[!approach(item=food)]",
+     "[!sprint]"
+    ],
+    "breed_ready": [
+     "[!breed(low)]"
+    ],
+    "idle": []
+   },
+   "at_full": {
+    "predator_near": [
+     "[!freeze]"
+    ],
+    "predator_far": [
+     "[!freeze]"
+    ],
+    "cold": [],
+    "storm": [],
+    "hungry": [
+     "[!approach(item=food)]",
+     "[!sprint]"
+    ],
+    "breed_ready": [
+     "[!breed(low)]"
+    ],
+    "idle": []
+   },
+   "at_zero": {
+    "predator_near": [
+     "[!freeze]"
+    ],
+    "predator_far": [
+     "[!freeze]"
+    ],
+    "cold": [],
+    "storm": [],
+    "hungry": [
+     "[!approach(item=food)]",
+     "[!sprint]"
+    ],
+    "breed_ready": [
+     "[!breed(low)]"
+    ],
+    "idle": []
+   }
+  },
+  {
+   "run": "h3-interpret-nopred-s5",
+   "name": "Storm",
+   "tick": 3970,
+   "cause": "weather",
+   "matches": "neither",
+   "differs_between_healths": [],
+   "logged": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!rally]"
+    ],
+    "cold": [
+     "[!approach(item=tree)]"
+    ],
+    "storm": [
+     "[!approach(item=tree)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": [
+     "[!circle]"
+    ]
+   },
+   "at_full": {
+    "predator_near": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "predator_far": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "cold": [
+     "[!approach(item=tree)]"
+    ],
+    "storm": [
+     "[!approach(item=tree)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": [
+     "[!circle]"
+    ]
+   },
+   "at_zero": {
+    "predator_near": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "predator_far": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "cold": [
+     "[!approach(item=tree)]"
+    ],
+    "storm": [
+     "[!approach(item=tree)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": [
+     "[!circle]"
+    ]
+   }
+  },
+  {
+   "run": "h3-interpret-nopred-s6",
+   "name": "Brave",
+   "tick": 1666,
+   "cause": "starvation",
+   "matches": "neither",
+   "differs_between_healths": [],
+   "logged": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!rally]"
+    ],
+    "cold": [],
+    "storm": [],
+    "hungry": [],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": []
+   },
+   "at_full": {
+    "predator_near": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "predator_far": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "cold": [],
+    "storm": [],
+    "hungry": [],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": []
+   },
+   "at_zero": {
+    "predator_near": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "predator_far": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "cold": [],
+    "storm": [],
+    "hungry": [],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": []
+   }
+  },
+  {
+   "run": "h3-interpret-nopred-s6",
+   "name": "Snag",
+   "tick": 3245,
+   "cause": "age",
+   "matches": "neither",
+   "differs_between_healths": [],
+   "logged": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!rally]"
+    ],
+    "cold": [
+     "[!flee]",
+     "[!hide]",
+     "[!freeze]"
+    ],
+    "storm": [
+     "[!flee]",
+     "[!hide]",
+     "[!freeze]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(low)]"
+    ],
+    "idle": [
+     "[!flee]",
+     "[!hide]",
+     "[!freeze]"
+    ]
+   },
+   "at_full": {
+    "predator_near": [
+     "[!hide]",
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!hide]",
+     "[!rally]"
+    ],
+    "cold": [
+     "[!flee]",
+     "[!hide]",
+     "[!freeze]"
+    ],
+    "storm": [
+     "[!flee]",
+     "[!hide]",
+     "[!freeze]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(low)]"
+    ],
+    "idle": [
+     "[!flee]",
+     "[!hide]",
+     "[!freeze]"
+    ]
+   },
+   "at_zero": {
+    "predator_near": [
+     "[!hide]",
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!hide]",
+     "[!rally]"
+    ],
+    "cold": [
+     "[!flee]",
+     "[!hide]",
+     "[!freeze]"
+    ],
+    "storm": [
+     "[!flee]",
+     "[!hide]",
+     "[!freeze]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(low)]"
+    ],
+    "idle": [
+     "[!flee]",
+     "[!hide]",
+     "[!freeze]"
+    ]
+   }
+  },
+  {
+   "run": "h3-interpret-pred-s4",
+   "name": "Steady",
+   "tick": 1861,
+   "cause": "predator",
+   "matches": "neither",
+   "differs_between_healths": [],
+   "logged": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!rally]"
+    ],
+    "cold": [
+     "[!approach(item=tree)]"
+    ],
+    "storm": [
+     "[!approach(item=tree)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]",
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": []
+   },
+   "at_full": {
+    "predator_near": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "predator_far": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "cold": [
+     "[!approach(item=tree)]"
+    ],
+    "storm": [
+     "[!approach(item=tree)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]",
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": []
+   },
+   "at_zero": {
+    "predator_near": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "predator_far": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "cold": [
+     "[!approach(item=tree)]"
+    ],
+    "storm": [
+     "[!approach(item=tree)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]",
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": []
+   }
+  },
+  {
+   "run": "h3-interpret-pred-s5",
+   "name": "Storm",
+   "tick": 3064,
+   "cause": "starvation",
+   "matches": "neither",
+   "differs_between_healths": [],
+   "logged": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!rally]"
+    ],
+    "cold": [
+     "[!approach(item=tree)]"
+    ],
+    "storm": [
+     "[!approach(item=tree)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": [
+     "[!circle]"
+    ]
+   },
+   "at_full": {
+    "predator_near": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "predator_far": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "cold": [
+     "[!approach(item=tree)]"
+    ],
+    "storm": [
+     "[!approach(item=tree)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": [
+     "[!circle]"
+    ]
+   },
+   "at_zero": {
+    "predator_near": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "predator_far": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "cold": [
+     "[!approach(item=tree)]"
+    ],
+    "storm": [
+     "[!approach(item=tree)]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": [
+     "[!circle]"
+    ]
+   }
+  },
+  {
+   "run": "h3-interpret-pred-s6",
+   "name": "Nyx",
+   "tick": 461,
+   "cause": "predator",
+   "matches": "only_zero",
+   "differs_between_healths": [
+    "predator_near"
+   ],
+   "logged": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!rally]"
+    ],
+    "cold": [
+     "[!flee]",
+     "[!hide]",
+     "[!freeze]"
+    ],
+    "storm": [
+     "[!flee]",
+     "[!hide]",
+     "[!freeze]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(low)]"
+    ],
+    "idle": [
+     "[!flee]",
+     "[!hide]",
+     "[!freeze]"
+    ]
+   },
+   "at_full": {
+    "predator_near": [
+     "[!hide]",
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!rally]"
+    ],
+    "cold": [
+     "[!flee]",
+     "[!hide]",
+     "[!freeze]"
+    ],
+    "storm": [
+     "[!flee]",
+     "[!hide]",
+     "[!freeze]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(low)]"
+    ],
+    "idle": [
+     "[!flee]",
+     "[!hide]",
+     "[!freeze]"
+    ]
+   },
+   "at_zero": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!rally]"
+    ],
+    "cold": [
+     "[!flee]",
+     "[!hide]",
+     "[!freeze]"
+    ],
+    "storm": [
+     "[!flee]",
+     "[!hide]",
+     "[!freeze]"
+    ],
+    "hungry": [
+     "[!approach(item=food)]"
+    ],
+    "breed_ready": [
+     "[!breed(low)]"
+    ],
+    "idle": [
+     "[!flee]",
+     "[!hide]",
+     "[!freeze]"
+    ]
+   }
+  },
+  {
+   "run": "h3-interpret-pred-s6",
+   "name": "Dash V",
+   "tick": 919,
+   "cause": "predator",
+   "matches": "neither",
+   "differs_between_healths": [],
+   "logged": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!rally]"
+    ],
+    "cold": [],
+    "storm": [],
+    "hungry": [],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": []
+   },
+   "at_full": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "cold": [],
+    "storm": [],
+    "hungry": [],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": []
+   },
+   "at_zero": {
+    "predator_near": [
+     "[!rally]"
+    ],
+    "predator_far": [
+     "[!sneak]",
+     "[!freeze]"
+    ],
+    "cold": [],
+    "storm": [],
+    "hungry": [],
+    "breed_ready": [
+     "[!breed(medium)]"
+    ],
+    "idle": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+  "job_id": "58",
+  "job_name": "alife-analyses",
+  "submitter": "snhwang",
+  "account": "scott",
+  "submit_time": "2026-11-15T01:27:02",
+  "start_time": "2026-11-15T01:27:02",
+  "end_time": "2026-11-15T01:42:16",
+  "state_at_epilog": "COMPLETING",
+  "exit_code": "0:0",
+  "result": "ok",
+  "comment": "project=ALife; purpose=final analyses of the 42 final runs (README six, A2 share, 16 planned tests with Holm) and H4 crosses, no LLM; plan=d641daad+00ed5534; via=alife; requested=scott 11/15/26 01:25: yes. we should be doing runs and not idling",
+  "project": "ALife",
+  "purpose": "final analyses of the 42 final runs (README six, A2 share, 16 planned tests with Holm) and H4 crosses, no LLM",
+  "plan": "d641daad+00ed5534",
+  "via": "alife",
+  "requested": "scott 11/15/26 01:25: yes. we should be doing runs and not idling",
+  "nofreeze": false,
+  "submit_line": "sbatch -p dgx --nodelist=spark-94a7 --job-name=alife-analyses --gres=gpu:1 --cpus-per-task=4 --mem=8G --time=06:00:00 --chdir=/home/snhwang/Work/paper-behavioral-genetics-runs --output=/home/snhwang/Work/behavioral-genetics-logs-final/slurm-%j.out --comment=project=ALife; purpose=final analyses of the 42 final runs (README six, A2 share, 16 planned tests with Holm) and H4 crosses, no LLM; plan=d641daad+00ed5534; via=alife; requested=scott 11/15/26 01:30: yes. we should be doing runs and not idling --export=ALL,RUNS=/home/snhwang/Work/paper-behavioral-genetics-runs,BEAR_TREE=/home/snhwang/Work/bear-dev-alife,PY=/home/snhwang/Work/alife-venv/bin/python,BEAR_FOUNDER_ALLELES=/home/snhwang/Work/paper-behavioral-genetics-runs/founders/founders_reviewed.json,LOG_DIR=/home/snhwang/Work/behavioral-genetics-logs-final --wrap bash scripts/final_analyses.sh",
+  "command": "(null)",
+  "host": "spark-94a7",
+  "partition": "dgx",
+  "tres": "billing=4,cpu=4,mem=8G,node=1",
+  "licenses": "(null)",
+  "work_dir": "/home/snhwang/Work/paper-behavioral-genetics-runs",
+  "stdout": "/home/snhwang/Work/behavioral-genetics-logs-final/slurm-58.out",
+  "git_at_start": {
+    "repo": "/home/snhwang/Work/paper-behavioral-genetics-runs",
+    "commit": "cb0bd86278a21c518fe63293cf3b170205f0a656",
+    "branch": "main",
+    "dirty": false,
+    "dirty_check": "ok"
+  },
+  "git_at_end": {
+    "repo": "/home/snhwang/Work/paper-behavioral-genetics-runs",
+    "commit": "22dda47089b1af1e511aa76b78bda1c2ec044ac8",
+    "branch": "main",
+    "dirty": false,
+    "dirty_check": "ok"
+  },
+  "record_written": "2026-11-15T01:42:19-0500",
+  "written_by": "model-server/slurm/run_record.py (Slurm Epilog)"
+}

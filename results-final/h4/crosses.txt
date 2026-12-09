@@ -1,0 +1,15 @@
+dominant: F2 genotypes {'FR': 104, 'RR': 48, 'FF': 48}  1:2:1 chi2=0.32 p=0.852
+  predator_near: {'flee': 152, 'rally': 48}  3:1 chi2=0.1067 p=0.744
+  predator_far: {'flee': 152, 'rally': 48}  3:1 chi2=0.1067 p=0.744
+tied: F2 genotypes {'RR': 51, 'FF': 59, 'FR': 90}  1:2:1 chi2=2.64 p=0.267
+  predator_near: {'rally': 141, 'flee': 59}
+  predator_far: {'rally': 141, 'flee': 59}
+  heterozygotes, predator_near: {'rally': 90}
+  heterozygotes, predator_far: {'rally': 90}
+  heterozygotes, cold: {'locus:sensory': 90}
+  heterozygotes, storm: {'locus:sensory': 90}
+  heterozygotes, hungry: {'locus:foraging': 90}
+  heterozygotes, breed_ready: {'locus:mating': 90}
+  heterozygotes, idle: {'locus:sensory': 90}
+pairs: 0/10 situational, 95% CI [0.0, 0.2775]
+Saved /home/snhwang/Work/paper-behavioral-genetics-runs/results-final/h4/crosses.json

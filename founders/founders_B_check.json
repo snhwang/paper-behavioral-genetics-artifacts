@@ -1,0 +1,118 @@
+{
+ "tree": "/home/snhwang/alife-stage1/tree-73bb685",
+ "founder_texts_differ": [
+  "sensory 1",
+  "sensory 3",
+  "sensory 4",
+  "sensory 5",
+  "sensory 7",
+  "stealth 1",
+  "stealth 3",
+  "stealth 6",
+  "territorial 2",
+  "territorial 3",
+  "territorial 4",
+  "territorial 6"
+ ],
+ "differ_equals_listed": true,
+ "physiology": {
+  "speed_base": {
+   "logged_first_set": 1.4087,
+   "A_here": 1.4087,
+   "B_here": 1.4087,
+   "B_minus_A": 0.0
+  },
+  "stats.aggression": {
+   "logged_first_set": 0.7036,
+   "A_here": 0.7036,
+   "B_here": 0.6632,
+   "B_minus_A": -0.0404
+  },
+  "stats.attractiveness": {
+   "logged_first_set": 0.6651,
+   "A_here": 0.6651,
+   "B_here": 0.665,
+   "B_minus_A": -0.0001
+  },
+  "stats.breed_drive": {
+   "logged_first_set": 0.8663,
+   "A_here": 0.8663,
+   "B_here": 0.8663,
+   "B_minus_A": 0.0
+  },
+  "stats.climate_resist": {
+   "logged_first_set": 0.6199,
+   "A_here": 0.6199,
+   "B_here": 0.6199,
+   "B_minus_A": 0.0
+  },
+  "stats.damage": {
+   "logged_first_set": 0.4453,
+   "A_here": 0.4453,
+   "B_here": 0.4501,
+   "B_minus_A": 0.0048
+  },
+  "stats.defense": {
+   "logged_first_set": 0.6476,
+   "A_here": 0.6476,
+   "B_here": 0.6363,
+   "B_minus_A": -0.0113
+  },
+  "stats.exploration_drive": {
+   "logged_first_set": 0.5128,
+   "A_here": 0.5128,
+   "B_here": 0.5166,
+   "B_minus_A": 0.0038
+  },
+  "stats.food_finding": {
+   "logged_first_set": 0.599,
+   "A_here": 0.599,
+   "B_here": 0.6019,
+   "B_minus_A": 0.0029
+  },
+  "stats.sociability": {
+   "logged_first_set": 0.5949,
+   "A_here": 0.5949,
+   "B_here": 0.6068,
+   "B_minus_A": 0.0119
+  },
+  "stats.speed": {
+   "logged_first_set": 0.5683,
+   "A_here": 0.5683,
+   "B_here": 0.571,
+   "B_minus_A": 0.0027
+  },
+  "strengths.fight aggression territorial combat": {
+   "logged_first_set": 0.8012,
+   "A_here": 0.8012,
+   "B_here": 0.7817,
+   "B_minus_A": -0.0195
+  },
+  "strengths.hide conceal stealth avoid detection": {
+   "logged_first_set": 0.8208,
+   "A_here": 0.8208,
+   "B_here": 0.8099,
+   "B_minus_A": -0.0109
+  },
+  "strengths.hungry foraging find food eat": {
+   "logged_first_set": 0.795,
+   "A_here": 0.795,
+   "B_here": 0.7848,
+   "B_minus_A": -0.0102
+  },
+  "strengths.mate reproduce offspring eager breed": {
+   "logged_first_set": 0.556,
+   "A_here": 0.556,
+   "B_here": 0.562,
+   "B_minus_A": 0.006
+  },
+  "strengths.survive starvation endurance resilience": {
+   "logged_first_set": 0.7066,
+   "A_here": 0.7066,
+   "B_here": 0.6986,
+   "B_minus_A": -0.008
+  }
+ },
+ "A_reproduces_logged": true,
+ "A_max_abs_diff_from_logged": 0.0
+}

@@ -1,0 +1,80 @@
+runs repo 633efd8 run_records: jobs 544 to 546 (smoke tests of name_effect.py on the smoke logs, not paper runs)
+bear-dev 73bb685 Ecosystem: diploid founders carry two alleles at every locus
+started 2026-11-23T16:44:45-05:00
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/BAAI/bge-base-en-v1.5: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'BAAI/bge-base-en-v1.5'.
+h12-fixed-hap-s1: 573 creatures, founders reproduced 30/30, differ without names: predator 0.0105, all seven 0.0030, H1 phenotype 0.0105, 58.2 s
+h12-fixed-hap-s2: 575 creatures, founders reproduced 30/30, differ without names: predator 0.0035, all seven 0.0022, H1 phenotype 0.0035, 50.6 s
+h12-fixed-hap-s3: 569 creatures, founders reproduced 30/30, differ without names: predator 0.0000, all seven 0.0000, H1 phenotype 0.0000, 52.2 s
+h12-fixed-hap-s4: 549 creatures, founders reproduced 30/30, differ without names: predator 0.0000, all seven 0.0000, H1 phenotype 0.0000, 50.2 s
+h12-fixed-hap-s5: 557 creatures, founders reproduced 30/30, differ without names: predator 0.0018, all seven 0.0005, H1 phenotype 0.0018, 51.0 s
+h12-fixed-hap-s6: 557 creatures, founders reproduced 30/30, differ without names: predator 0.0000, all seven 0.0000, H1 phenotype 0.0000, 50.3 s
+h12-std-dip-s1: 571 creatures, founders reproduced 30/30, differ without names: predator 0.0166, all seven 0.0048, H1 phenotype 0.0088, 55.1 s
+h12-std-dip-s2: 590 creatures, founders reproduced 28/30, differ without names: predator 0.0686, all seven 0.0196, H1 phenotype 0.0661, 54.1 s
+h12-std-dip-s3: 576 creatures, founders reproduced 28/30, differ without names: predator 0.0269, all seven 0.0077, H1 phenotype 0.0104, 55.3 s
+h12-std-dip-s4: 619 creatures, founders reproduced 30/30, differ without names: predator 0.0234, all seven 0.0067, H1 phenotype 0.0210, 59.9 s
+h12-std-dip-s5: 550 creatures, founders reproduced 30/30, differ without names: predator 0.0173, all seven 0.0049, H1 phenotype 0.0091, 52.2 s
+h12-std-dip-s6: 565 creatures, founders reproduced 30/30, differ without names: predator 0.0133, all seven 0.0038, H1 phenotype 0.0124, 54.7 s
+h12-std-hap-s1: 568 creatures, founders reproduced 30/30, differ without names: predator 0.0114, all seven 0.0033, H1 phenotype 0.0070, 55.0 s
+h12-std-hap-s2: 577 creatures, founders reproduced 30/30, differ without names: predator 0.0121, all seven 0.0035, H1 phenotype 0.0087, 55.3 s
+h12-std-hap-s3: 584 creatures, founders reproduced 30/30, differ without names: predator 0.0068, all seven 0.0020, H1 phenotype 0.0017, 55.2 s
+h12-std-hap-s4: 561 creatures, founders reproduced 29/30, differ without names: predator 0.0713, all seven 0.0204, H1 phenotype 0.0570, 55.3 s
+h12-std-hap-s5: 555 creatures, founders reproduced 29/30, differ without names: predator 0.0162, all seven 0.0046, H1 phenotype 0.0108, 55.2 s
+h12-std-hap-s6: 602 creatures, founders reproduced 28/30, differ without names: predator 0.0365, all seven 0.0104, H1 phenotype 0.0150, 60.0 s
+h3-conserve-nopred-s1: 528 creatures, founders reproduced 30/30, differ without names: predator 0.0455, all seven 0.0130, H1 phenotype 0.0114, 47.9 s
+h3-conserve-nopred-s2: 495 creatures, founders reproduced 30/30, differ without names: predator 0.0152, all seven 0.0043, H1 phenotype 0.0081, 46.3 s
+h3-conserve-nopred-s3: 485 creatures, founders reproduced 30/30, differ without names: predator 0.0897, all seven 0.0256, H1 phenotype 0.0742, 44.1 s
+h3-conserve-nopred-s4: 468 creatures, founders reproduced 28/30, differ without names: predator 0.0630, all seven 0.0180, H1 phenotype 0.0491, 41.6 s
+h3-conserve-nopred-s5: 488 creatures, founders reproduced 29/30, differ without names: predator 0.1803, all seven 0.0515, H1 phenotype 0.0041, 44.5 s
+h3-conserve-nopred-s6: 480 creatures, founders reproduced 29/30, differ without names: predator 0.0948, all seven 0.0271, H1 phenotype 0.0833, 43.6 s
+h3-conserve-pred-s1: 582 creatures, founders reproduced 30/30, differ without names: predator 0.0979, all seven 0.0280, H1 phenotype 0.0567, 53.4 s
+h3-conserve-pred-s2: 584 creatures, founders reproduced 30/30, differ without names: predator 0.0128, all seven 0.0039, H1 phenotype 0.0068, 53.5 s
+h3-conserve-pred-s3: 593 creatures, founders reproduced 30/30, differ without names: predator 0.0076, all seven 0.0022, H1 phenotype 0.0051, 54.2 s
+h3-conserve-pred-s4: 576 creatures, founders reproduced 29/30, differ without names: predator 0.0208, all seven 0.0060, H1 phenotype 0.0087, 55.0 s
+h3-conserve-pred-s5: 573 creatures, founders reproduced 29/30, differ without names: predator 0.0716, all seven 0.0204, H1 phenotype 0.0227, 52.9 s
+h3-conserve-pred-s6: 598 creatures, founders reproduced 29/30, differ without names: predator 0.1020, all seven 0.0291, H1 phenotype 0.0753, 54.6 s
+h3-interpret-nopred-s1: 502 creatures, founders reproduced 30/30, differ without names: predator 0.0139, all seven 0.0165, H1 phenotype 0.0040, 44.1 s
+h3-interpret-nopred-s2: 496 creatures, founders reproduced 30/30, differ without names: predator 0.0262, all seven 0.0144, H1 phenotype 0.0262, 44.0 s
+h3-interpret-nopred-s3: 534 creatures, founders reproduced 30/30, differ without names: predator 0.0112, all seven 0.0144, H1 phenotype 0.0112, 47.6 s
+h3-interpret-nopred-s4: 504 creatures, founders reproduced 28/30, differ without names: predator 0.0923, all seven 0.0635, H1 phenotype 0.0476, 45.0 s
+h3-interpret-nopred-s5: 536 creatures, founders reproduced 29/30, differ without names: predator 0.0700, all seven 0.0437, H1 phenotype 0.0560, 48.1 s
+h3-interpret-nopred-s6: 489 creatures, founders reproduced 28/30, differ without names: predator 0.0440, all seven 0.0199, H1 phenotype 0.0307, 44.1 s
+h3-interpret-pred-s1: 576 creatures, founders reproduced 30/30, differ without names: predator 0.0312, all seven 0.0107, H1 phenotype 0.0243, 51.7 s
+h3-interpret-pred-s2: 571 creatures, founders reproduced 30/30, differ without names: predator 0.0245, all seven 0.0435, H1 phenotype 0.0193, 51.9 s
+h3-interpret-pred-s3: 596 creatures, founders reproduced 30/30, differ without names: predator 0.0159, all seven 0.0211, H1 phenotype 0.0067, 52.3 s
+h3-interpret-pred-s4: 562 creatures, founders reproduced 29/30, differ without names: predator 0.0080, all seven 0.0119, H1 phenotype 0.0053, 50.1 s
+h3-interpret-pred-s5: 576 creatures, founders reproduced 29/30, differ without names: predator 0.0087, all seven 0.0208, H1 phenotype 0.0087, 52.7 s
+h3-interpret-pred-s6: 570 creatures, founders reproduced 28/30, differ without names: predator 0.0096, all seven 0.0170, H1 phenotype 0.0018, 50.3 s
+== the check: a founder rebuilt with its name must give the logged assay
+  1236 of 1260 founders, runs with a failure: ['h12-std-dip-s2', 'h12-std-dip-s3', 'h12-std-hap-s4', 'h12-std-hap-s5', 'h12-std-hap-s6', 'h3-conserve-nopred-s4', 'h3-conserve-nopred-s5', 'h3-conserve-nopred-s6', 'h3-conserve-pred-s4', 'h3-conserve-pred-s5', 'h3-conserve-pred-s6', 'h3-interpret-nopred-s4', 'h3-interpret-nopred-s5', 'h3-interpret-nopred-s6', 'h3-interpret-pred-s4', 'h3-interpret-pred-s5', 'h3-interpret-pred-s6']
+== N1. Share of assay decisions that differ without names (mean across runs, 95% interval)
+  n1_predator: {'n': 42, 'mean': 0.03555320056403225, 'ci95': [0.023554777752680466, 0.04755162337538404], 'min': 0.0, 'max': 0.18032786885245902}
+  n1_all7: {'n': 42, 'mean': 0.014858365331850677, 'ci95': [0.010274343845731157, 0.019442386817970198], 'min': 0.0, 'max': 0.06349206349206349}
+  n1_any: {'n': 42, 'mean': 0.05618845918974809, 'ci95': [0.0408714729209967, 0.07150544545849948], 'min': 0.0, 'max': 0.2069672131147541}
+  n1_h1_pheno: {'n': 42, 'mean': 0.02121305912425829, 'ci95': [0.013818907784868235, 0.028607210463648346], 'min': 0.0, 'max': 0.08333333333333333}
+  n1_predator_near: {'n': 42, 'mean': 0.031021937382780633, 'ci95': [0.019241822673571437, 0.042802052091989826], 'min': 0.0, 'max': 0.19467213114754098}
+  n1_predator_far: {'n': 42, 'mean': 0.04008446374528388, 'ci95': [0.02709116841355834, 0.053077759077009415], 'min': 0.0, 'max': 0.16598360655737704}
+  n1_cold: {'n': 42, 'mean': 0.006464093297953326, 'ci95': [0.0017773112153378363, 0.011150875380568815], 'min': 0.0, 'max': 0.06547619047619048}
+  n1_storm: {'n': 42, 'mean': 0.006638912245715271, 'ci95': [0.0018923272559632585, 0.011385497235467284], 'min': 0.0, 'max': 0.06944444444444445}
+  n1_hungry: {'n': 42, 'mean': 0.004841943564034391, 'ci95': [0.0019075901416366892, 0.0077762969864320925], 'min': 0.0, 'max': 0.03544776119402985}
+  n1_breed_ready: {'n': 42, 'mean': 0.0054521682444206125, 'ci95': [0.0019290099103684427, 0.008975326578472782], 'min': 0.0, 'max': 0.04553415061295972}
+  n1_idle: {'n': 42, 'mean': 0.009505038842766607, 'ci95': [0.0036560179095947633, 0.01535405977593845], 'min': 0.0, 'max': 0.07738095238095238}
+  founder_predator: {'n': 42, 'mean': 0.02777777777777778, 'ci95': [0.018341792956312452, 0.03721376259924311], 'min': 0.0, 'max': 0.1}
+  founder_all7: {'n': 42, 'mean': 0.007936507936507938, 'ci95': [0.00524051227323213, 0.010632503599783745], 'min': 0.0, 'max': 0.02857142857142857}
+  bred_predator: {'n': 42, 'mean': 0.036052649267197444, 'ci95': [0.02354265293199015, 0.04856264560240474], 'min': 0.0, 'max': 0.18995633187772926}
+  bred_all7: {'n': 42, 'mean': 0.015276527558859372, 'ci95': [0.010470968004968207, 0.020082087112750537], 'min': 0.0, 'max': 0.06630500301386377}
+  reading: {'n1_predator_upper_bound': 0.04755162337538404, 'small': True}
+== N1 by generation (a gene copy gains one name each time it is inherited)
+  g0: {'creatures': 1260, 'predator': {'n': 42, 'mean': 0.02777777777777778, 'ci95': [0.018341792956312452, 0.03721376259924311], 'min': 0.0, 'max': 0.1}, 'all7': {'n': 42, 'mean': 0.007936507936507938, 'ci95': [0.00524051227323213, 0.010632503599783745], 'min': 0.0, 'max': 0.02857142857142857}}
+  g1_5: {'creatures': 4697, 'predator': {'n': 42, 'mean': 0.027908120632743488, 'ci95': [0.018130763384053842, 0.03768547788143313], 'min': 0.0, 'max': 0.11261261261261261}, 'all7': {'n': 42, 'mean': 0.00950794543551962, 'ci95': [0.006705949775296996, 0.012309941095742245], 'min': 0.0, 'max': 0.032175032175032175}}
+  g6_10: {'creatures': 3852, 'predator': {'n': 42, 'mean': 0.029546600781742014, 'ci95': [0.016304708902802872, 0.04278849266068116], 'min': 0.0, 'max': 0.18181818181818182}, 'all7': {'n': 42, 'mean': 0.012181571976583897, 'ci95': [0.007654696040019804, 0.01670844791314799], 'min': 0.0, 'max': 0.05194805194805195}}
+  g11_20: {'creatures': 7586, 'predator': {'n': 42, 'mean': 0.03807908871022291, 'ci95': [0.019926203820474483, 0.05623197359997134], 'min': 0.0, 'max': 0.31137724550898205}, 'all7': {'n': 42, 'mean': 0.016396835187316515, 'ci95': [0.009808199980389884, 0.022985470394243146], 'min': 0.0, 'max': 0.09055425448868072}}
+  g21plus: {'creatures': 5865, 'predator': {'n': 42, 'mean': 0.047178351723072734, 'ci95': [0.027439384488950832, 0.06691731895719463], 'min': 0.0, 'max': 0.25}, 'all7': {'n': 42, 'mean': 0.021752544198631173, 'ci95': [0.013505360387516752, 0.029999728009745593], 'min': 0.0, 'max': 0.0989010989010989}}
+== length: {'token_limit': 512, 'largest_bound': 381, 'runs_over_the_limit': [], 'runs_without_a_bound': []}
+== N2. H1 common-garden slope, null-corrected: original, without names, and the change
+  h12-std-dip flee: {'original': {'n': 6, 'mean': 0.5985236730348072, 'ci95': [0.4105507905684156, 0.7864965555011989], 'min': 0.2750890720591823, 'max': 0.7494163591713997}, 'without_names': {'n': 6, 'mean': 0.5960582842763079, 'ci95': [0.40818332522324596, 0.7839332433293699], 'min': 0.2750890720591823, 'max': 0.7494163591713997}, 'change': {'n': 6, 'mean': -0.002465388758499165, 'ci95': [-0.006677548203392896, 0.0017467706863945652], 'min': -0.00934715998318758, 'max': 0.0}}
+  h12-std-dip rally: {'original': {'n': 6, 'mean': 0.4154141348018503, 'ci95': [0.27489626672882833, 0.5559320028748722], 'min': 0.2819536569470007, 'max': 0.6501553800011193}, 'without_names': {'n': 6, 'mean': 0.4128046418014251, 'ci95': [0.2762285658999282, 0.549380717702922], 'min': 0.27565505511964017, 'max': 0.640811175674397}, 'change': {'n': 6, 'mean': -0.0026094930004252706, 'ci95': [-0.010882861565999314, 0.005663875565148774], 'min': -0.011894294583115306, 'max': 0.008203871680735664}}
+  h12-std-dip freeze: {'original': {'n': 6, 'mean': 0.529893959211967, 'ci95': [0.41541823748288553, 0.6443696809410485], 'min': 0.38420288961796645, 'max': 0.7006004291140813}, 'without_names': {'n': 6, 'mean': 0.5423468952481406, 'ci95': [0.4562217361277748, 0.6284720543685065], 'min': 0.462551891929689, 'max': 0.689334875362074}, 'change': {'n': 6, 'mean': 0.012452936036173515, 'ci95': [-0.025242479342445764, 0.05014835141479279], 'min': -0.025157777438006068, 'max': 0.07834900231172254}}
+  h12-std-hap flee: {'original': {'n': 6, 'mean': 0.6171438983790731, 'ci95': [0.39196666954840753, 0.8423211272097387], 'min': 0.3862887158794769, 'max': 0.8800945358844604}, 'without_names': {'n': 6, 'mean': 0.614142913030691, 'ci95': [0.3890072352118652, 0.8392785908495168], 'min': 0.3862887158794769, 'max': 0.8800945358844604}, 'change': {'n': 6, 'mean': -0.0030009853483821125, 'ci95': [-0.009014172762077829, 0.0030122020653136046], 'min': -0.014298673210640711, 'max': 0.0}}
+  h12-std-hap rally: {'original': {'n': 6, 'mean': 0.52458587205357, 'ci95': [0.2979886088563214, 0.7511831352508186], 'min': 0.3683990836822286, 'max': 0.936871119631098}, 'without_names': {'n': 6, 'mean': 0.5171473013417746, 'ci95': [0.29707395186075647, 0.7372206508227926], 'min': 0.36579663390052675, 'max': 0.9113524913285366}, 'change': {'n': 6, 'mean': -0.007438570711795415, 'ci95': [-0.026306212117564155, 0.011429070693973323], 'min': -0.025518628302561464, 'max': 0.01488982140756856}}
+  h12-std-hap freeze: {'original': {'n': 6, 'mean': 0.6691570602231929, 'ci95': [0.4537911455844704, 0.8845229748619153], 'min': 0.30569124915924095, 'max': 0.907841961202787}, 'without_names': {'n': 6, 'mean': 0.6597360093529575, 'ci95': [0.4542998800053555, 0.8651721387005595], 'min': 0.30801306084691504, 'max': 0.865485887418282}, 'change': {'n': 6, 'mean': -0.009421050870235407, 'ci95': [-0.02912644932841612, 0.010284347587945308], 'min': -0.04235607378450501, 'max': 0.008975173811908155}}
+finished 2026-11-23T17:20:43-05:00
