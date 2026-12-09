@@ -1,0 +1,476 @@
+{
+ "h12-std-hap-s1": {
+  "checks": {
+   "breeding": {
+    "decisions": 11116,
+    "V": 0.19058822182983162,
+    "eligible": 217,
+    "switched": 0
+   },
+   "general": {
+    "decisions": 16115,
+    "V": 0.1923341250845083,
+    "eligible": 148,
+    "switched": 8
+   },
+   "hunger": {
+    "decisions": 15133,
+    "V": 0.16790025618637316,
+    "eligible": 238,
+    "switched": 0
+   },
+   "weather": {
+    "decisions": 11550,
+    "V": 0.14499895165876175,
+    "eligible": 116,
+    "switched": 0
+   },
+   "danger": {
+    "decisions": 10304,
+    "V": 0.21772905577534704,
+    "eligible": 168,
+    "switched": 1
+   }
+  },
+  "pooled": {
+   "epoch_v": 0.18183524492873523,
+   "within_switch": 0.010146561443066516,
+   "within_eligible": 887
+  }
+ },
+ "h12-std-hap-s2": {
+  "checks": {
+   "breeding": {
+    "decisions": 12026,
+    "V": 0.2505850601452884,
+    "eligible": 188,
+    "switched": 0
+   },
+   "weather": {
+    "decisions": 5721,
+    "V": 0.24439889729176995,
+    "eligible": 44,
+    "switched": 0
+   },
+   "general": {
+    "decisions": 11618,
+    "V": 0.33601227227863467,
+    "eligible": 126,
+    "switched": 3
+   },
+   "hunger": {
+    "decisions": 15655,
+    "V": 0.20538764859392064,
+    "eligible": 208,
+    "switched": 0
+   },
+   "danger": {
+    "decisions": 6365,
+    "V": 0.3062245906964009,
+    "eligible": 150,
+    "switched": 5
+   }
+  },
+  "pooled": {
+   "epoch_v": 0.26233328330382505,
+   "within_switch": 0.0111731843575419,
+   "within_eligible": 716
+  }
+ },
+ "h12-std-hap-s3": {
+  "checks": {
+   "breeding": {
+    "decisions": 14220,
+    "V": 0.16056192592456858,
+    "eligible": 240,
+    "switched": 0
+   },
+   "general": {
+    "decisions": 41788,
+    "V": 0.18888526781105658,
+    "eligible": 246,
+    "switched": 1
+   },
+   "weather": {
+    "decisions": 3283,
+    "V": 0.3818256196421656,
+    "eligible": 42,
+    "switched": 0
+   },
+   "hunger": {
+    "decisions": 10057,
+    "V": 0.27042046353667604,
+    "eligible": 145,
+    "switched": 0
+   },
+   "danger": {
+    "decisions": 9800,
+    "V": 0.2506805500780366,
+    "eligible": 237,
+    "switched": 1
+   }
+  },
+  "pooled": {
+   "epoch_v": 0.2098113617498122,
+   "within_switch": 0.002197802197802198,
+   "within_eligible": 910
+  }
+ },
+ "h12-std-hap-s4": {
+  "checks": {
+   "breeding": {
+    "decisions": 13531,
+    "V": 0.1751832842627961,
+    "eligible": 224,
+    "switched": 0
+   },
+   "general": {
+    "decisions": 27310,
+    "V": 0.17971107699205657,
+    "eligible": 225,
+    "switched": 2
+   },
+   "hunger": {
+    "decisions": 7113,
+    "V": 0.19745425687690826,
+    "eligible": 106,
+    "switched": 0
+   },
+   "danger": {
+    "decisions": 8367,
+    "V": 0.17943502906487327,
+    "eligible": 118,
+    "switched": 0
+   },
+   "weather": {
+    "decisions": 8614,
+    "V": 0.16674385143846743,
+    "eligible": 110,
+    "switched": 0
+   }
+  },
+  "pooled": {
+   "epoch_v": 0.17895543367452313,
+   "within_switch": 0.002554278416347382,
+   "within_eligible": 783
+  }
+ },
+ "h12-std-hap-s5": {
+  "checks": {
+   "breeding": {
+    "decisions": 10771,
+    "V": 0.08187046653145509,
+    "eligible": 213,
+    "switched": 0
+   },
+   "general": {
+    "decisions": 39499,
+    "V": 0.17691306317044386,
+    "eligible": 233,
+    "switched": 15
+   },
+   "hunger": {
+    "decisions": 14826,
+    "V": 0.18741865771392577,
+    "eligible": 203,
+    "switched": 0
+   },
+   "danger": {
+    "decisions": 9562,
+    "V": 0.19986201146937338,
+    "eligible": 200,
+    "switched": 1
+   },
+   "weather": {
+    "decisions": 6599,
+    "V": 0.331979231459458,
+    "eligible": 51,
+    "switched": 0
+   }
+  },
+  "pooled": {
+   "epoch_v": 0.18152523965341374,
+   "within_switch": 0.017777777777777778,
+   "within_eligible": 900
+  }
+ },
+ "h12-std-hap-s6": {
+  "checks": {
+   "general": {
+    "decisions": 37385,
+    "V": 0.1518085151796557,
+    "eligible": 208,
+    "switched": 0
+   },
+   "breeding": {
+    "decisions": 12255,
+    "V": 0.24387237195745498,
+    "eligible": 225,
+    "switched": 1
+   },
+   "hunger": {
+    "decisions": 12589,
+    "V": 0.1733814541661142,
+    "eligible": 183,
+    "switched": 0
+   },
+   "danger": {
+    "decisions": 8238,
+    "V": 0.1849406074435263,
+    "eligible": 229,
+    "switched": 3
+   },
+   "weather": {
+    "decisions": 2902,
+    "V": 0.22518421416849346,
+    "eligible": 35,
+    "switched": 0
+   }
+  },
+  "pooled": {
+   "epoch_v": 0.17751014322757552,
+   "within_switch": 0.004545454545454545,
+   "within_eligible": 880
+  }
+ },
+ "h12-fixed-hap-s1": {
+  "checks": {
+   "breeding": {
+    "decisions": 11581,
+    "V": 0.14276259974676125,
+    "eligible": 213,
+    "switched": 0
+   },
+   "general": {
+    "decisions": 10963,
+    "V": 0.23112378135049114,
+    "eligible": 82,
+    "switched": 0
+   },
+   "hunger": {
+    "decisions": 15534,
+    "V": 0.12884683968919106,
+    "eligible": 218,
+    "switched": 0
+   },
+   "danger": {
+    "decisions": 9249,
+    "V": 0.2260296071852236,
+    "eligible": 153,
+    "switched": 0
+   },
+   "weather": {
+    "decisions": 13780,
+    "V": 0.09234380566630203,
+    "eligible": 138,
+    "switched": 0
+   }
+  },
+  "pooled": {
+   "epoch_v": 0.15631099496428144,
+   "within_switch": 0.0,
+   "within_eligible": 804
+  }
+ },
+ "h12-fixed-hap-s2": {
+  "checks": {
+   "breeding": {
+    "decisions": 12894,
+    "V": 0.11711970275193882,
+    "eligible": 237,
+    "switched": 0
+   },
+   "general": {
+    "decisions": 26680,
+    "V": 0.2132134476157823,
+    "eligible": 214,
+    "switched": 4
+   },
+   "hunger": {
+    "decisions": 9477,
+    "V": 0.18438769066225066,
+    "eligible": 126,
+    "switched": 0
+   },
+   "danger": {
+    "decisions": 10674,
+    "V": 0.17235144342095543,
+    "eligible": 237,
+    "switched": 0
+   },
+   "weather": {
+    "decisions": 9000,
+    "V": 0.21634331814848523,
+    "eligible": 74,
+    "switched": 0
+   }
+  },
+  "pooled": {
+   "epoch_v": 0.1852730090140468,
+   "within_switch": 0.0045045045045045045,
+   "within_eligible": 888
+  }
+ },
+ "h12-fixed-hap-s3": {
+  "checks": {
+   "breeding": {
+    "decisions": 12557,
+    "V": 0.09373410091297919,
+    "eligible": 205,
+    "switched": 0
+   },
+   "general": {
+    "decisions": 10664,
+    "V": 0.3206868536450144,
+    "eligible": 139,
+    "switched": 1
+   },
+   "hunger": {
+    "decisions": 4980,
+    "V": 0.36511185130420437,
+    "eligible": 66,
+    "switched": 0
+   },
+   "weather": {
+    "decisions": 4408,
+    "V": 0.3514982269467149,
+    "eligible": 58,
+    "switched": 0
+   },
+   "danger": {
+    "decisions": 9361,
+    "V": 0.2302758046170779,
+    "eligible": 143,
+    "switched": 0
+   }
+  },
+  "pooled": {
+   "epoch_v": 0.24112691740126846,
+   "within_switch": 0.0016366612111292963,
+   "within_eligible": 611
+  }
+ },
+ "h12-fixed-hap-s4": {
+  "checks": {
+   "breeding": {
+    "decisions": 13009,
+    "V": 0.09705692125227317,
+    "eligible": 227,
+    "switched": 0
+   },
+   "general": {
+    "decisions": 43045,
+    "V": 0.13180426929961667,
+    "eligible": 257,
+    "switched": 1
+   },
+   "hunger": {
+    "decisions": 9145,
+    "V": 0.17732840753473852,
+    "eligible": 114,
+    "switched": 0
+   },
+   "danger": {
+    "decisions": 9264,
+    "V": 0.21046454077713003,
+    "eligible": 203,
+    "switched": 0
+   },
+   "weather": {
+    "decisions": 17827,
+    "V": 0.2544512446742222,
+    "eligible": 176,
+    "switched": 0
+   }
+  },
+  "pooled": {
+   "epoch_v": 0.16300403502052982,
+   "within_switch": 0.0010235414534288639,
+   "within_eligible": 977
+  }
+ },
+ "h12-fixed-hap-s5": {
+  "checks": {
+   "breeding": {
+    "decisions": 12533,
+    "V": 0.21471425163777172,
+    "eligible": 214,
+    "switched": 0
+   },
+   "general": {
+    "decisions": 25392,
+    "V": 0.21580477021348365,
+    "eligible": 183,
+    "switched": 2
+   },
+   "hunger": {
+    "decisions": 8804,
+    "V": 0.19454171092173037,
+    "eligible": 136,
+    "switched": 0
+   },
+   "danger": {
+    "decisions": 9674,
+    "V": 0.15111250140178395,
+    "eligible": 172,
+    "switched": 0
+   },
+   "enraged": {
+    "decisions": 1,
+    "V": 0.0,
+    "eligible": 0,
+    "switched": 0
+   },
+   "weather": {
+    "decisions": 6953,
+    "V": 0.17704064712957274,
+    "eligible": 65,
+    "switched": 0
+   }
+  },
+  "pooled": {
+   "epoch_v": 0.19849897599388636,
+   "within_switch": 0.0025974025974025974,
+   "within_eligible": 770
+  }
+ },
+ "h12-fixed-hap-s6": {
+  "checks": {
+   "general": {
+    "decisions": 36073,
+    "V": 0.1472763676925887,
+    "eligible": 203,
+    "switched": 1
+   },
+   "breeding": {
+    "decisions": 10799,
+    "V": 0.22415635342653004,
+    "eligible": 197,
+    "switched": 0
+   },
+   "hunger": {
+    "decisions": 14336,
+    "V": 0.1940649067406587,
+    "eligible": 217,
+    "switched": 1
+   },
+   "danger": {
+    "decisions": 9512,
+    "V": 0.17422203459961833,
+    "eligible": 155,
+    "switched": 1
+   },
+   "weather": {
+    "decisions": 1848,
+    "V": 0.18279291819463145,
+    "eligible": 5,
+    "switched": 0
+   }
+  },
+  "pooled": {
+   "epoch_v": 0.1723966580503415,
+   "within_switch": 0.003861003861003861,
+   "within_eligible": 777
+  }
+ }
+}

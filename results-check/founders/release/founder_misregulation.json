@@ -1,0 +1,1100 @@
+{
+ "script": "founder_misregulation.py",
+ "plan": "ALife design/untraced-numbers-plan-2026-12-09.md (sha256 66340df5)",
+ "file": "founders_reviewed.json",
+ "sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+ "encoder": "BAAI/bge-base-en-v1.5",
+ "device": "cpu",
+ "threshold": 0.6,
+ "left_out": "movement_style",
+ "alleles": 86,
+ "alleles_without_markers": 30,
+ "placements_without_meaning_score": 0,
+ "summary": {
+  "action": {
+   "placements": 60,
+   "misregulated": 17,
+   "share_misregulated": 0.2833333333333333,
+   "median_meaning": 0.6212,
+   "within_0.005_of_0.60": 5
+  },
+  "condition": {
+   "placements": 43,
+   "misregulated": 1,
+   "share_misregulated": 0.023255813953488372,
+   "median_meaning": 0.8723,
+   "within_0.005_of_0.60": 0
+  }
+ },
+ "by_marker": {
+  "[!approach(item=food)]": {
+   "placements": 8,
+   "misregulated": 2,
+   "share_misregulated": 0.25,
+   "median_meaning": 0.6105499999999999,
+   "within_0.005_of_0.60": 3
+  },
+  "[!approach(item=tree)]": {
+   "placements": 3,
+   "misregulated": 1,
+   "share_misregulated": 0.3333333333333333,
+   "median_meaning": 0.606,
+   "within_0.005_of_0.60": 0
+  },
+  "[!approach(nearest)]": {
+   "placements": 7,
+   "misregulated": 5,
+   "share_misregulated": 0.7142857142857143,
+   "median_meaning": 0.5749,
+   "within_0.005_of_0.60": 0
+  },
+  "[!breed(high)]": {
+   "placements": 1,
+   "misregulated": 0,
+   "share_misregulated": 0.0,
+   "median_meaning": 0.7813,
+   "within_0.005_of_0.60": 0
+  },
+  "[!breed(low)]": {
+   "placements": 2,
+   "misregulated": 0,
+   "share_misregulated": 0.0,
+   "median_meaning": 0.7950999999999999,
+   "within_0.005_of_0.60": 0
+  },
+  "[!breed(medium)]": {
+   "placements": 2,
+   "misregulated": 0,
+   "share_misregulated": 0.0,
+   "median_meaning": 0.8175,
+   "within_0.005_of_0.60": 0
+  },
+  "[!challenge(nearest)]": {
+   "placements": 2,
+   "misregulated": 1,
+   "share_misregulated": 0.5,
+   "median_meaning": 0.63775,
+   "within_0.005_of_0.60": 0
+  },
+  "[!circle]": {
+   "placements": 1,
+   "misregulated": 0,
+   "share_misregulated": 0.0,
+   "median_meaning": 0.6638,
+   "within_0.005_of_0.60": 0
+  },
+  "[!flee]": {
+   "placements": 5,
+   "misregulated": 0,
+   "share_misregulated": 0.0,
+   "median_meaning": 0.6336,
+   "within_0.005_of_0.60": 0
+  },
+  "[!freeze]": {
+   "placements": 8,
+   "misregulated": 2,
+   "share_misregulated": 0.25,
+   "median_meaning": 0.61675,
+   "within_0.005_of_0.60": 0
+  },
+  "[!hide]": {
+   "placements": 5,
+   "misregulated": 2,
+   "share_misregulated": 0.4,
+   "median_meaning": 0.6362,
+   "within_0.005_of_0.60": 0
+  },
+  "[!on(breeding)]": {
+   "placements": 5,
+   "misregulated": 0,
+   "share_misregulated": 0.0,
+   "median_meaning": 0.8344,
+   "within_0.005_of_0.60": 0
+  },
+  "[!on(danger)]": {
+   "placements": 19,
+   "misregulated": 0,
+   "share_misregulated": 0.0,
+   "median_meaning": 0.9386,
+   "within_0.005_of_0.60": 0
+  },
+  "[!on(hunger)]": {
+   "placements": 10,
+   "misregulated": 1,
+   "share_misregulated": 0.1,
+   "median_meaning": 0.8507,
+   "within_0.005_of_0.60": 0
+  },
+  "[!on(weather)]": {
+   "placements": 9,
+   "misregulated": 0,
+   "share_misregulated": 0.0,
+   "median_meaning": 0.9196,
+   "within_0.005_of_0.60": 0
+  },
+  "[!rally]": {
+   "placements": 10,
+   "misregulated": 2,
+   "share_misregulated": 0.2,
+   "median_meaning": 0.66825,
+   "within_0.005_of_0.60": 0
+  },
+  "[!roll]": {
+   "placements": 1,
+   "misregulated": 1,
+   "share_misregulated": 1.0,
+   "median_meaning": 0.5954,
+   "within_0.005_of_0.60": 1
+  },
+  "[!sneak]": {
+   "placements": 3,
+   "misregulated": 0,
+   "share_misregulated": 0.0,
+   "median_meaning": 0.6811,
+   "within_0.005_of_0.60": 1
+  },
+  "[!sprint]": {
+   "placements": 1,
+   "misregulated": 1,
+   "share_misregulated": 1.0,
+   "median_meaning": 0.5918,
+   "within_0.005_of_0.60": 0
+  },
+  "[!wander]": {
+   "placements": 1,
+   "misregulated": 0,
+   "share_misregulated": 0.0,
+   "median_meaning": 0.7126,
+   "within_0.005_of_0.60": 0
+  }
+ },
+ "per_placement": [
+  {
+   "category": "reaction_pattern",
+   "index": 0,
+   "marker": "[!rally]",
+   "kind": "action",
+   "meaning": 0.5582,
+   "fit": 0.7692,
+   "source": 0.9802
+  },
+  {
+   "category": "reaction_pattern",
+   "index": 0,
+   "marker": "[!approach(nearest)]",
+   "kind": "action",
+   "meaning": 0.5196,
+   "fit": 0.749,
+   "source": 0.9785
+  },
+  {
+   "category": "foraging",
+   "index": 0,
+   "marker": "[!approach(item=food)]",
+   "kind": "action",
+   "meaning": 0.6004,
+   "fit": 0.7786,
+   "source": 0.9569
+  },
+  {
+   "category": "foraging",
+   "index": 0,
+   "marker": "[!sprint]",
+   "kind": "action",
+   "meaning": 0.5918,
+   "fit": 0.7744,
+   "source": 0.9569
+  },
+  {
+   "category": "foraging",
+   "index": 0,
+   "marker": "[!on(hunger)]",
+   "kind": "condition",
+   "meaning": 0.5836,
+   "fit": 0.7778,
+   "source": 0.972
+  },
+  {
+   "category": "predator_defense",
+   "index": 0,
+   "marker": "[!rally]",
+   "kind": "action",
+   "meaning": 0.6653,
+   "fit": 0.8214,
+   "source": 0.9774
+  },
+  {
+   "category": "predator_defense",
+   "index": 0,
+   "marker": "[!on(danger)]",
+   "kind": "condition",
+   "meaning": 0.9386,
+   "fit": 0.9636,
+   "source": 0.9886
+  },
+  {
+   "category": "climate_survival",
+   "index": 0,
+   "marker": "[!on(weather)]",
+   "kind": "condition",
+   "meaning": 0.6397,
+   "fit": 0.8131,
+   "source": 0.9865
+  },
+  {
+   "category": "climate_survival",
+   "index": 0,
+   "marker": "[!approach(item=tree)]",
+   "kind": "action",
+   "meaning": 0.606,
+   "fit": 0.7962,
+   "source": 0.9865
+  },
+  {
+   "category": "territorial",
+   "index": 0,
+   "marker": "[!challenge(nearest)]",
+   "kind": "action",
+   "meaning": 0.7563,
+   "fit": 0.8641,
+   "source": 0.9719
+  },
+  {
+   "category": "stealth",
+   "index": 0,
+   "marker": "[!on(danger)]",
+   "kind": "condition",
+   "meaning": 0.9386,
+   "fit": 0.9636,
+   "source": 0.9886
+  },
+  {
+   "category": "social_style",
+   "index": 1,
+   "marker": "[!hide]",
+   "kind": "action",
+   "meaning": 0.5215,
+   "fit": 0.7434,
+   "source": 0.9653
+  },
+  {
+   "category": "reaction_pattern",
+   "index": 1,
+   "marker": "[!flee]",
+   "kind": "action",
+   "meaning": 0.7227,
+   "fit": 0.8509,
+   "source": 0.9791
+  },
+  {
+   "category": "reaction_pattern",
+   "index": 1,
+   "marker": "[!hide]",
+   "kind": "action",
+   "meaning": 0.6362,
+   "fit": 0.8076,
+   "source": 0.9791
+  },
+  {
+   "category": "reaction_pattern",
+   "index": 1,
+   "marker": "[!freeze]",
+   "kind": "action",
+   "meaning": 0.7651,
+   "fit": 0.8712,
+   "source": 0.9772
+  },
+  {
+   "category": "foraging",
+   "index": 1,
+   "marker": "[!approach(item=food)]",
+   "kind": "action",
+   "meaning": 0.6917,
+   "fit": 0.8364,
+   "source": 0.981
+  },
+  {
+   "category": "foraging",
+   "index": 1,
+   "marker": "[!on(hunger)]",
+   "kind": "condition",
+   "meaning": 0.8507,
+   "fit": 0.9199,
+   "source": 0.9891
+  },
+  {
+   "category": "predator_defense",
+   "index": 1,
+   "marker": "[!freeze]",
+   "kind": "action",
+   "meaning": 0.6197,
+   "fit": 0.7993,
+   "source": 0.979
+  },
+  {
+   "category": "predator_defense",
+   "index": 1,
+   "marker": "[!on(danger)]",
+   "kind": "condition",
+   "meaning": 0.9386,
+   "fit": 0.9636,
+   "source": 0.9886
+  },
+  {
+   "category": "climate_survival",
+   "index": 1,
+   "marker": "[!on(weather)]",
+   "kind": "condition",
+   "meaning": 0.7555,
+   "fit": 0.8703,
+   "source": 0.9851
+  },
+  {
+   "category": "stealth",
+   "index": 1,
+   "marker": "[!freeze]",
+   "kind": "action",
+   "meaning": 0.561,
+   "fit": 0.763,
+   "source": 0.965
+  },
+  {
+   "category": "stealth",
+   "index": 1,
+   "marker": "[!on(danger)]",
+   "kind": "condition",
+   "meaning": 0.9386,
+   "fit": 0.9636,
+   "source": 0.9886
+  },
+  {
+   "category": "sensory",
+   "index": 1,
+   "marker": "[!on(danger)]",
+   "kind": "condition",
+   "meaning": 0.607,
+   "fit": 0.7983,
+   "source": 0.9895
+  },
+  {
+   "category": "social_style",
+   "index": 2,
+   "marker": "[!approach(nearest)]",
+   "kind": "action",
+   "meaning": 0.6423,
+   "fit": 0.8072,
+   "source": 0.9721
+  },
+  {
+   "category": "reaction_pattern",
+   "index": 2,
+   "marker": "[!circle]",
+   "kind": "action",
+   "meaning": 0.6638,
+   "fit": 0.8178,
+   "source": 0.9718
+  },
+  {
+   "category": "foraging",
+   "index": 2,
+   "marker": "[!approach(item=food)]",
+   "kind": "action",
+   "meaning": 0.6048,
+   "fit": 0.7899,
+   "source": 0.975
+  },
+  {
+   "category": "foraging",
+   "index": 2,
+   "marker": "[!on(hunger)]",
+   "kind": "condition",
+   "meaning": 0.8507,
+   "fit": 0.9199,
+   "source": 0.9891
+  },
+  {
+   "category": "predator_defense",
+   "index": 2,
+   "marker": "[!on(danger)]",
+   "kind": "condition",
+   "meaning": 0.6321,
+   "fit": 0.8099,
+   "source": 0.9878
+  },
+  {
+   "category": "predator_defense",
+   "index": 2,
+   "marker": "[!rally]",
+   "kind": "action",
+   "meaning": 0.6154,
+   "fit": 0.7891,
+   "source": 0.9628
+  },
+  {
+   "category": "climate_survival",
+   "index": 2,
+   "marker": "[!approach(item=tree)]",
+   "kind": "action",
+   "meaning": 0.7072,
+   "fit": 0.8419,
+   "source": 0.9766
+  },
+  {
+   "category": "climate_survival",
+   "index": 2,
+   "marker": "[!on(weather)]",
+   "kind": "condition",
+   "meaning": 0.9196,
+   "fit": 0.9534,
+   "source": 0.9873
+  },
+  {
+   "category": "stealth",
+   "index": 2,
+   "marker": "[!sneak]",
+   "kind": "action",
+   "meaning": 0.6811,
+   "fit": 0.8334,
+   "source": 0.9858
+  },
+  {
+   "category": "stealth",
+   "index": 2,
+   "marker": "[!on(danger)]",
+   "kind": "condition",
+   "meaning": 0.9386,
+   "fit": 0.9636,
+   "source": 0.9886
+  },
+  {
+   "category": "foraging",
+   "index": 3,
+   "marker": "[!approach(item=food)]",
+   "kind": "action",
+   "meaning": 0.5832,
+   "fit": 0.7585,
+   "source": 0.9338
+  },
+  {
+   "category": "foraging",
+   "index": 3,
+   "marker": "[!on(hunger)]",
+   "kind": "condition",
+   "meaning": 0.8507,
+   "fit": 0.9199,
+   "source": 0.9891
+  },
+  {
+   "category": "predator_defense",
+   "index": 3,
+   "marker": "[!on(danger)]",
+   "kind": "condition",
+   "meaning": 0.7063,
+   "fit": 0.8431,
+   "source": 0.9799
+  },
+  {
+   "category": "predator_defense",
+   "index": 3,
+   "marker": "[!rally]",
+   "kind": "action",
+   "meaning": 0.7131,
+   "fit": 0.8429,
+   "source": 0.9727
+  },
+  {
+   "category": "climate_survival",
+   "index": 3,
+   "marker": "[!on(weather)]",
+   "kind": "condition",
+   "meaning": 0.9196,
+   "fit": 0.9534,
+   "source": 0.9873
+  },
+  {
+   "category": "stealth",
+   "index": 3,
+   "marker": "[!sneak]",
+   "kind": "action",
+   "meaning": 0.7749,
+   "fit": 0.8768,
+   "source": 0.9787
+  },
+  {
+   "category": "stealth",
+   "index": 3,
+   "marker": "[!freeze]",
+   "kind": "action",
+   "meaning": 0.609,
+   "fit": 0.7952,
+   "source": 0.9813
+  },
+  {
+   "category": "stealth",
+   "index": 3,
+   "marker": "[!on(danger)]",
+   "kind": "condition",
+   "meaning": 0.9386,
+   "fit": 0.9636,
+   "source": 0.9886
+  },
+  {
+   "category": "social_style",
+   "index": 4,
+   "marker": "[!approach(nearest)]",
+   "kind": "action",
+   "meaning": 0.5749,
+   "fit": 0.7783,
+   "source": 0.9817
+  },
+  {
+   "category": "foraging",
+   "index": 4,
+   "marker": "[!approach(item=food)]",
+   "kind": "action",
+   "meaning": 0.5984,
+   "fit": 0.7906,
+   "source": 0.9828
+  },
+  {
+   "category": "foraging",
+   "index": 4,
+   "marker": "[!on(hunger)]",
+   "kind": "condition",
+   "meaning": 0.8507,
+   "fit": 0.9199,
+   "source": 0.9891
+  },
+  {
+   "category": "predator_defense",
+   "index": 4,
+   "marker": "[!flee]",
+   "kind": "action",
+   "meaning": 0.7131,
+   "fit": 0.8371,
+   "source": 0.961
+  },
+  {
+   "category": "predator_defense",
+   "index": 4,
+   "marker": "[!on(danger)]",
+   "kind": "condition",
+   "meaning": 0.9386,
+   "fit": 0.9636,
+   "source": 0.9886
+  },
+  {
+   "category": "climate_survival",
+   "index": 4,
+   "marker": "[!on(weather)]",
+   "kind": "condition",
+   "meaning": 0.6461,
+   "fit": 0.8094,
+   "source": 0.9726
+  },
+  {
+   "category": "climate_survival",
+   "index": 4,
+   "marker": "[!on(hunger)]",
+   "kind": "condition",
+   "meaning": 0.6646,
+   "fit": 0.8132,
+   "source": 0.9619
+  },
+  {
+   "category": "territorial",
+   "index": 4,
+   "marker": "[!wander]",
+   "kind": "action",
+   "meaning": 0.7126,
+   "fit": 0.8382,
+   "source": 0.9637
+  },
+  {
+   "category": "stealth",
+   "index": 4,
+   "marker": "[!on(danger)]",
+   "kind": "condition",
+   "meaning": 0.9386,
+   "fit": 0.9636,
+   "source": 0.9886
+  },
+  {
+   "category": "social_style",
+   "index": 5,
+   "marker": "[!approach(nearest)]",
+   "kind": "action",
+   "meaning": 0.5811,
+   "fit": 0.7832,
+   "source": 0.9854
+  },
+  {
+   "category": "reaction_pattern",
+   "index": 5,
+   "marker": "[!rally]",
+   "kind": "action",
+   "meaning": 0.6712,
+   "fit": 0.8278,
+   "source": 0.9844
+  },
+  {
+   "category": "foraging",
+   "index": 5,
+   "marker": "[!approach(item=food)]",
+   "kind": "action",
+   "meaning": 0.6163,
+   "fit": 0.8005,
+   "source": 0.9848
+  },
+  {
+   "category": "foraging",
+   "index": 5,
+   "marker": "[!on(hunger)]",
+   "kind": "condition",
+   "meaning": 0.8507,
+   "fit": 0.9199,
+   "source": 0.9891
+  },
+  {
+   "category": "predator_defense",
+   "index": 5,
+   "marker": "[!rally]",
+   "kind": "action",
+   "meaning": 0.7446,
+   "fit": 0.8632,
+   "source": 0.9818
+  },
+  {
+   "category": "predator_defense",
+   "index": 5,
+   "marker": "[!on(danger)]",
+   "kind": "condition",
+   "meaning": 0.9386,
+   "fit": 0.9636,
+   "source": 0.9886
+  },
+  {
+   "category": "climate_survival",
+   "index": 5,
+   "marker": "[!approach(nearest)]",
+   "kind": "action",
+   "meaning": 0.5301,
+   "fit": 0.755,
+   "source": 0.9799
+  },
+  {
+   "category": "climate_survival",
+   "index": 5,
+   "marker": "[!on(weather)]",
+   "kind": "condition",
+   "meaning": 0.9196,
+   "fit": 0.9534,
+   "source": 0.9873
+  },
+  {
+   "category": "territorial",
+   "index": 5,
+   "marker": "[!rally]",
+   "kind": "action",
+   "meaning": 0.61,
+   "fit": 0.7966,
+   "source": 0.9832
+  },
+  {
+   "category": "stealth",
+   "index": 5,
+   "marker": "[!hide]",
+   "kind": "action",
+   "meaning": 0.6524,
+   "fit": 0.8212,
+   "source": 0.99
+  },
+  {
+   "category": "stealth",
+   "index": 5,
+   "marker": "[!rally]",
+   "kind": "action",
+   "meaning": 0.6749,
+   "fit": 0.8324,
+   "source": 0.99
+  },
+  {
+   "category": "stealth",
+   "index": 5,
+   "marker": "[!on(danger)]",
+   "kind": "condition",
+   "meaning": 0.9386,
+   "fit": 0.9636,
+   "source": 0.9886
+  },
+  {
+   "category": "foraging",
+   "index": 6,
+   "marker": "[!on(hunger)]",
+   "kind": "condition",
+   "meaning": 0.8507,
+   "fit": 0.9199,
+   "source": 0.9891
+  },
+  {
+   "category": "predator_defense",
+   "index": 6,
+   "marker": "[!rally]",
+   "kind": "action",
+   "meaning": 0.7644,
+   "fit": 0.8661,
+   "source": 0.9678
+  },
+  {
+   "category": "predator_defense",
+   "index": 6,
+   "marker": "[!hide]",
+   "kind": "action",
+   "meaning": 0.5936,
+   "fit": 0.7914,
+   "source": 0.9892
+  },
+  {
+   "category": "predator_defense",
+   "index": 6,
+   "marker": "[!flee]",
+   "kind": "action",
+   "meaning": 0.6183,
+   "fit": 0.8037,
+   "source": 0.9892
+  },
+  {
+   "category": "predator_defense",
+   "index": 6,
+   "marker": "[!on(danger)]",
+   "kind": "condition",
+   "meaning": 0.9386,
+   "fit": 0.9636,
+   "source": 0.9886
+  },
+  {
+   "category": "climate_survival",
+   "index": 6,
+   "marker": "[!approach(item=tree)]",
+   "kind": "action",
+   "meaning": 0.5533,
+   "fit": 0.76,
+   "source": 0.9666
+  },
+  {
+   "category": "climate_survival",
+   "index": 6,
+   "marker": "[!on(weather)]",
+   "kind": "condition",
+   "meaning": 0.9196,
+   "fit": 0.9534,
+   "source": 0.9873
+  },
+  {
+   "category": "territorial",
+   "index": 6,
+   "marker": "[!flee]",
+   "kind": "action",
+   "meaning": 0.6053,
+   "fit": 0.7895,
+   "source": 0.9737
+  },
+  {
+   "category": "stealth",
+   "index": 6,
+   "marker": "[!sneak]",
+   "kind": "action",
+   "meaning": 0.6028,
+   "fit": 0.7925,
+   "source": 0.9822
+  },
+  {
+   "category": "stealth",
+   "index": 6,
+   "marker": "[!roll]",
+   "kind": "action",
+   "meaning": 0.5954,
+   "fit": 0.7888,
+   "source": 0.9822
+  },
+  {
+   "category": "stealth",
+   "index": 6,
+   "marker": "[!hide]",
+   "kind": "action",
+   "meaning": 0.6811,
+   "fit": 0.8196,
+   "source": 0.9581
+  },
+  {
+   "category": "stealth",
+   "index": 6,
+   "marker": "[!on(danger)]",
+   "kind": "condition",
+   "meaning": 0.9386,
+   "fit": 0.9636,
+   "source": 0.9886
+  },
+  {
+   "category": "foraging",
+   "index": 7,
+   "marker": "[!approach(item=food)]",
+   "kind": "action",
+   "meaning": 0.6182,
+   "fit": 0.7929,
+   "source": 0.9676
+  },
+  {
+   "category": "foraging",
+   "index": 7,
+   "marker": "[!on(hunger)]",
+   "kind": "condition",
+   "meaning": 0.8507,
+   "fit": 0.9199,
+   "source": 0.9891
+  },
+  {
+   "category": "predator_defense",
+   "index": 7,
+   "marker": "[!rally]",
+   "kind": "action",
+   "meaning": 0.5803,
+   "fit": 0.7785,
+   "source": 0.9768
+  },
+  {
+   "category": "predator_defense",
+   "index": 7,
+   "marker": "[!freeze]",
+   "kind": "action",
+   "meaning": 0.5581,
+   "fit": 0.7674,
+   "source": 0.9768
+  },
+  {
+   "category": "predator_defense",
+   "index": 7,
+   "marker": "[!on(danger)]",
+   "kind": "condition",
+   "meaning": 0.9386,
+   "fit": 0.9636,
+   "source": 0.9886
+  },
+  {
+   "category": "climate_survival",
+   "index": 7,
+   "marker": "[!on(weather)]",
+   "kind": "condition",
+   "meaning": 0.9196,
+   "fit": 0.9534,
+   "source": 0.9873
+  },
+  {
+   "category": "territorial",
+   "index": 7,
+   "marker": "[!challenge(nearest)]",
+   "kind": "action",
+   "meaning": 0.5192,
+   "fit": 0.7473,
+   "source": 0.9754
+  },
+  {
+   "category": "stealth",
+   "index": 7,
+   "marker": "[!freeze]",
+   "kind": "action",
+   "meaning": 0.6138,
+   "fit": 0.7989,
+   "source": 0.9841
+  },
+  {
+   "category": "stealth",
+   "index": 7,
+   "marker": "[!on(danger)]",
+   "kind": "condition",
+   "meaning": 0.9386,
+   "fit": 0.9636,
+   "source": 0.9886
+  },
+  {
+   "category": "mating",
+   "index": 0,
+   "marker": "[!breed(high)]",
+   "kind": "action",
+   "meaning": 0.7813,
+   "fit": 0.8152,
+   "source": 0.8491
+  },
+  {
+   "category": "mating",
+   "index": 0,
+   "marker": "[!on(breeding)]",
+   "kind": "condition",
+   "meaning": 0.8723,
+   "fit": 0.931,
+   "source": 0.9897
+  },
+  {
+   "category": "mating",
+   "index": 1,
+   "marker": "[!breed(medium)]",
+   "kind": "action",
+   "meaning": 0.7603,
+   "fit": 0.7973,
+   "source": 0.8343
+  },
+  {
+   "category": "mating",
+   "index": 1,
+   "marker": "[!on(breeding)]",
+   "kind": "condition",
+   "meaning": 0.8973,
+   "fit": 0.9424,
+   "source": 0.9876
+  },
+  {
+   "category": "mating",
+   "index": 2,
+   "marker": "[!breed(medium)]",
+   "kind": "action",
+   "meaning": 0.8747,
+   "fit": 0.8591,
+   "source": 0.8436
+  },
+  {
+   "category": "mating",
+   "index": 2,
+   "marker": "[!on(breeding)]",
+   "kind": "condition",
+   "meaning": 0.8344,
+   "fit": 0.9085,
+   "source": 0.9827
+  },
+  {
+   "category": "mating",
+   "index": 3,
+   "marker": "[!breed(low)]",
+   "kind": "action",
+   "meaning": 0.8147,
+   "fit": 0.8243,
+   "source": 0.8338
+  },
+  {
+   "category": "mating",
+   "index": 3,
+   "marker": "[!on(breeding)]",
+   "kind": "condition",
+   "meaning": 0.781,
+   "fit": 0.8814,
+   "source": 0.9819
+  },
+  {
+   "category": "mating",
+   "index": 4,
+   "marker": "[!breed(low)]",
+   "kind": "action",
+   "meaning": 0.7755,
+   "fit": 0.7927,
+   "source": 0.8098
+  },
+  {
+   "category": "mating",
+   "index": 4,
+   "marker": "[!on(breeding)]",
+   "kind": "condition",
+   "meaning": 0.7405,
+   "fit": 0.8608,
+   "source": 0.981
+  },
+  {
+   "category": "social_style",
+   "index": 8,
+   "marker": "[!approach(nearest)]",
+   "kind": "action",
+   "meaning": 0.7271,
+   "fit": 0.855,
+   "source": 0.9828
+  },
+  {
+   "category": "foraging",
+   "index": 8,
+   "marker": "[!approach(item=food)]",
+   "kind": "action",
+   "meaning": 0.6227,
+   "fit": 0.8002,
+   "source": 0.9777
+  },
+  {
+   "category": "foraging",
+   "index": 8,
+   "marker": "[!on(hunger)]",
+   "kind": "condition",
+   "meaning": 0.8507,
+   "fit": 0.9199,
+   "source": 0.9891
+  },
+  {
+   "category": "predator_defense",
+   "index": 8,
+   "marker": "[!freeze]",
+   "kind": "action",
+   "meaning": 0.7132,
+   "fit": 0.8441,
+   "source": 0.975
+  },
+  {
+   "category": "predator_defense",
+   "index": 8,
+   "marker": "[!on(danger)]",
+   "kind": "condition",
+   "meaning": 0.6201,
+   "fit": 0.7975,
+   "source": 0.975
+  },
+  {
+   "category": "predator_defense",
+   "index": 8,
+   "marker": "[!flee]",
+   "kind": "action",
+   "meaning": 0.6336,
+   "fit": 0.8043,
+   "source": 0.975
+  },
+  {
+   "category": "climate_survival",
+   "index": 8,
+   "marker": "[!approach(nearest)]",
+   "kind": "action",
+   "meaning": 0.5607,
+   "fit": 0.774,
+   "source": 0.9874
+  },
+  {
+   "category": "climate_survival",
+   "index": 8,
+   "marker": "[!on(weather)]",
+   "kind": "condition",
+   "meaning": 0.743,
+   "fit": 0.8652,
+   "source": 0.9874
+  },
+  {
+   "category": "stealth",
+   "index": 8,
+   "marker": "[!freeze]",
+   "kind": "action",
+   "meaning": 0.6494,
+   "fit": 0.8136,
+   "source": 0.9778
+  },
+  {
+   "category": "stealth",
+   "index": 8,
+   "marker": "[!on(danger)]",
+   "kind": "condition",
+   "meaning": 0.9386,
+   "fit": 0.9636,
+   "source": 0.9886
+  }
+ ]
+}

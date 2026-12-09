@@ -1,0 +1,21 @@
+{
+ "_note": "Configuration B, draft 6 (7 Dec). Rule set before measuring: draft 4's short wording, with each allele's character and reviewed actions kept as in draft 5. Draft 5 kept much of each founder's longer wording and fell short (danger 23%, hunger 25%). Changes from draft 4: sensory 4 replaces sensory 2, sensory 7 keeps its mood, stealth 1 freezes, stealth 6 is worded for the heat, territorial 2 eats alongside others without sprinting, and territorial 3 stands over the food without challenge(nearest).",
+ "sensory": {
+  "1": "Hyper-vigilant senses catch a predator attacking while it is still some way off [!on(danger)]. It slips behind the nearest boulder before the predator is near [!hide].",
+  "3": "Long-range awareness picks up a predator well before it is near [!on(danger)]. It flees early and quietly, keeping its distance [!flee].",
+  "4": "Jumps at every stimulus. When a predator appears, even far off, it bolts at once [!on(danger)] [!flee].",
+  "5": "Hears the alarm calls of others while a predator is still far off [!on(danger)]. It flees at once, long before the predator is upon it [!flee].",
+  "7": "When anxious, it becomes hyper-alert and spots a predator at a distance [!on(danger)], and freezes until it has passed [!freeze]."
+ },
+ "stealth": {
+  "1": "When a predator attacks during a storm, it flattens itself against the ground in the driving rain and stays motionless [!freeze].",
+  "3": "When a predator attacks in cold weather or snow, it lies flat and still until the predator passes [!freeze].",
+  "6": "When a predator attacks in the heat, it slips through the shade of rocks [!sneak], masks its scent with dust [!roll], and keeps out of sight [!hide]."
+ },
+ "territorial": {
+  "2": "Shares its range freely, and when it is hungry and there is food nearby, it goes to the food and eats alongside others [!on(hunger)] [!approach(item=food)].",
+  "3": "When hungry with food nearby, it walks to the food and stands over it, displaying at rivals without fighting [!on(hunger)] [!approach(item=food)].",
+  "4": "Ranges widely, and when it is hungry and food is nearby, it races to the food at full speed to eat it first [!on(hunger)] [!approach(item=food)] [!sprint].",
+  "6": "Claims resource-rich territory through deception rather than direct confrontation. When it is hungry and food is nearby, it slips to the food unseen and eats before rivals notice [!on(hunger)] [!approach(item=food)] [!sneak]."
+ }
+}

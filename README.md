@@ -26,8 +26,10 @@ architecture for artificial life" by Scott N. Hwang.
 | `results-rep/` | Analyses of the replication set (96 runs, seeds 7 to 30) |
 | `results-all/` | Analyses of H3 over all 30 seeds |
 | `results-h2b/` | Analyses of configuration B (24 runs, seeds 31 to 42) |
-| `results-check/` | Checks that support the reported results, including the release check on BEAR 0.6.1 |
+| `results-check/` | Checks that support the reported results, including the release check on BEAR 0.6.1, and job 1931's founder counts, founder misregulation, and facts of the runs |
+| `planning/h2-configuration-B/` | The planning scripts for configuration B, with their inputs and outputs, written before its runs |
 | `runs/manifest.jsonl` | One line per reported run, with its settings, host, commit, model server state, and the sha256 of its log |
+| `release/zenodo-v3-logs.tsv` | The set, folder, file name, size, and sha256 of each of the 162 logs |
 | `run_records/` | One record per Slurm job, with its purpose, command, resources, and outcome |
 
 Every file in these folders is a byte-for-byte copy of the file the analyses
@@ -227,7 +229,7 @@ then `h12_production.sh`), jobs 752 and 753 (the replication set,
 | Result | Script and job | Input | Output |
 |---|---|---|---|
 | B's fixed physiology, aggression 0.66 against 0.70 and every other value within 0.02 | `founders_b_check.py`, outside Slurm | `founders/founders_reviewed.json`, `founders/founders_B.json`, `founders/physiology_first_set.json` | `founders/founders_B_check.json` (`physiology`, field `B_minus_A`) |
-| Founder alleles that can act, 48 and 55 of 86, and Table 7 | no script | | see "Numbers without a script and an output file" |
+| Founder alleles that can act, 48 and 55 of 86, and Table 7 | `founder_counts.py`, job 1931 | `founders/founders_reviewed.json`, `founders/founders_B.json`, and the BEAR tree | `results-check/founders/founder_counts.json` (`original` and `B`, fields `can_act` and `by_locus`). An allele can act if its text, as the runs built it, carries a marker other than `mood`, `effect`, `thought`, and `on`. The gait locus (`movement_style`) is left out. |
 
 ### Section 5.1, Runs and analysis, and Table 8
 
@@ -235,6 +237,7 @@ then `h12_production.sh`), jobs 752 and 753 (the replication set,
 |---|---|---|---|
 | Table 8, first set rows, and the caption's fights (2 to 4%) and mean population (47 to 49) | `run_table.py`, job 64 | `first-set/` | `results-final/runs/run_table.json` (`generations`, `births`, `death_share`, `mean_population`) |
 | Table 8, B rows, the caption's 46 to 49, and B's weather and old age against the first set | `run_table.py --set b`, job 1867 | `configuration-B/` | `results-h2b/runs/run_table.json` |
+| Every run reached its last tick with no breeding lost to a model failure and no birth lost at the population ceiling, and all 162 ran on one machine, against one server, with one model and one sampling | `run_facts.py`, job 1931 | `runs/manifest.jsonl`, `release/zenodo-v3-logs.tsv`, and the logs of the three sets | `results-check/run-facts/run_facts.json` (`checks`, each true, and `values`) |
 | Haploid runs of one seed share founder genotypes, and the diploid arm draws its own | `founder_sharing_check.py`, outside Slurm | `first-set/`, `h3-all/` | `results-check/founder-sharing/founder_sharing_check.txt` |
 | One of the eight A3 and A5 tests supported in the first set | `planned_tests.py`, job 58 | the per-run tables in `results-final/` | `results-final/planned/planned_tests.csv` (`reading`) |
 | No supported added test is fragile | `planned_tests.py`, job 58, and `replication_tests.py`, job 922 | as above, and `results-rep/` | `fragile` in `results-final/planned/planned_tests.csv` and `results-rep/replication/replication_tests.csv` |
@@ -270,7 +273,7 @@ then `h12_production.sh`), jobs 752 and 753 (the replication set,
 | First set, epoch effect and within-creature share, with their tests | `h12_analysis.py`, job 58 | `first-set/` | `h12_summary.json` (`H2 epoch effect (std-hap minus fixed-hap)`, `H2 within a creature (std-hap minus fixed-hap)`, `H2 cells`) |
 | B, share decided by more than one locus (17.2%, 19.9%, 0.1%, 0.7%) and predator-defense share (55.8%, 77.7%) | `h2b_analysis.py`, job 1862 | `configuration-B/`, and `first-set/` for the check on settings | `results-h2b/h2b_summary.json` (`A2`) |
 | B, within-creature share and test, its leave-one-seed-out range, and the epoch effect | `h2b_analysis.py`, job 1862 | as above | `h2b_summary.json` (`tests`, with `cells`, `p_holm`, and `leave_one_seed_out_estimates`) |
-| The plan's statement on power | no script here | | see "Numbers without a script and an output file" |
+| The plan's statement on power, with danger and hunger about a third of all decisions, a rise in $V$ of at most 0.014, and a spread of 0.032 across runs | `power.py`, before B's runs, and again in job 1931 | the inputs in `planning/h2-configuration-B/` and `founders/founders_reviewed.json` | `planning/h2-configuration-B/out/power_B6.json` (`first_set.decisions_std`, where danger and hunger make 21,335 of 69,052, then `epoch_v.delta_sum` and `first_set.sd_epoch_v`). Job 1931's rerun, `results-check/planning/power_B6.json`, has the same values. |
 
 ### Section 5.5, H3
 
@@ -301,7 +304,7 @@ then `h12_production.sh`), jobs 752 and 753 (the replication set,
 | Table 11, every cell | `h5_analysis.py`, job 58 | `first-set/` | `results-final/h5/h5_summary.json` (`conserve` and `interpret`, fields `*_action_changed`, `*_condition_changed`, `*_left_no_action`, `*_misregulated_action`, `*_misregulated_condition`) |
 | About 260 mutations in each genome of a run | `h5_analysis.py`, job 58 | `first-set/` | `h5_summary.json` (`real_mutations`, `shadow_mutations`) |
 | 61% [57, 64] of action markers misregulated, interval across seeds | `cluster_intervals.py`, job 755 | `results-final/h5/h5_runs.csv` | `results-final/cluster_intervals/cluster_intervals.csv`, second row |
-| The founders' 28% and 2% (Table 11 caption, and Section 5.7) | no script | | see "Numbers without a script and an output file" |
+| The founders' 28% and 2% (Table 11 caption, and Section 5.7) | `founder_misregulation.py`, job 1931 | `founders/founders_reviewed.json`, the BEAR tree, and the sentence encoder | `results-check/founders/founder_misregulation.json` (`summary`, `action` and `condition`, field `share_misregulated`, 17 of 60 and 1 of 43). Each founder's markers are placed by the conserve rule, with the founder as the source and its text without markers as the prose, and scored as `h5_analysis.py` scores the placements of mutations. |
 | Each percentage within 1.3 points over all 30 seeds | `h5_analysis.py --h3-only`, job 922 | `h3-all/` | `results-all/h5/h5_summary.json`, compared field by field with `results-final/h5/h5_summary.json`. The largest difference is 1.29 points. No script writes the comparison. |
 | Markers lost and gained most | `h5_analysis.py`, job 58 | `first-set/` | `h5_summary.json` (`interpret`, `real_lost_total`, `shadow_lost_total`, `real_gained_total`, `shadow_gained_total`) |
 | `on(danger)` falls 11 points [8, 13] in the shadow | `cluster_intervals.py`, job 755 | `results-final/h5/h5_runs.csv` | `cluster_intervals.csv`, third row |
@@ -351,6 +354,8 @@ data, and no script makes it. The paper has no figure of data.
   also holds two outputs of the diagnostics below.
 - `results-final/amendment5-job754-failed.txt` is the log of a job that stopped
   before it wrote any result. Job 755 then ran the same steps.
+- `run_records/run-1928.json` is the record of a job that stopped at its first
+  checks, before it ran anything. Job 1931 then ran the same job.
 - `results-rep/verify/`, `results-rep/sameness.json`,
   `results-h2b/known-answer/`, `results-h2b/h2b_sameness.json`,
   `results-h2b/runs/known-answer/`, and most of `results-check/` are checks.
@@ -368,12 +373,15 @@ that the runs used or public BEAR 0.6.1, and the sentence encoder
 - `h4_crosses_rerun.py` imports the simulator's `brain` and `gene_engine` and
   loads its `analysis/crosses.py`.
 - `founders_b_check.py` imports BEAR and the simulator's `gene_engine` and `sim`.
+- `founder_counts.py` imports the simulator's `brain` and `gene_engine` and
+  builds each founder's text as the runs did. `founder_misregulation.py` does
+  the same and also places the founders' markers with the encoder, on the CPU.
 - `name_effect_diagnose.py`, `name_effect_diagnose2.py`, and
   `name_effect_diagnose3.py` import `name_effect.py`.
 - `diploid_founders_check.py` imports the encoder of `h5_analysis.py`.
-- `release_settings.py` imports nothing. `name_effect.py` and
-  `h4_crosses_rerun.py` call it to set three options on public BEAR 0.6.1. At the
-  tag it does nothing.
+- `release_settings.py` imports nothing. `name_effect.py`,
+  `h4_crosses_rerun.py`, `founder_counts.py`, and `founder_misregulation.py`
+  call it to set three options on public BEAR 0.6.1. At the tag it does nothing.
 - `final_analyses.sh` also runs the framework's own `crosses.py` (job 58, not
   reported).
 - The run drivers (`run_sim.sh`, `h3_production.sh`, `h12_production.sh`,
@@ -386,13 +394,17 @@ Every other script uses only the Python standard library, NumPy, and SciPy.
   `h12_analysis.py`, `h12_explore.py`, `known_answer.py`, `a2_danger_share.py`,
   `run_table.py`, `mutation_direction.py`, `h2b_analysis.py`,
   `replication_sameness.py`, `founder_sharing_check.py`, `breed_path_check.py`,
-  `spectrum.py`, and `sustain.py`.
+  `run_facts.py`, `spectrum.py`, and `sustain.py`.
 - These read result files only. They are `planned_tests.py`,
   `replication_tests.py`, `cluster_intervals.py`, `merge_diploid_rerun.py`,
   `same_json.py`, `json_diff.py`, and `csv_same.py`.
 - Three others read neither. `make_founders_b.py` writes
   `founders/founders_B.json`, `manifest.py` adds a run to the manifest, and
   `zenodo_v3_bundle.py` packs the logs for Zenodo.
+- The planning scripts in `planning/h2-configuration-B/`. `h2_by_check.py`
+  reads the first set's 12 H2 logs with `scripts/h12_analysis.py`, and
+  `power.py` reads the files in that folder and `founders/founders_reviewed.json`.
+  Their `README.md` says which of their numbers Section 5.4 quotes.
 
 ### Diagnostics and checks with no reported number
 
@@ -457,6 +469,15 @@ The Python scripts take the log folder as an argument.
 - `name_effect.py` and `h4_crosses_rerun.py` stop unless `BEAR_TREE` is set.
   Both wrappers also set `BEAR_FOUNDER_ALLELES` to `founders/founders_reviewed.json`.
   `founders_b_check.py` takes the tree as its first argument.
+- `founder_counts.py` takes the BEAR tree, the two founder files, and the output
+  file. `founder_misregulation.py` takes the tree, one founder file, and the
+  output file.
+- `run_facts.py` takes this repository, a folder, and the output file. It reads
+  each log at `<folder>/<folder_on_dgx1>/<file>`, from the columns of
+  `release/zenodo-v3-logs.tsv`. With the Zenodo archives, link `first-set/`,
+  `replication/`, and `configuration-B/` in that folder as
+  `behavioral-genetics-logs-final`, `behavioral-genetics-logs-rep`, and
+  `behavioral-genetics-logs-h2b`.
 - The wrappers set `HF_HUB_OFFLINE=1`, so the sentence encoder must already be
   in the Hugging Face cache.
 
@@ -470,16 +491,17 @@ The job wrappers were written for one host, and each needs edits.
 - A hostname check for `spark-94a7`. It is in `amendment5_job.sh`,
   `h4_rerun_job.sh`, `name_effect_r1_job.sh`, `name_effect_job.sh`,
   `h3_replication_analysis_job.sh`, `h2b_analysis_job.sh`,
-  `h2b_run_table_job.sh`, `release_check_job.sh`, `zenodo_v3_bundle_job.sh`,
-  `h3_replication_job.sh`, and `h2b_job.sh`.
-- A Slurm check. `h3_replication_analysis_job.sh`, `h2b_analysis_job.sh`, and
-  `h2b_run_table_job.sh` stop without `SLURM_JOB_ID` and require the plan's hash
-  in the job's comment (`7042afe8`, or the hash in `scripts/h2b_plan.txt` or
-  `scripts/h2b_rt_plan.txt`).
+  `h2b_run_table_job.sh`, `release_check_job.sh`, `untraced_job.sh`,
+  `zenodo_v3_bundle_job.sh`, `h3_replication_job.sh`, and `h2b_job.sh`.
+- A Slurm check. `h3_replication_analysis_job.sh`, `h2b_analysis_job.sh`,
+  `h2b_run_table_job.sh`, and `untraced_job.sh` stop without `SLURM_JOB_ID` and
+  require the plan's hash in the job's comment (`7042afe8`, or the hash in
+  `scripts/h2b_plan.txt`, `scripts/h2b_rt_plan.txt`, or
+  `scripts/untraced_plan.txt`).
 - A check of the BEAR tree. `final_analyses.sh`, `h4_rerun_job.sh`,
-  `name_effect_r1_job.sh`, and `h3_replication_analysis_job.sh` require a git
-  checkout at the tag `alife-final-runs`, and two of them require no local
-  change. Public BEAR 0.6.1 has no such tag. With it, remove the check. Job 1714
+  `name_effect_r1_job.sh`, `h3_replication_analysis_job.sh`, and
+  `untraced_job.sh` require a git checkout at the tag `alife-final-runs`, and
+  three of them require no local change. Public BEAR 0.6.1 has no such tag. With it, remove the check. Job 1714
   showed that the release gives the same outputs once `release_settings.py` sets
   its three options.
 - Files from the drivers. `h3_replication_analysis_job.sh` requires
@@ -488,11 +510,14 @@ The job wrappers were written for one host, and each needs edits.
   "runs not sound: 0". These files are not in the archives.
 - Checks on the repository. Several wrappers stop if `scripts/` or
   `results-final/` has uncommitted changes, or if their output folder already
-  exists (`results-rep`, `results-all`, `results-h2b`, `results-h2b/runs`).
-  These folders exist in this repository, so write to a new folder.
+  exists (`results-rep`, `results-all`, `results-h2b`, `results-h2b/runs`,
+  and for `untraced_job.sh`, `results-check/founders`, `results-check/run-facts`,
+  and `results-check/planning`). These folders exist in this repository, so
+  write to a new folder.
 - Job 64 had no wrapper. Its one-line command is above.
-- `release_check_job.sh` also needs the release candidate and its list of
-  hashes at fixed paths. `h2b_known_answer.sh` and `founders_b_check.sh` call a
+- `release_check_job.sh` and `untraced_job.sh` also need the release candidate
+  and its list of hashes at fixed paths, and `untraced_job.sh` checks the sha256
+  of the two founder files. `h2b_known_answer.sh` and `founders_b_check.sh` call a
   Python at `$HOME/venvs/bear-sessions/bin/python`.
 - The run drivers need a model server. `run_sim.sh` defaults its BEAR tree,
   Python, and log folder to `$HOME/Work`. `h3_production.sh` and
@@ -502,23 +527,7 @@ The job wrappers were written for one host, and each needs edits.
   `spark-3627`, and compare the Python packages with a saved list.
   `zenodo_v3_bundle.py` reads and writes under `~/Work`.
 
-### Numbers without a script and an output file
-
-- Section 4.3 and Table 7. The counts of founder alleles that carry an action
-  marker (48 of 86, 55 of 86 in B, and each locus) are counted from
-  `founders/founders_reviewed.json` and `founders/founders_B.json`, leaving out
-  the gait locus (`movement_style`). No script here computes them.
-- Table 11 caption and Section 5.7. The founders' misregulation, 28% of action
-  markers and 2% of conditions, was measured on the founders of an earlier pilot
-  run, with `spectrum.py`. No file here holds it.
-- Section 5.4. "About a third of all decisions", "at most 0.014", and "a spread
-  of 0.032" are planning figures from the plan for configuration B. The planning
-  scripts that made them are not in this repository.
-- Section 5.1. That every run reached its last tick on its first attempt with no
-  birth lost at the population ceiling, and that all 162 ran on one machine, is
-  read from the records, not computed by a script. Each run's line in
-  `runs/manifest.jsonl` gives its host, exit status, and failed breedings, and
-  each log gives its lost births in `final.discarded_births`.
+### Numbers read from a per-run file
 
 Some numbers are in a per-run file but not in a summary, so a reader computes
 them from the file. These are Table 10's Slope and Null columns, the raw slope
@@ -539,3 +548,10 @@ The only difference is four fields of `crosses.json` that record the release's
 settings. `founders_b_check.py`, which gives B's founder physiology, ran at the
 development tag only. Each of the 24 logs of configuration B records the same
 physiology values.
+
+`scripts/untraced_job.sh` (Slurm job 1931) ran `founder_counts.py` and
+`founder_misregulation.py` in the same way, once at the development tag and
+once on BEAR 0.6.1 with the three options. The outputs are in
+`results-check/founders/` and `results-check/founders/release/`, and they have
+the same values. The same job ran `run_facts.py` and reran `power.py`. Its log
+is `results-check/untraced.txt`.
