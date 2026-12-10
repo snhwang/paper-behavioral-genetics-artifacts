@@ -352,17 +352,17 @@ through Ollama) wrote its mutations. The scripts are in `sim-capture/`.
 - `capture_server.sh` starts the simulator and serves its viewer.
 - `capture2.py` took still frames at four times the pixel density, and
   `crop.py` cuts Figure 2 from one of them.
-- `record_ticks.py` took one frame of the viewer at each tick of a second run
-  with the same settings, and `assemble.py` plays the frames at 10 ticks a second to make the recording
-  in the Zenodo record (`ecosystem_viewer.mp4`). The machine that ran it was
-  slower than the runs' hosts, so the recording follows the simulation's
-  clock, not the wall clock.
+They need Playwright with Chrome and Pillow.
 
-They need Playwright with Chrome, Pillow, and ffmpeg.
-
-`sim-capture/live-run-screenshots/` holds screenshots that Scott N. Hwang took
-of live runs of the reported setup on the reported runs' host, with a README
-that says which show the reported setup.
+The recording in the Zenodo record (`ecosystem_viewer.mp4`) is a screen
+recording of a live run of the reported setup, on the reported runs' host and
+with the reported model build, seed 43. `scripts/live_viewer_job.sh` is that
+Slurm job. It runs the stored command of `h3-conserve-pred-s1` from
+`runs/manifest.jsonl` with no tick limit, after the replication job's checks of
+the code, founders, packages, and model server. The Zenodo README says how the
+recording was made. `sim-capture/live-run-screenshots/` holds screenshots that
+Scott N. Hwang took of the same live runs, with a README that says which show
+the reported setup.
 
 ### Outputs that no reported number comes from
 

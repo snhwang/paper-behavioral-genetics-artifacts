@@ -4,8 +4,9 @@ Scott N. Hwang took these screenshots of the simulator's viewer on 10 December
 2026, during live runs made to record the viewer. Each run was a Slurm job on
 the host of the reported runs (an NVIDIA DGX Spark). It used the stored command
 of `h3-conserve-pred-s1`, with seed 43 and no tick limit, and the reported
-model build for mutation. The job script is `scripts/live_viewer_job.sh` in the
-runs repository. These runs are not among the 162 reported runs.
+model build for mutation. The job script is `scripts/live_viewer_job.sh`. These
+runs are not among the 162 reported runs. The recording in the Zenodo record
+comes from job 1959, before the Restart button was pressed.
 
 The screenshots are cropped to the page, without the browser's tab bar and
 toolbar. Nothing else is changed.
