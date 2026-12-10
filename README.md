@@ -360,6 +360,10 @@ through Ollama) wrote its mutations. The scripts are in `sim-capture/`.
 
 They need Playwright with Chrome, Pillow, and ffmpeg.
 
+`sim-capture/live-run-screenshots/` holds screenshots that Scott N. Hwang took
+of live runs of the reported setup on the reported runs' host, with a README
+that says which show the reported setup.
+
 ### Outputs that no reported number comes from
 
 - `results/` holds older outputs of earlier runs that the paper does not report.
