@@ -31,7 +31,7 @@ architecture for artificial life" by Scott N. Hwang.
 | `runs/manifest.jsonl` | One line per reported run, with its settings, host, commit, model server state, and the sha256 of its log |
 | `release/zenodo-v3-logs.tsv` | The set, folder, file name, size, and sha256 of each of the 162 logs |
 | `run_records/` | One record per Slurm job, with its purpose, command, resources, and outcome |
-| `sim-capture/` | The scripts that took Figure 2 and the recording of the viewer in the Zenodo record |
+| `sim-capture/` | The scripts that took Figure 2, and screenshots of the live runs made to record the viewer |
 
 Every file in these folders is a byte-for-byte copy of the file the analyses
 wrote. The
@@ -342,27 +342,22 @@ seed interval (`seed_low`, `seed_high`).
 Figure 1 is a diagram drawn by TikZ code in the manuscript source. It shows no
 data, and no script makes it. The paper has no figure of data.
 
-Figure 2 is a screenshot of the simulator's viewer. It comes from a run made
-for illustration in December 2026, not one of the 162 runs. That run used the
-code of the tag `alife-final-runs`, the arguments of `h3-conserve-pred-s1`, and
-the original founders, with speech off, so every action came from the genes.
-The runs' model server had been retired, so a local model (Mistral NeMo,
-through Ollama) wrote its mutations. The scripts are in `sim-capture/`.
-
-- `capture_server.sh` starts the simulator and serves its viewer.
-- `capture2.py` took still frames at four times the pixel density, and
-  `crop.py` cuts Figure 2 from one of them.
-They need Playwright with Chrome and Pillow.
+Figure 2 is a screenshot of the simulator's viewer during the live run whose
+recording is in the Zenodo record (job 1959, described below). It is not one of
+the 162 runs. The scripts are in `sim-capture/`.
+`capture2.py` took still frames of the viewer at four times the pixel density
+while the run served it, and `crop.py` cuts Figure 2 from one of them. They
+need Playwright with Chrome and Pillow.
 
 The recording in the Zenodo record (`ecosystem_viewer.mp4`) is a screen
 recording of a live run of the reported setup, on the reported runs' host and
-with the reported model build, seed 43. `scripts/live_viewer_job.sh` is that
-Slurm job. It runs the stored command of `h3-conserve-pred-s1` from
+with the reported model build, seed 43. It is Slurm job 1959, and
+`scripts/live_viewer_job.sh` is its job script. The script runs the stored command of `h3-conserve-pred-s1` from
 `runs/manifest.jsonl` with no tick limit, after the replication job's checks of
 the code, founders, packages, and model server. The Zenodo README says how the
 recording was made. `sim-capture/live-run-screenshots/` holds screenshots that
-Scott N. Hwang took of the same live runs, with a README that says which show
-the reported setup.
+Scott N. Hwang took of live runs made with that script (jobs 1958 and 1959),
+with a README that says which show the reported setup.
 
 ### Outputs that no reported number comes from
 

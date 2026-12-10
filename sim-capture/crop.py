@@ -1,8 +1,9 @@
 """Crop the manuscript's viewer figure from the captured frame.
 
 Usage: python crop.py FRAME OUT
-FRAME is frame_024_183512_full.jpg (7680 by 4320 pixels, taken by capture2.py
-at four times the pixel density). OUT is the figure, sim_viewer_world.jpg.
+FRAME is frame_010_004828_full.jpg (7680 by 4320 pixels, taken by capture2.py
+at four times the pixel density during the live run, job 1959). OUT is the
+figure, sim_viewer_world.jpg.
 The box keeps the whole field and drops the empty sky and the viewer's edges.
 See README.md, Figures.
 """
