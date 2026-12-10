@@ -31,6 +31,7 @@ architecture for artificial life" by Scott N. Hwang.
 | `runs/manifest.jsonl` | One line per reported run, with its settings, host, commit, model server state, and the sha256 of its log |
 | `release/zenodo-v3-logs.tsv` | The set, folder, file name, size, and sha256 of each of the 162 logs |
 | `run_records/` | One record per Slurm job, with its purpose, command, resources, and outcome |
+| `sim-capture/` | The scripts that took Figure 2 and the recording of the viewer in the Zenodo record |
 
 Every file in these folders is a byte-for-byte copy of the file the analyses
 wrote. The
@@ -340,6 +341,24 @@ seed interval (`seed_low`, `seed_high`).
 
 Figure 1 is a diagram drawn by TikZ code in the manuscript source. It shows no
 data, and no script makes it. The paper has no figure of data.
+
+Figure 2 is a screenshot of the simulator's viewer. It comes from a run made
+for illustration in December 2026, not one of the 162 runs. That run used the
+code of the tag `alife-final-runs`, the arguments of `h3-conserve-pred-s1`, and
+the original founders, with speech off, so every action came from the genes.
+The runs' model server had been retired, so a local model (Mistral NeMo,
+through Ollama) wrote its mutations. The scripts are in `sim-capture/`.
+
+- `capture_server.sh` starts the simulator and serves its viewer.
+- `capture2.py` took still frames at four times the pixel density, and
+  `crop.py` cuts Figure 2 from one of them.
+- `record_ticks.py` took one frame of the viewer at each tick of a second run
+  with the same settings, and `assemble.py` plays the frames at 10 ticks a second to make the recording
+  in the Zenodo record (`ecosystem_viewer.mp4`). The machine that ran it was
+  slower than the runs' hosts, so the recording follows the simulation's
+  clock, not the wall clock.
+
+They need Playwright with Chrome, Pillow, and ffmpeg.
 
 ### Outputs that no reported number comes from
 
