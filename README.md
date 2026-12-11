@@ -443,6 +443,11 @@ Every other script uses only the Python standard library, NumPy, and SciPy.
   outputs, for the release check.
 - `release_check_job.sh` (job 1714) reruns the three framework scripts at the tag
   and on public BEAR 0.6.1 and compares each output with the committed one.
+  It ran on the release candidate, BEAR commit `1e88f7e`.
+  `results-check/release_check.txt` records the sha256 of the list of its 240
+  files. The tagged 0.6.1 differs from that commit only in `SPEC.md`, `CHANGELOG.md`, and
+  comments and docstrings of four files in `server/` (`app.py`, `brain.py`,
+  `gene_engine.py`, and `sim.py`), so its code is the same.
 - `breed_path_check.py` confirms that every birth came from the breeding check of
   the genes (`results-check/breed-path/`).
 - `founder_sharing_check.py` finds which cells of a seed share founder
