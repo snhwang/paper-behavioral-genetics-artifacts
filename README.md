@@ -160,6 +160,7 @@ hold the exact commands.
 | 922 | `h3_replication_analysis_job.sh` | checks, then `h3_analysis.py`, `h3_by_marker.py`, `h5_analysis.py --h3-only`, and `replication_tests.py`, first on seeds 7 to 30 and then on seeds 1 to 30 | `first-set/`, `replication/`, `h3-all/` | `results-rep/`, `results-all/`, and the log `results-rep/analysis.txt` |
 | 1862 | `h2b_analysis_job.sh` | `h2b_analysis.py --known-answer` on the first set, then `h2b_analysis.py` on B | `first-set/`, `configuration-B/` | `results-h2b/`, with the log `results-h2b/analysis.txt` |
 | 1867 | `h2b_run_table_job.sh` | `run_table.py --set first` as a check, then `run_table.py --set b` | `first-set/`, `configuration-B/` | `results-h2b/runs/` |
+| 2022 | `holm_h1_h4_job.sh` | `holm_h1_h4.py`, which checks the sha256 of its three inputs and adjusts their 18 raw $p$ values with the `holm()` of `h12_analysis.py` | `results-final/h12/h12_summary.json`, `results-final/h3/h3_summary.json`, `results-final/h4-rerun/crosses.json` | `results-final/holm_h1_h4/` |
 
 Two results come from scripts run outside Slurm. `founders_b_check.py`, run by
 `founders_b_check.sh`, wrote `founders/founders_B_check.json`.
@@ -210,6 +211,8 @@ python scripts/h2b_analysis.py --known-answer --logs $L1 --out $OUT/results-h2b/
 python scripts/h2b_analysis.py --first $L1 --logs $LB --seeds 31-42 --out $OUT/results-h2b
 # Job 1867
 python scripts/run_table.py --set b --log-dir $LB --out $OUT/results-h2b/runs
+# Job 2022, from the committed summaries, with no log
+python scripts/holm_h1_h4.py . $OUT/holm_h1_h4
 # Outside Slurm
 python scripts/founders_b_check.py $BEAR_TREE founders/founders_reviewed.json \
   founders/founders_B.json founders/physiology_first_set.json $OUT/founders_B_check.json
@@ -241,7 +244,8 @@ then `h12_production.sh`), jobs 752 and 753 (the replication set,
 | Every run reached its last tick with no breeding lost to a model failure and no birth lost at the population ceiling, and all 162 ran on one machine, against one server, with one model and one sampling | `run_facts.py`, job 1931 | `runs/manifest.jsonl`, `release/zenodo-v3-logs.tsv`, and the logs of the three sets | `results-check/run-facts/run_facts.json` (`checks`, each true, and `values`) |
 | Haploid runs of one seed share founder genotypes, and the diploid arm draws its own | `founder_sharing_check.py`, outside Slurm | `first-set/`, `h3-all/` | `results-check/founder-sharing/founder_sharing_check.txt` |
 | One of the eight A3 and A5 tests supported in the first set | `planned_tests.py`, job 58 | the per-run tables in `results-final/` | `results-final/planned/planned_tests.csv` (`reading`) |
-| No supported added test is fragile | `planned_tests.py`, job 58, and `replication_tests.py`, job 922 | as above, and `results-rep/` | `fragile` in `results-final/planned/planned_tests.csv` and `results-rep/replication/replication_tests.csv` |
+| $p$ values of the 18 main tests of H1 to H4, in the first set and the crosses, adjusted by Holm's method as one family | `holm_h1_h4.py`, job 2022 | the three summaries named in the job table | `results-final/holm_h1_h4/holm_h1_h4.json` (`tests`, field `p_holm`), printed in `results-final/holm_h1_h4/holm_h1_h4.txt` |
+| No supported added test changes sign when any one seed is left out | `planned_tests.py`, job 58, and `replication_tests.py`, job 922 | as above, and `results-rep/` | `fragile` in `results-final/planned/planned_tests.csv` and `results-rep/replication/replication_tests.csv` |
 
 ### Section 5.2, Consistency with population genetics, and Table 9
 
@@ -258,8 +262,8 @@ then `h12_production.sh`), jobs 752 and 753 (the replication set,
 
 | Result | Script and job | Input | Output |
 |---|---|---|---|
-| Genotype, +0.57 [+0.55, +0.58], $p = 7 \times 10^{-9}$ | `h12_analysis.py`, job 58 | `first-set/`, the `h12` runs | `results-final/h12/h12_summary.json` (`H1 genotype (std-hap)`) |
-| Table 10, heritability, interval, and Holm $p$ | `h12_analysis.py`, job 58 | as above | `h12_summary.json` (`H1 behavior (std-hap)`, `H1 common garden (std-hap)`, `p_holm_within_behaviors`) |
+| Genotype, +0.57 [+0.55, +0.58], adjusted $p = 1 \times 10^{-7}$ | `h12_analysis.py`, job 58, and `holm_h1_h4.py`, job 2022 | `first-set/`, the `h12` runs | `results-final/h12/h12_summary.json` (`H1 genotype (std-hap)`) for the estimate, and `results-final/holm_h1_h4/holm_h1_h4.json` (`H1 genotype`, `p_holm`) for $p$ |
+| Table 10, heritability, interval, and Holm $p$ | `h12_analysis.py`, job 58, and `holm_h1_h4.py`, job 2022 | as above | `h12_summary.json` (`H1 behavior (std-hap)`, `H1 common garden (std-hap)`) for heritability and interval, and `results-final/holm_h1_h4/holm_h1_h4.json` (`H1 behavior <marker>`, `H1 common garden <marker>`, `p_holm`) for $p$. The `p_holm_within_behaviors` in `h12_summary.json` adjusts within the three behaviors only, and the paper does not report it. |
 | Table 10, Slope and Null columns | `h12_analysis.py`, job 58 | as above | per run in `results-final/h12/h12_runs.csv` (`*_slope`, `*_null`), as the mean of the six `std-hap` runs. Not in the summary. |
 | H1b differences, haploid minus diploid | `h12_analysis.py`, job 58 | as above | `h12_summary.json` (`H1b (std-hap minus std-dip)`) |
 | A1, raw slopes, haploid above diploid by 0.11 to 0.31, five raw $p$ below 0.05, and assay rally +0.27 with adjusted $p = 0.028$ | `h12_explore.py` and `planned_tests.py`, job 58 | `results-final/h12/h12_runs.csv` | `results-final/planned/planned_tests.csv` (rows `A1 ...`), also `results-final/h12/h12_explore.json` |
@@ -271,16 +275,16 @@ then `h12_production.sh`), jobs 752 and 753 (the replication set,
 |---|---|---|---|
 | First set, predator-defense share of danger decisions, 98.4% and 99.7% | `a2_danger_share.py` and `planned_tests.py`, job 58 | `first-set/` | `results-final/planned/planned_tests.json` (`A2`, `danger predator-defense share`). Per run in `results-final/h12/a2_danger_share.json`. |
 | First set, share decided by more than one locus (none in hunger, weather, and breeding, 16% and 9% in general) | `h12_explore.py` and `planned_tests.py`, job 58 | `first-set/` | `planned_tests.json` (`A2`, `more than one locus`). Per run in `results-final/h12/h12_explore.json` (`loci per check`). |
-| First set, epoch effect and within-creature share, with their tests | `h12_analysis.py`, job 58 | `first-set/` | `h12_summary.json` (`H2 epoch effect (std-hap minus fixed-hap)`, `H2 within a creature (std-hap minus fixed-hap)`, `H2 cells`) |
+| First set, epoch effect and within-creature share, with their tests (adjusted $p = 1$ and $0.74$) | `h12_analysis.py`, job 58, and `holm_h1_h4.py`, job 2022 | `first-set/` | `h12_summary.json` (`H2 epoch effect (std-hap minus fixed-hap)`, `H2 within a creature (std-hap minus fixed-hap)`, `H2 cells`) for the estimates, and `results-final/holm_h1_h4/holm_h1_h4.json` (`H2 epoch effect`, `H2 within a creature`, `p_holm`) for $p$ |
 | B, share decided by more than one locus (17.2%, 19.9%, 0.1%, 0.7%) and predator-defense share (55.8%, 77.7%) | `h2b_analysis.py`, job 1862 | `configuration-B/`, and `first-set/` for the check on settings | `results-h2b/h2b_summary.json` (`A2`) |
 | B, within-creature share and test, its leave-one-seed-out range, and the epoch effect | `h2b_analysis.py`, job 1862 | as above | `h2b_summary.json` (`tests`, with `cells`, `p_holm`, and `leave_one_seed_out_estimates`) |
-| The plan's statement on power, with danger and hunger about a third of all decisions, a rise in $V$ of at most 0.014, and a spread of 0.032 across runs | `power.py`, before B's runs, and again in job 1931 | the inputs in `planning/h2-configuration-B/` and `founders/founders_reviewed.json` | `planning/h2-configuration-B/out/power_B6.json` (`first_set.decisions_std`, where danger and hunger make 21,335 of 69,052, then `epoch_v.delta_sum` and `first_set.sd_epoch_v`). Job 1931's rerun, `results-check/planning/power_B6.json`, has the same values. |
+| The estimate of power, with danger and hunger about a third of all decisions, a rise in $V$ of at most 0.014, and a spread of 0.032 across runs | `power.py`, before B's runs, and again in job 1931 | the inputs in `planning/h2-configuration-B/` and `founders/founders_reviewed.json` | `planning/h2-configuration-B/out/power_B6.json` (`first_set.decisions_std`, where danger and hunger make 21,335 of 69,052, then `epoch_v.delta_sum` and `first_set.sd_epoch_v`). Job 1931's rerun, `results-check/planning/power_B6.json`, has the same values. |
 
 ### Section 5.5, H3
 
 | Result | Script and job | Input | Output |
 |---|---|---|---|
-| Named test, interaction −0.001 [−0.052, +0.050] over 30 seeds | `h3_analysis.py`, job 922 | `h3-all/` | `results-all/h3/h3_summary.json` (`model`, `coef`, `interpret x predation`) |
+| Main test, interaction −0.001 [−0.052, +0.050] over 30 seeds | `h3_analysis.py`, job 922 | `h3-all/` | `results-all/h3/h3_summary.json` (`model`, `coef`, `interpret x predation`) |
 | $p = 0.97$ in the replication set | `h3_analysis.py`, job 922 | `replication/` | `results-rep/h3/h3_summary.json` (same field) |
 | Shadow's slope under interpret, −0.039 and −0.034 | `h3_analysis.py`, job 922 | `h3-all/` | `results-all/h3/h3_summary.json` (`cells, shadow slope`) |
 | Shadow's share at the end of a run, 0.38 to 1.00 | `h3_analysis.py`, job 922 | `h3-all/` | per run in `results-all/h3/h3_runs.csv` (`shadow_last`, the 60 interpret runs). The range is not in a summary. |
@@ -292,7 +296,7 @@ then `h12_production.sh`), jobs 752 and 753 (the replication set,
 
 | Result | Script and job | Input | Output |
 |---|---|---|---|
-| H4a, F2 genotypes 48, 104, and 48 ($\chi^2 = 0.32$, $p = 0.85$), and 152 flee and 48 rally ($\chi^2 = 0.11$, $p = 0.74$) | `h4_crosses_rerun.py`, job 440 | `founders/founders_reviewed.json`, the BEAR code, names from `first-set/h12-std-hap-s1.json` | `results-final/h4-rerun/crosses.json` (`crosses`, `dominant`, `summary`), printed in `crosses.txt` |
+| H4a, F2 genotypes 48, 104, and 48 ($\chi^2 = 0.32$, $p = 0.85$), and 152 flee and 48 rally ($\chi^2 = 0.11$, adjusted $p = 1$) | `h4_crosses_rerun.py`, job 440, and `holm_h1_h4.py`, job 2022 | `founders/founders_reviewed.json`, the BEAR code, names from `first-set/h12-std-hap-s1.json` | `results-final/h4-rerun/crosses.json` (`crosses`, `dominant`, `summary`), printed in `crosses.txt`, with the 3:1 test's raw $p$ of 0.74 adjusted in `results-final/holm_h1_h4/holm_h1_h4.json` (`H4a 3:1 predator_near` and `H4a 3:1 predator_far`, `p_holm`) |
 | H4b, all 90 heterozygotes of the tied cross rally | `h4_crosses_rerun.py`, job 440 | as above | `crosses.json` (`crosses`, `tied`, `summary`) |
 | Ten pairs in both orders, rally in six and flee in four, order changes nothing | `h4_crosses_rerun.py`, job 440 | as above | `results-final/h4-rerun/pairs_names.json` (`B same name, both orders`) |
 | A run name changes the deciding allele in 2 of 10 pairs | `h4_crosses_rerun.py`, job 440 | as above | `pairs_names.json` (`C one order, many names`, `summary`) |
@@ -313,6 +317,7 @@ then `h12_production.sh`), jobs 752 and 753 (the replication set,
 | Share of mutations that remove each condition (88, 87, 76, and 55%), by the form of the condition (79 against 77%), and `freeze` gained in 17% against 6% for `flee` | `mutation_direction.py`, job 755 | `first-set/`, the 12 `h3-interpret-*` runs | `results-final/mutation_direction/mutation_direction_summary.json` (`shadow`, `d1_rate`, `d2_rate`, `d3_rate`) |
 | A5 over 30 seeds, mutants lost, gained, and kept, and the change in distance | `h5_analysis.py --h3-only` then `replication_tests.py --set all`, job 922 | `h3-all/` | `results-all/replication/replication_tests.csv` (rows `A5 ...`) |
 | A5 in the replication set, supported with adjusted $p < 0.001$, and kept within ±0.05 | `replication_tests.py`, job 922 | `replication/` | `results-rep/replication/replication_tests.csv` |
+| A5's control, mutants that kept their markers, in the first set alone, −0.045 [−0.095, +0.006], and in the replication set alone, −0.009 [−0.028, +0.011] | `planned_tests.py`, job 58, and `replication_tests.py`, job 922 | the per-run tables in `results-final/` and `results-rep/` | `results-final/planned/planned_tests.csv` (row `A5 kept`) and `results-rep/replication/replication_tests.csv` (row `A5 kept`, family `R5`), fields `estimate`, `ci_low`, `ci_high` |
 | Conserve, 1.16 times as many distinct texts, and a distance lower by 0.021 | `h5_analysis.py`, job 58 | `first-set/` | `h5_summary.json` (`conserve`, `real_distinct_ratio`, `real_distance_change`) |
 
 The `where` column of `cluster_intervals.csv` quotes each interval as it stood
@@ -515,10 +520,12 @@ The job wrappers were written for one host, and each needs edits.
   `h4_rerun_job.sh`, `name_effect_r1_job.sh`, `name_effect_job.sh`,
   `h3_replication_analysis_job.sh`, `h2b_analysis_job.sh`,
   `h2b_run_table_job.sh`, `release_check_job.sh`, `untraced_job.sh`,
-  `zenodo_v3_bundle_job.sh`, `h3_replication_job.sh`, and `h2b_job.sh`.
+  `zenodo_v3_bundle_job.sh`, `h3_replication_job.sh`, `h2b_job.sh`, and
+  `holm_h1_h4_job.sh`.
 - A Slurm check. `h3_replication_analysis_job.sh`, `h2b_analysis_job.sh`,
-  `h2b_run_table_job.sh`, and `untraced_job.sh` stop without `SLURM_JOB_ID` and
-  require the plan's hash in the job's comment (`7042afe8`, or the hash in
+  `h2b_run_table_job.sh`, `untraced_job.sh`, and `holm_h1_h4_job.sh` stop
+  without `SLURM_JOB_ID` and require the plan's hash in the job's comment
+  (`7042afe8`, `38978a5c` for `holm_h1_h4_job.sh`, or the hash in
   `scripts/h2b_plan.txt`, `scripts/h2b_rt_plan.txt`, or
   `scripts/untraced_plan.txt`).
 - A check of the BEAR tree. `final_analyses.sh`, `h4_rerun_job.sh`,
@@ -533,9 +540,10 @@ The job wrappers were written for one host, and each needs edits.
   "runs not sound: 0". These files are not in the archives.
 - Checks on the repository. Several wrappers stop if `scripts/` or
   `results-final/` has uncommitted changes, or if their output folder already
-  exists (`results-rep`, `results-all`, `results-h2b`, `results-h2b/runs`,
-  and for `untraced_job.sh`, `results-check/founders`, `results-check/run-facts`,
-  and `results-check/planning`). These folders exist in this repository, so
+  exists (`results-rep`, `results-all`, `results-h2b`, and `results-h2b/runs`,
+  `results-check/founders`, `results-check/run-facts`, and
+  `results-check/planning` for `untraced_job.sh`, and `results-final/holm_h1_h4`
+  for `holm_h1_h4_job.sh`). These folders exist in this repository, so
   write to a new folder.
 - Job 64 had no wrapper. Its one-line command is above.
 - `release_check_job.sh` and `untraced_job.sh` also need the release candidate
