@@ -233,7 +233,7 @@ then `h12_production.sh`), jobs 752 and 753 (the replication set,
 | Result | Script and job | Input | Output |
 |---|---|---|---|
 | B's fixed physiology, aggression 0.66 against 0.70 and every other value within 0.02 | `founders_b_check.py`, outside Slurm | `founders/founders_reviewed.json`, `founders/founders_B.json`, `founders/physiology_first_set.json` | `founders/founders_B_check.json` (`physiology`, field `B_minus_A`) |
-| Founder alleles that can act, 48 and 55 of 86, and Table 7 | `founder_counts.py`, job 1931 | `founders/founders_reviewed.json`, `founders/founders_B.json`, and the BEAR tree | `results-check/founders/founder_counts.json` (`original` and `B`, fields `can_act` and `by_locus`). An allele can act if its text, as the runs built it, carries a marker other than `mood`, `effect`, `thought`, and `on`. The gait locus (`movement_style`) is left out. |
+| Founder alleles that can act, 43 and 50 of the 77 that founders draw, and Table 7 | `founder_counts.py`, job 1931 | `founders/founders_reviewed.json`, `founders/founders_B.json`, and the BEAR tree | `results-check/founders/founder_counts.json` (`original` and `B`, fields `can_act` and `by_locus`). An allele can act if its text, as the runs built it, carries a marker other than `mood`, `effect`, `thought`, and `on`. The gait locus (`movement_style`) is left out. `can_act` counts all 86 alleles in the file (48 and 55). The paper counts the 77 that founders draw, leaving out the generic allele (`index` 8) of each non-mating locus, which no founder draws. |
 
 ### Section 5.1, Runs and analysis, and Table 8
 
@@ -252,9 +252,8 @@ then `h12_production.sh`), jobs 752 and 753 (the replication set,
 | Result | Script and job | Input | Output |
 |---|---|---|---|
 | Hardy-Weinberg $F$ for founders and born, by text and by marker set (Table 9) | `known_answer.py`, job 58 | `first-set/`, the six `h12-std-dip` runs | `results-final/known_answer/known_answer_summary.json` (`hardy_weinberg (h12-std-dip)`, fields `*_F_founders` and `*_F_born`) |
-| $N_e$ haploid 49 [41, 58], interval across the six seeds | `cluster_intervals.py`, job 755 | `results-final/known_answer/known_answer_runs.csv` | `results-final/cluster_intervals/cluster_intervals.csv`, first row (`mean`, `seed_low`, `seed_high`) |
+| $N_e$ haploid 49 [41, 58], interval across the six seeds | `cluster_intervals.py`, job 755 | `results-final/known_answer/known_answer_runs.csv` | `results-final/cluster_intervals/cluster_intervals.csv`, first row (`mean`, `seed_low`, `seed_high`). Its `where` column quotes an older wording and the interval across runs, 49 [45, 54]. |
 | $N_e$ diploid 45 [28, 62], census 48 | `known_answer.py`, job 58 | `first-set/` | `known_answer_summary.json` (`drift (conserve, shadow)`, `Ne_uncorrected`, `census`) |
-| Medians 69 and 50 with the sampling correction, and one haploid run with no usable size | `known_answer.py`, job 58 | `first-set/` | per run in `results-final/known_answer/known_answer_runs.csv` (`Ne_corrected`). The script writes means, not medians. |
 | Breeder's equation, realized $h^2$, parent-offspring slopes, and shortfalls (Table 9) | `known_answer.py`, job 58 | `first-set/` | `known_answer_summary.json` (`breeders`, cells `h3-conserve-pred`, `h12-std-hap`, `h3-conserve-nopred`, fields `realized_h2`, `parent_offspring`, `realized_minus_parent_offspring`) |
 | Price equation, selection and transmission terms (Table 9) | `known_answer.py`, job 58 | `first-set/`, the H3 cells | `known_answer_summary.json` (`price`, fields such as `real_rally_selection` and `shadow_on_danger_transmission`). Also printed in `results-final/final_analyses.log`. |
 
@@ -285,7 +284,8 @@ then `h12_production.sh`), jobs 752 and 753 (the replication set,
 | Result | Script and job | Input | Output |
 |---|---|---|---|
 | Main test, interaction −0.001 [−0.052, +0.050] over 30 seeds | `h3_analysis.py`, job 922 | `h3-all/` | `results-all/h3/h3_summary.json` (`model`, `coef`, `interpret x predation`) |
-| $p = 0.97$ in the replication set | `h3_analysis.py`, job 922 | `replication/` | `results-rep/h3/h3_summary.json` (same field) |
+| $p = 0.97$, unadjusted, in the replication set | `h3_analysis.py`, job 922 | `replication/` | `results-rep/h3/h3_summary.json` (same field) |
+| First set, −0.001 [−0.10, +0.10], adjusted $p = 1$ | `h3_analysis.py`, and `holm_h1_h4.py`, job 2022 | `first-set/` | `results-final/h3/h3_summary.json` (`model`, `coef`, `interpret x predation`), adjusted in `results-final/holm_h1_h4/holm_h1_h4.json` (`H3 interpret x predation`, `p_holm`) |
 | Shadow's slope under interpret, −0.039 and −0.034 | `h3_analysis.py`, job 922 | `h3-all/` | `results-all/h3/h3_summary.json` (`cells, shadow slope`) |
 | Shadow's share at the end of a run, 0.38 to 1.00 | `h3_analysis.py`, job 922 | `h3-all/` | per run in `results-all/h3/h3_runs.csv` (`shadow_last`, the 60 interpret runs). The range is not in a summary. |
 | Victims minus other deaths, for rally, flee, freeze, and no defense marker | `h3_analysis.py`, job 922 | `h3-all/` | `results-all/h3/h3_summary.json` (`secondary, victims minus other deaths`) |
@@ -296,7 +296,7 @@ then `h12_production.sh`), jobs 752 and 753 (the replication set,
 
 | Result | Script and job | Input | Output |
 |---|---|---|---|
-| H4a, F2 genotypes 48, 104, and 48 ($\chi^2 = 0.32$, $p = 0.85$), and 152 flee and 48 rally ($\chi^2 = 0.11$, adjusted $p = 1$) | `h4_crosses_rerun.py`, job 440, and `holm_h1_h4.py`, job 2022 | `founders/founders_reviewed.json`, the BEAR code, names from `first-set/h12-std-hap-s1.json` | `results-final/h4-rerun/crosses.json` (`crosses`, `dominant`, `summary`), printed in `crosses.txt`, with the 3:1 test's raw $p$ of 0.74 adjusted in `results-final/holm_h1_h4/holm_h1_h4.json` (`H4a 3:1 predator_near` and `H4a 3:1 predator_far`, `p_holm`) |
+| H4a, F2 genotypes 48, 104, and 48 ($\chi^2 = 0.32$, $p = 0.85$), and 152 flee and 48 rally ($\chi^2 = 0.11$, adjusted $p = 1$) | `h4_crosses_rerun.py`, job 440, and `holm_h1_h4.py`, job 2022 | `founders/founders_reviewed.json`, the BEAR code, names from `first-set/h12-std-hap-s1.json` | `results-final/h4-rerun/crosses.json` (`crosses`, `dominant`, `summary`), printed in `crosses.txt` (its first line names job 438, the last record in the runs repository when job 440 started, not the job that wrote it), with the 3:1 test's raw $p$ of 0.74 adjusted in `results-final/holm_h1_h4/holm_h1_h4.json` (`H4a 3:1 predator_near` and `H4a 3:1 predator_far`, `p_holm`) |
 | H4b, all 90 heterozygotes of the tied cross rally | `h4_crosses_rerun.py`, job 440 | as above | `crosses.json` (`crosses`, `tied`, `summary`) |
 | Ten pairs in both orders, rally in six and flee in four, order changes nothing | `h4_crosses_rerun.py`, job 440 | as above | `results-final/h4-rerun/pairs_names.json` (`B same name, both orders`) |
 | A run name changes the deciding allele in 2 of 10 pairs | `h4_crosses_rerun.py`, job 440 | as above | `pairs_names.json` (`C one order, many names`, `summary`) |
@@ -366,9 +366,8 @@ with a README that says which show the reported setup.
 
 ### Outputs that no reported number comes from
 
-- `results/` holds older outputs of earlier runs that the paper does not report.
-  No number in the paper comes from it. Most scripts write there by default, so
-  pass `--out`.
+- Most scripts write to `results/` by default, a folder this repository does
+  not hold, so pass `--out`.
 - `results-final/h4/` holds job 58's crosses, which ran with template defaults
   on. The runs had them off. The paper's H4 numbers are from job 440 in
   `results-final/h4-rerun/`.
@@ -562,7 +561,7 @@ The job wrappers were written for one host, and each needs edits.
 
 Some numbers are in a per-run file but not in a summary, so a reader computes
 them from the file. These are Table 10's Slope and Null columns, the raw slope
-means in Section 5.3, the medians of $N_e$ in Section 5.2, the range of the
+means in Section 5.3, the range of the
 shadow's final share in Section 5.5, the counts of names in Section 5.6, the
 1.3 points in Section 5.7, and the ratio for `freeze` in Section 6. The tables
 above name the file and field for each.
