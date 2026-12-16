@@ -1,0 +1,48 @@
+{
+  "h12-std-hap": {
+    "campaign": "H1, H1b",
+    "generations": [
+      28,
+      31
+    ],
+    "births": [
+      501,
+      564
+    ],
+    "mean_population": [
+      47.4,
+      48.75
+    ],
+    "deaths": 9266,
+    "death_share": {
+      "weather": 0.48143751349017916,
+      "age": 0.21033887330023743,
+      "starvation": 0.1504424778761062,
+      "predator": 0.1369522987265271,
+      "fight": 0.02082883660695014
+    }
+  },
+  "h12-std-dip": {
+    "campaign": "H1, H1b",
+    "generations": [
+      28,
+      33
+    ],
+    "births": [
+      518,
+      565
+    ],
+    "mean_population": [
+      46.68333333333333,
+      48.65
+    ],
+    "deaths": 9424,
+    "death_share": {
+      "weather": 0.48355263157894735,
+      "age": 0.18612054329371816,
+      "starvation": 0.15609083191850595,
+      "predator": 0.1344439728353141,
+      "fight": 0.03979202037351443
+    }
+  }
+}

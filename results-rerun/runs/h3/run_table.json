@@ -1,0 +1,92 @@
+{
+  "h3-conserve-pred": {
+    "campaign": "H3",
+    "generations": [
+      26,
+      32
+    ],
+    "births": [
+      493,
+      582
+    ],
+    "mean_population": [
+      47.86666666666667,
+      49.016666666666666
+    ],
+    "deaths": 15488,
+    "death_share": {
+      "weather": 0.30946539256198347,
+      "starvation": 0.24134814049586778,
+      "predator": 0.23360020661157024,
+      "age": 0.19427944214876033,
+      "fight": 0.02130681818181818
+    }
+  },
+  "h3-conserve-nopred": {
+    "campaign": "H3",
+    "generations": [
+      23,
+      31
+    ],
+    "births": [
+      430,
+      512
+    ],
+    "mean_population": [
+      48.45,
+      49.43333333333333
+    ],
+    "deaths": 13382,
+    "death_share": {
+      "weather": 0.3769242265730085,
+      "age": 0.34165296667164846,
+      "starvation": 0.25414736212823197,
+      "fight": 0.027275444627111043
+    }
+  },
+  "h3-interpret-pred": {
+    "campaign": "H3",
+    "generations": [
+      26,
+      34
+    ],
+    "births": [
+      516,
+      575
+    ],
+    "mean_population": [
+      47.2,
+      48.666666666666664
+    ],
+    "deaths": 15762,
+    "death_share": {
+      "weather": 0.31601319629488644,
+      "starvation": 0.2372160893287654,
+      "predator": 0.23042761070930085,
+      "age": 0.1852556782134247,
+      "fight": 0.031087425453622638
+    }
+  },
+  "h3-interpret-nopred": {
+    "campaign": "H3",
+    "generations": [
+      25,
+      30
+    ],
+    "births": [
+      452,
+      506
+    ],
+    "mean_population": [
+      47.766666666666666,
+      49.06666666666667
+    ],
+    "deaths": 13670,
+    "death_share": {
+      "weather": 0.38163862472567667,
+      "age": 0.30504754937820044,
+      "starvation": 0.27322604242867593,
+      "fight": 0.040087783467446965
+    }
+  }
+}

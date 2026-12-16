@@ -1,0 +1,60 @@
+{
+ "purpose": "Worded tied alleles for H4b in the ALife rerun (change 2 of paper-behavioral-genetics-ALife/design/rerun-plan-2026-12-12.md). Used in the crosses only, not in the runs. Each rewords a founder allele of the crosses' ten pairs, keeping its markers in order, so that flee alleles fit a distant predator and rally alleles a close one.",
+ "draft": "paper-behavioral-genetics-ALife/design/rerun-worded-pairs-draft-2026-12-12.md (commit 35e3c9c)",
+ "approved": "Scott, 13 Dec 2026, with the draft open in his editor: \"approved\"",
+ "id": "sha1 of the text, first 12 hex digits, as gene_engine.allele_id. Each text carries its own [!on(danger)], so with_founder_condition leaves it unchanged.",
+ "pairs": "flee F1 with rally R1 to R5 (pairs 0 to 4), then F2 with R1 to R5 (pairs 5 to 9), the order of the founder pairs in results-final/h4/crosses.json",
+ "flee": [
+  {
+   "key": "F1",
+   "founder_id": "b8778928abce",
+   "founder_text": "Outpaces predators through pure speed and unpredictable zigzag fleeing patterns [!flee]. Relies entirely on outrunning threats rather than hiding or fighting, burning maximum energy to escape [!flee]. It acts on this when a predator is near [!on(danger)].",
+   "text": "Spots predators while they are still far off and outpaces them through pure speed and unpredictable zigzag fleeing patterns [!flee]. Relies entirely on putting distance between itself and a threat long before it can close in, burning maximum energy to escape [!flee]. It acts on this when a predator is still far off [!on(danger)].",
+   "id": "de741b310bd9"
+  },
+  {
+   "key": "F2",
+   "founder_id": "c1e38fbfb894",
+   "founder_text": "Freezes when sensing danger, then bolts for the nearest cover [!freeze] [!on(danger)] [!flee].",
+   "text": "Freezes at the first sight of a predator in the distance, then bolts for the nearest cover before it can come any closer [!freeze] [!on(danger)] [!flee].",
+   "id": "897dacc2ea04"
+  }
+ ],
+ "rally": [
+  {
+   "key": "R1",
+   "founder_id": "fd06e6b37749",
+   "founder_text": "Stands ground against predators and counterattacks with fierce biting and clawing [!rally]. Charges directly at threats rather than fleeing, relying on intimidation and raw aggression to drive them away [!rally]. It acts on this when a predator is near [!on(danger)].",
+   "text": "Stands ground when a predator is already upon it and counterattacks at close quarters with fierce biting and clawing [!rally]. Meets the threat face to face rather than fleeing, relying on intimidation and raw aggression to drive it away [!rally]. It acts on this when a predator is close enough to strike [!on(danger)].",
+   "id": "956089b7dc6b"
+  },
+  {
+   "key": "R2",
+   "founder_id": "5ca62f95891d",
+   "founder_text": "Alerts the entire group with loud distinctive calls when danger is spotted [!on(danger)]. Coordinates group defense by directing others to rally points, sacrificing personal stealth for collective safety [!rally].",
+   "text": "Alerts the entire group with loud distinctive calls the moment a predator is in their midst [!on(danger)]. Coordinates a defense at close quarters by directing others to rally points, sacrificing personal stealth for collective safety [!rally].",
+   "id": "710f7ca1c530"
+  },
+  {
+   "key": "R3",
+   "founder_id": "82135c1535c9",
+   "founder_text": "Reads predator behavior patterns through careful long-term observation [!on(danger)]. Guides the group to safety with precision timing, using knowledge of predator habits to predict and avoid encounters [!rally].",
+   "text": "Reads a predator's moves up close, once it is within striking distance [!on(danger)]. Guides the group to safety with precision timing, using knowledge of predator habits to hold together until the attack fails [!rally].",
+   "id": "001266e3055b"
+  },
+  {
+   "key": "R4",
+   "founder_id": "c367bbcbc902",
+   "founder_text": "Shields others with own body during predator attacks, deliberately drawing predator attention away from the group [!rally]. Willingly accepts risk to ensure the safety of vulnerable members [!rally]. It acts on this when a predator is near [!on(danger)].",
+   "text": "Shields others with own body when a predator closes in to attack, deliberately drawing its attention away from the group [!rally]. Willingly accepts risk at close quarters to ensure the safety of vulnerable members [!rally]. It acts on this when a predator is close enough to strike [!on(danger)].",
+   "id": "e68cb0097425"
+  },
+  {
+   "key": "R5",
+   "founder_id": "088f60a2c860",
+   "founder_text": "Response to predators depends entirely on current mood. Sometimes charges recklessly with terrifying aggression, sometimes panics and freezes, sometimes ignores the threat completely [!rally] [!freeze]. It acts on this when a predator is near [!on(danger)].",
+   "text": "Response to a predator within reach depends entirely on current mood. Sometimes charges recklessly at close quarters with terrifying aggression, sometimes panics and freezes, sometimes ignores the threat completely [!rally] [!freeze]. It acts on this when a predator is close enough to strike [!on(danger)].",
+   "id": "f06ae157a3e0"
+  }
+ ]
+}

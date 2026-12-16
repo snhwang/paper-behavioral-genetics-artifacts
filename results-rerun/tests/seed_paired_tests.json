@@ -1,0 +1,437 @@
+{
+  "plan": "ALife design/seed-pairing-plan-2026-12-16.md",
+  "family": 24,
+  "alpha": 0.05,
+  "tests": {
+    "H2 within a creature": {
+      "estimate": 0.04860311147833047,
+      "ci95": [
+        0.037060379075246064,
+        0.060145843881414876
+      ],
+      "df": 11,
+      "p": 1.572081751080195e-06,
+      "n": 12,
+      "prediction": "above 0",
+      "test": "paired t by seed, expression by situation minus fixed description",
+      "p_holm": 1.4729395436109573e-05,
+      "reading": "supported",
+      "reading_with_welch": "supported",
+      "p_holm_with_welch": 2.38329124227443e-05
+    },
+    "H3 flee conserve": {
+      "estimate": 0.213580782116608,
+      "ci95": [
+        0.12476545423774173,
+        0.3023961099954743
+      ],
+      "df": 29,
+      "p": 3.183154484556995e-05,
+      "n": 30,
+      "test": "paired t by seed, predator minus no predator, real-minus-shadow slope",
+      "prediction": "above 0",
+      "p_holm": 0.00022282081391898964,
+      "reading": "supported",
+      "reading_with_welch": "supported",
+      "p_holm_with_welch": 0.00011829722944636014
+    },
+    "H3 rally conserve": {
+      "estimate": -0.2017028410374893,
+      "ci95": [
+        -0.3079401261745464,
+        -0.0954655559004322
+      ],
+      "df": 29,
+      "p": 0.0005490299451536142,
+      "n": 30,
+      "test": "paired t by seed, predator minus no predator, real-minus-shadow slope",
+      "prediction": "below 0",
+      "p_holm": 0.0027451497257680708,
+      "reading": "supported",
+      "reading_with_welch": "supported",
+      "p_holm_with_welch": 0.00020871062207426956
+    },
+    "H3 flee interpret": {
+      "estimate": 0.14020475029819146,
+      "ci95": [
+        0.061542577959612696,
+        0.2188669226367702
+      ],
+      "df": 29,
+      "p": 0.001038095639511287,
+      "n": 30,
+      "test": "paired t by seed, predator minus no predator, real-minus-shadow slope",
+      "prediction": "above 0",
+      "p_holm": 0.004152382558045148,
+      "reading": "supported",
+      "reading_with_welch": "supported",
+      "p_holm_with_welch": 0.0022023742278323376
+    },
+    "H3 rally interpret": {
+      "estimate": -0.16717047421670148,
+      "ci95": [
+        -0.22388452228822184,
+        -0.11045642614518111
+      ],
+      "df": 29,
+      "p": 1.4729395436109573e-06,
+      "n": 30,
+      "test": "paired t by seed, predator minus no predator, real-minus-shadow slope",
+      "prediction": "below 0",
+      "p_holm": 1.4729395436109573e-05,
+      "reading": "supported",
+      "reading_with_welch": "supported",
+      "p_holm_with_welch": 1.3374468875538175e-05
+    },
+    "A5 lost": {
+      "estimate": -0.04556364485873552,
+      "ci95": [
+        -0.06283955893338954,
+        -0.028287730784081505
+      ],
+      "df": 29,
+      "p": 8.4862886557336e-06,
+      "n": 30,
+      "prediction": "below 0",
+      "seeds_used": 30,
+      "test": "one-sample t over seeds of the mean real-minus-shadow persist_lost of the seed's runs",
+      "p_holm": 6.78903092458688e-05,
+      "reading": "supported",
+      "reading_with_welch": "supported",
+      "p_holm_with_welch": 1.9999795619511094e-06
+    },
+    "A5 gained": {
+      "estimate": -0.06761519466214949,
+      "ci95": [
+        -0.08878697221385125,
+        -0.046443417110447735
+      ],
+      "df": 29,
+      "p": 3.745196619135465e-07,
+      "n": 30,
+      "prediction": "below 0",
+      "seeds_used": 30,
+      "test": "one-sample t over seeds of the mean real-minus-shadow persist_gained of the seed's runs",
+      "p_holm": 4.494235942962558e-06,
+      "reading": "supported",
+      "reading_with_welch": "supported",
+      "p_holm_with_welch": 3.815070378862706e-07
+    },
+    "A5 kept": {
+      "estimate": 0.00439311191620777,
+      "ci95": [
+        -0.010160903183308086,
+        0.018947127015723625
+      ],
+      "df": 29,
+      "p": 0.5418213133347146,
+      "n": 30,
+      "prediction": "zero",
+      "seeds_used": 30,
+      "test": "one-sample t over seeds of the mean real-minus-shadow persist_kept of the seed's runs",
+      "p_holm": 1.0,
+      "reading": "supported",
+      "reading_with_welch": "supported",
+      "p_holm_with_welch": 1.0
+    },
+    "A5 distance": {
+      "estimate": -0.030979330115165224,
+      "ci95": [
+        -0.041060034793451085,
+        -0.020898625436879363
+      ],
+      "df": 29,
+      "p": 7.304811528771668e-07,
+      "n": 30,
+      "prediction": "below 0",
+      "seeds_used": 30,
+      "test": "one-sample t over seeds of the mean real-minus-shadow distance_change of the seed's runs",
+      "p_holm": 8.035292681648835e-06,
+      "reading": "supported",
+      "reading_with_welch": "supported",
+      "p_holm_with_welch": 6.6052174877531726e-09
+    },
+    "H1 genotype": {
+      "estimate": 0.5709425861998967,
+      "ci95": [
+        0.5575141965012784,
+        0.5843709758985149
+      ],
+      "p": 3.4193765118358775e-24,
+      "n": 18,
+      "prediction": "above 0",
+      "test": "one-sample t against 0, genotype_diff, standard haploid",
+      "unchanged": true,
+      "p_holm": 8.206503628406105e-23,
+      "reading": "supported",
+      "reading_with_welch": "supported",
+      "p_holm_with_welch": 8.206503628406105e-23
+    },
+    "H1 behavior flee": {
+      "estimate": 0.6984604589048133,
+      "ci95": [
+        0.610056286920191,
+        0.7868646308894357
+      ],
+      "p": 5.739990288862509e-12,
+      "n": 18,
+      "prediction": "above 0",
+      "test": "one-sample t against 0, behavior_flee_diff, standard haploid",
+      "unchanged": true,
+      "p_holm": 1.1479980577725019e-10,
+      "reading": "supported",
+      "reading_with_welch": "supported",
+      "p_holm_with_welch": 1.1479980577725019e-10
+    },
+    "H1 behavior rally": {
+      "estimate": 0.6691300807807393,
+      "ci95": [
+        0.5905160125303117,
+        0.7477441490311669
+      ],
+      "p": 1.7263586222573748e-12,
+      "n": 18,
+      "prediction": "above 0",
+      "test": "one-sample t against 0, behavior_rally_diff, standard haploid",
+      "unchanged": true,
+      "p_holm": 3.625353106740487e-11,
+      "reading": "supported",
+      "reading_with_welch": "supported",
+      "p_holm_with_welch": 3.625353106740487e-11
+    },
+    "H1 behavior freeze": {
+      "estimate": 0.6946039024693789,
+      "ci95": [
+        0.5920298756061498,
+        0.7971779293326079
+      ],
+      "p": 6.687623642300121e-11,
+      "n": 18,
+      "prediction": "above 0",
+      "test": "one-sample t against 0, behavior_freeze_diff, standard haploid",
+      "unchanged": true,
+      "p_holm": 1.2037722556140218e-09,
+      "reading": "supported",
+      "reading_with_welch": "supported",
+      "p_holm_with_welch": 1.2037722556140218e-09
+    },
+    "H1 common garden flee": {
+      "estimate": 0.7068264388791746,
+      "ci95": [
+        0.6263598322618998,
+        0.7872930454964494
+      ],
+      "p": 1.0355516926263201e-12,
+      "n": 18,
+      "prediction": "above 0",
+      "test": "one-sample t against 0, assay_flee_diff, standard haploid",
+      "unchanged": true,
+      "p_holm": 2.2782137237779042e-11,
+      "reading": "supported",
+      "reading_with_welch": "supported",
+      "p_holm_with_welch": 2.2782137237779042e-11
+    },
+    "H1 common garden rally": {
+      "estimate": 0.6801829757109683,
+      "ci95": [
+        0.6083879065601175,
+        0.7519780448618191
+      ],
+      "p": 3.0214840867320553e-13,
+      "n": 18,
+      "prediction": "above 0",
+      "test": "one-sample t against 0, assay_rally_diff, standard haploid",
+      "unchanged": true,
+      "p_holm": 6.949413399483727e-12,
+      "reading": "supported",
+      "reading_with_welch": "supported",
+      "p_holm_with_welch": 6.949413399483727e-12
+    },
+    "H1 common garden freeze": {
+      "estimate": 0.6852188422915769,
+      "ci95": [
+        0.5892383099124048,
+        0.7811993746707491
+      ],
+      "p": 2.8990882478819627e-11,
+      "n": 18,
+      "prediction": "above 0",
+      "test": "one-sample t against 0, assay_freeze_diff, standard haploid",
+      "unchanged": true,
+      "p_holm": 5.508267670975729e-10,
+      "reading": "supported",
+      "reading_with_welch": "supported",
+      "p_holm_with_welch": 5.508267670975729e-10
+    },
+    "H1b behavior flee": {
+      "estimate": 0.26199626489781946,
+      "ci95": [
+        0.1501015527356746,
+        0.3738909770599643
+      ],
+      "p": 5.212190348010925e-05,
+      "n": [
+        18,
+        18
+      ],
+      "prediction": "above 0",
+      "test": "Welch, standard haploid minus standard diploid, raw slope behavior_flee_slope",
+      "unchanged": true,
+      "p_holm": 0.0003127314208806555,
+      "reading": "supported",
+      "reading_with_welch": "supported",
+      "p_holm_with_welch": 0.0002606095174005462
+    },
+    "H1b behavior rally": {
+      "estimate": 0.2686389513559846,
+      "ci95": [
+        0.19409508924813873,
+        0.34318281346383045
+      ],
+      "p": 8.978804245815658e-08,
+      "n": [
+        18,
+        18
+      ],
+      "prediction": "above 0",
+      "test": "Welch, standard haploid minus standard diploid, raw slope behavior_rally_slope",
+      "unchanged": true,
+      "p_holm": 1.2570325944141922e-06,
+      "reading": "supported",
+      "reading_with_welch": "supported",
+      "p_holm_with_welch": 1.077456509497879e-06
+    },
+    "H1b behavior freeze": {
+      "estimate": 0.23777873059847854,
+      "ci95": [
+        0.1772694723413508,
+        0.2982879888556063
+      ],
+      "p": 6.6382925957579716e-09,
+      "n": [
+        18,
+        18
+      ],
+      "prediction": "above 0",
+      "test": "Welch, standard haploid minus standard diploid, raw slope behavior_freeze_slope",
+      "unchanged": true,
+      "p_holm": 1.1285097412788552e-07,
+      "reading": "supported",
+      "reading_with_welch": "supported",
+      "p_holm_with_welch": 1.0621268153212755e-07
+    },
+    "H1b assay flee": {
+      "estimate": 0.253999770882787,
+      "ci95": [
+        0.18553859317234928,
+        0.32246094859322477
+      ],
+      "p": 2.534850678264065e-08,
+      "n": [
+        18,
+        18
+      ],
+      "prediction": "above 0",
+      "test": "Welch, standard haploid minus standard diploid, raw slope assay_flee_slope",
+      "unchanged": true,
+      "p_holm": 3.802276017396098e-07,
+      "reading": "supported",
+      "reading_with_welch": "supported",
+      "p_holm_with_welch": 3.548790949569691e-07
+    },
+    "H1b assay rally": {
+      "estimate": 0.25964393247592055,
+      "ci95": [
+        0.19649597047169948,
+        0.3227918944801416
+      ],
+      "p": 1.605728350938448e-08,
+      "n": [
+        18,
+        18
+      ],
+      "prediction": "above 0",
+      "test": "Welch, standard haploid minus standard diploid, raw slope assay_rally_slope",
+      "unchanged": true,
+      "p_holm": 2.5691653615015166e-07,
+      "reading": "supported",
+      "reading_with_welch": "supported",
+      "p_holm_with_welch": 2.408592526407672e-07
+    },
+    "H1b assay freeze": {
+      "estimate": 0.24694460143729657,
+      "ci95": [
+        0.17148509320096192,
+        0.3224041096736312
+      ],
+      "p": 2.4823016282338686e-07,
+      "n": [
+        18,
+        18
+      ],
+      "prediction": "above 0",
+      "test": "Welch, standard haploid minus standard diploid, raw slope assay_freeze_slope",
+      "unchanged": true,
+      "p_holm": 3.226992116704029e-06,
+      "reading": "supported",
+      "reading_with_welch": "supported",
+      "p_holm_with_welch": 2.4823016282338687e-06
+    },
+    "H4a 3:1 predator_near": {
+      "estimate": 0.1067,
+      "ci95": null,
+      "p": 0.7439714780750569,
+      "n": 200,
+      "prediction": "fit",
+      "test": "chi-square of the dominant cross's F2 against 3:1",
+      "unchanged": true,
+      "p_holm": 1.0,
+      "reading": "supported",
+      "reading_with_welch": "supported",
+      "p_holm_with_welch": 1.0
+    },
+    "H4a 3:1 predator_far": {
+      "estimate": 0.1067,
+      "ci95": null,
+      "p": 0.7439714780750569,
+      "n": 200,
+      "prediction": "fit",
+      "test": "chi-square of the dominant cross's F2 against 3:1",
+      "unchanged": true,
+      "p_holm": 1.0,
+      "reading": "supported",
+      "reading_with_welch": "supported",
+      "p_holm_with_welch": 1.0
+    }
+  },
+  "outside_the_family": {
+    "H3 freeze conserve": {
+      "estimate": -0.10785895284400746,
+      "ci95": [
+        -0.18665182593351837,
+        -0.029066079754496543
+      ],
+      "df": 29,
+      "p": 0.009004950353204986,
+      "n": 30,
+      "test": "paired t by seed, predator minus no predator, real-minus-shadow slope",
+      "prediction": "none",
+      "note": "reported, not in the family"
+    },
+    "H3 freeze interpret": {
+      "estimate": -0.0475635034837647,
+      "ci95": [
+        -0.1268756634772193,
+        0.031748656509689874
+      ],
+      "df": 29,
+      "p": 0.2298672030405124,
+      "n": 30,
+      "test": "paired t by seed, predator minus no predator, real-minus-shadow slope",
+      "prediction": "none",
+      "note": "reported, not in the family"
+    }
+  },
+  "readings_changed": [],
+  "largest_adjusted_p_of_supported_directional": 0.004152382558045148
+}

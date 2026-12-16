@@ -36,6 +36,24 @@ here=$(cd "$(dirname "$0")/.." && pwd)
 BEAR_TREE=${BEAR_TREE:-$HOME/Work/bear-dev}
 PY=${PY:-$HOME/Work/paper-behavioral-genetics-artifacts/.venv/bin/python}
 LOG_DIR=${LOG_DIR:-$HOME/Work/behavioral-genetics-logs}
+MANIFEST=${MANIFEST:-$here/runs/manifest.jsonl}
+# The rerun (paper repo design/rerun-plan-2026-12-12.md and its amendment 1)
+# keeps its logs and its manifest apart from the paper's runs. A log folder
+# under behavioral-genetics-logs-rerun goes with a manifest-rerun*.jsonl and
+# nothing else, and the other way round.
+case "$LOG_DIR" in
+    */behavioral-genetics-logs-rerun|*/behavioral-genetics-logs-rerun/*) in_rerun=1 ;;
+    *) in_rerun=0 ;;
+esac
+case "$MANIFEST" in
+    */manifest-rerun*.jsonl) manifest_rerun=1 ;;
+    *) manifest_rerun=0 ;;
+esac
+if [ "$in_rerun" -ne "$manifest_rerun" ]; then
+    echo "$0: the log folder $LOG_DIR and the manifest $MANIFEST must both be the" \
+         "rerun's or both not" >&2
+    exit 2
+fi
 mkdir -p "$LOG_DIR"
 
 out="$LOG_DIR/$name.json"
@@ -98,7 +116,7 @@ set -e
 server_after=$(server_state)
 
 "$PY" "$here/scripts/manifest.py" --name "$name" --log-dir "$LOG_DIR" --commit "$commit" \
-    --dirty "$dirty" --started "$started" --status "$status" --manifest "$here/runs/manifest.jsonl" \
+    --dirty "$dirty" --started "$started" --status "$status" --manifest "$MANIFEST" \
     --server-before "$server_before" --server-after "$server_after" \
     -- "$@"
 exit "$status"

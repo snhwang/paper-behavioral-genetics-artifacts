@@ -1,0 +1,10 @@
+rerun plan f1538010, campaign h3a, Slurm job 2061
+runs repo be68a84 Rerun smoke check: no danger queries expected where no predator comes, and founders checked against the seed's full draw
+BEAR v0.6.2 d0b6fd5 Example: the predator loci's founder sentence says "appears"
+founder file /home/snhwang/Work/paper-behavioral-genetics-runs/founders/founders_reviewed.json (5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc)
+log folder /home/snhwang/Work/behavioral-genetics-logs-rerun/h3, manifest /home/snhwang/Work/paper-behavioral-genetics-runs/runs/manifest-rerun.jsonl
+extra run arguments: --predator-situation current --names-in-match off --assay-health reset --retrieval current
+GPU driver 580.196.07, kernel 7.0.0-1027-nvidia
+server state in /home/snhwang/Work/behavioral-genetics-logs-rerun/h3/server-job-2061.json
+started 2026-12-13T12:49:01-05:00
+finished 2026-12-14T08:12:18-05:00, runs not sound: 0

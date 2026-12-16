@@ -35,6 +35,10 @@ are not changed (amendment 5). A2's two shares are each within one arm.
 Usage:
   python scripts/cluster_intervals.py --results results-final --out results-final/cluster_intervals
   python scripts/cluster_intervals.py --self-test
+
+--without-name-effect (added 2026-12-13) leaves out item 4, for the rerun on
+BEAR 0.6.2, where no name enters the match and the name-effect analysis is
+not run (ALife design/rerun-plan-2026-12-12.md, "Left out").
 """
 
 from __future__ import annotations
@@ -85,15 +89,22 @@ def by_seed(points) -> dict:
 
 
 def item(label, where, points) -> dict:
+    # A run whose value is undefined (NaN, such as an effective size the drift fit
+    # could not estimate from fewer than three generations) is left out, as
+    # known_answer.py's own summary leaves it out. One NaN would otherwise make the
+    # whole interval NaN.
+    dropped = [f"{c}-s{s}" for c, s, v in points if not math.isfinite(v)]
+    points = [(c, s, v) for c, s, v in points if math.isfinite(v)]
     runs = mean_ci([v for _, _, v in points])
     seeds = by_seed(points)
     widen = None
     if runs.get("ci95") and seeds.get("ci95"):
         widen = (seeds["ci95"][1] - seeds["ci95"][0]) / (runs["ci95"][1] - runs["ci95"][0])
-    return {"label": label, "where": where, "across_runs": runs, "by_seed": seeds, "width_ratio": widen}
+    return {"label": label, "where": where, "across_runs": runs, "by_seed": seeds, "width_ratio": widen,
+            "dropped_undefined": dropped}
 
 
-def collect(results: Path) -> list[dict]:
+def collect(results: Path, name_effect: bool = True) -> list[dict]:
     out = []
     ka = list(csv.DictReader((results / "known_answer/known_answer_runs.csv").open(encoding="utf-8")))
     pts = [(r["cell"], int(r["seed"]), float(r["Ne_uncorrected"])) for r in ka if r["cell"] in HAPLOID_CONSERVE]
@@ -108,6 +119,8 @@ def collect(results: Path) -> list[dict]:
     out.append(item("Change of on(danger) in the shadow under interpret, share of loci",
                     "H5 text, falls by 0.11 [0.09, 0.12]", pts))
 
+    if not name_effect:
+        return out
     ne = list(csv.DictReader((results / "name_effect_r1/name_effect_runs.csv").open(encoding="utf-8")))
     pts = [(*split(r["run"]), float(r["n1_predator"])) for r in ne]
     it = item("Decisions in the two predator situations that differ without names",
@@ -143,13 +156,14 @@ def main() -> None:
     ap.add_argument("--results", type=Path)
     ap.add_argument("--out", type=Path)
     ap.add_argument("--self-test", action="store_true")
+    ap.add_argument("--without-name-effect", action="store_true")
     a = ap.parse_args()
     if a.self_test:
         self_test()
         return
     if not a.results or not a.out:
         raise SystemExit("give --results and --out, or --self-test")
-    items = collect(a.results)
+    items = collect(a.results, name_effect=not a.without_name_effect)
     a.out.mkdir(parents=True, exist_ok=True)
     (a.out / "cluster_intervals.json").write_text(
         json.dumps({"plan": "final-runs plan, amendment 5, part C", "items": items}, indent=1), encoding="utf-8")
@@ -165,6 +179,8 @@ def main() -> None:
         r, s = it["across_runs"], it["by_seed"]
         print(f"== {it['label']} ({it['where']})")
         print(f"   across {r['n']} runs: {r['mean']:.4f} [{r['ci95'][0]:.4f}, {r['ci95'][1]:.4f}]")
+        if it.get("dropped_undefined"):
+            print(f"   left out as undefined: {', '.join(it['dropped_undefined'])}")
         print(f"   by seed ({s['n']} seeds, {len(s['cells'])} cells, balanced {s['balanced']}): "
               f"{s['mean']:.4f} [{s['ci95'][0]:.4f}, {s['ci95'][1]:.4f}], {it['width_ratio']:.2f} times as wide")
         if "rule" in it:

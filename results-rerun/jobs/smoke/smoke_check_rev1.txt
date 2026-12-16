@@ -1,0 +1,154 @@
+runs repo be68a84 Rerun smoke check: no danger queries expected where no predator comes, and founders checked against the seed's full draw
+1. The code
+  ok    the tree is at d0b6fd5 (found d0b6fd5)
+  ok    the tree is clean
+  ok    the current predator texts are the plan's
+  ok    the founder sentence at predator defense and stealth is "It acts on this when a predator appears" ({'predator_defense': 'It acts on this when a predator appears', 'stealth': 'It acts on this when a predator appears'})
+  ok    the smoke job left run logs in /home/snhwang/Work/behavioral-genetics-logs-rerun/smoke (6)
+
+2 and 3. Run h12-std-dip-s1
+  ok    it is in the smoke manifest
+  ok    manifest commit d0b6fd5
+  ok    manifest: clean tree
+  ok    run arguments carry --predator-situation current
+  ok    run arguments carry --names-in-match off
+  ok    run arguments carry --assay-health reset
+  ok    run arguments carry --retrieval current
+  ok    the model server was not restarted or replaced
+  ok    it reached its tick limit
+  ok    no breeding failed
+  ok    metadata: predator_situation current
+  ok    metadata: names_in_match off
+  ok    metadata: assay_health reset
+  ok    danger queries: 387 with the new texts, 0 with the 0.6.1 texts, 0 other
+  ok    founders: 25 of the 25 founder genomes seen in the run are among the 30 its seed draws
+  ok    founders: 26 of the 26 founder genomes seen in the paper's h12-std-dip-s1 are among them, its "is near" read as "appears"
+  founders seen in either run: 26 of 30
+  physiology, rerun: {'strengths': {'hungry foraging find food eat': 0.8015, 'survive starvation endurance resilience': 0.7094, 'hide conceal stealth avoid detection': 0.8326, 'fight aggression territorial combat': 0.8211, 'mate reproduce offspring eager breed': 0.504}, 'stats': {'speed': 0.5677, 'damage': 0.4453, 'defense': 0.6471, 'attractiveness': 0.6651, 'breed_drive': 0.8663, 'food_finding': 0.599, 'climate_resist': 0.6199, 'aggression': 0.7062, 'sociability': 0.5949, 'exploration_drive': 0.5122}, 'speed_base': 1.4087}
+  physiology, paper: {'strengths': {'hungry foraging find food eat': 0.795, 'survive starvation endurance resilience': 0.7066, 'hide conceal stealth avoid detection': 0.8208, 'fight aggression territorial combat': 0.8012, 'mate reproduce offspring eager breed': 0.556}, 'stats': {'speed': 0.5683, 'damage': 0.4453, 'defense': 0.6476, 'attractiveness': 0.6651, 'breed_drive': 0.8663, 'food_finding': 0.599, 'climate_resist': 0.6199, 'aggression': 0.7036, 'sociability': 0.5949, 'exploration_drive': 0.5128}, 'speed_base': 1.4087}
+
+2 and 3. Run h12-std-hap-s1
+  ok    it is in the smoke manifest
+  ok    manifest commit d0b6fd5
+  ok    manifest: clean tree
+  ok    run arguments carry --predator-situation current
+  ok    run arguments carry --names-in-match off
+  ok    run arguments carry --assay-health reset
+  ok    run arguments carry --retrieval current
+  ok    the model server was not restarted or replaced
+  ok    it reached its tick limit
+  ok    no breeding failed
+  ok    metadata: predator_situation current
+  ok    metadata: names_in_match off
+  ok    metadata: assay_health reset
+  ok    danger queries: 447 with the new texts, 0 with the 0.6.1 texts, 0 other
+  ok    founders: 17 of the 17 founder genomes seen in the run are among the 30 its seed draws
+  ok    founders: 18 of the 18 founder genomes seen in the paper's h12-std-hap-s1 are among them, its "is near" read as "appears"
+  founders seen in either run: 19 of 30
+  physiology, rerun: {'strengths': {'hungry foraging find food eat': 0.8015, 'survive starvation endurance resilience': 0.7094, 'hide conceal stealth avoid detection': 0.8326, 'fight aggression territorial combat': 0.8211, 'mate reproduce offspring eager breed': 0.504}, 'stats': {'speed': 0.5677, 'damage': 0.4453, 'defense': 0.6471, 'attractiveness': 0.6651, 'breed_drive': 0.8663, 'food_finding': 0.599, 'climate_resist': 0.6199, 'aggression': 0.7062, 'sociability': 0.5949, 'exploration_drive': 0.5122}, 'speed_base': 1.4087}
+  physiology, paper: {'strengths': {'hungry foraging find food eat': 0.795, 'survive starvation endurance resilience': 0.7066, 'hide conceal stealth avoid detection': 0.8208, 'fight aggression territorial combat': 0.8012, 'mate reproduce offspring eager breed': 0.556}, 'stats': {'speed': 0.5683, 'damage': 0.4453, 'defense': 0.6476, 'attractiveness': 0.6651, 'breed_drive': 0.8663, 'food_finding': 0.599, 'climate_resist': 0.6199, 'aggression': 0.7036, 'sociability': 0.5949, 'exploration_drive': 0.5128}, 'speed_base': 1.4087}
+
+2 and 3. Run h3-conserve-nopred-s1
+  ok    it is in the smoke manifest
+  ok    manifest commit d0b6fd5
+  ok    manifest: clean tree
+  ok    run arguments carry --predator-situation current
+  ok    run arguments carry --names-in-match off
+  ok    run arguments carry --assay-health reset
+  ok    run arguments carry --retrieval current
+  ok    the model server was not restarted or replaced
+  ok    it reached its tick limit
+  ok    no breeding failed
+  ok    metadata: predator_situation current
+  ok    metadata: names_in_match off
+  ok    metadata: assay_health reset
+  ok    no predator comes, and no danger queries were logged (0 new, 0 0.6.1, 0 other)
+  ok    founders: 18 of the 18 founder genomes seen in the run are among the 30 its seed draws
+  ok    founders: 24 of the 24 founder genomes seen in the paper's h3-conserve-nopred-s1 are among them, its "is near" read as "appears"
+  founders seen in either run: 24 of 30
+  physiology, rerun: {'strengths': {'hungry foraging find food eat': 0.8015, 'survive starvation endurance resilience': 0.7094, 'hide conceal stealth avoid detection': 0.8326, 'fight aggression territorial combat': 0.8211, 'mate reproduce offspring eager breed': 0.504}, 'stats': {'speed': 0.5677, 'damage': 0.4453, 'defense': 0.6471, 'attractiveness': 0.6651, 'breed_drive': 0.8663, 'food_finding': 0.599, 'climate_resist': 0.6199, 'aggression': 0.7062, 'sociability': 0.5949, 'exploration_drive': 0.5122}, 'speed_base': 1.4087}
+  physiology, paper: {'strengths': {'hungry foraging find food eat': 0.795, 'survive starvation endurance resilience': 0.7066, 'hide conceal stealth avoid detection': 0.8208, 'fight aggression territorial combat': 0.8012, 'mate reproduce offspring eager breed': 0.556}, 'stats': {'speed': 0.5683, 'damage': 0.4453, 'defense': 0.6476, 'attractiveness': 0.6651, 'breed_drive': 0.8663, 'food_finding': 0.599, 'climate_resist': 0.6199, 'aggression': 0.7036, 'sociability': 0.5949, 'exploration_drive': 0.5128}, 'speed_base': 1.4087}
+
+2 and 3. Run h3-conserve-pred-s1
+  ok    it is in the smoke manifest
+  ok    manifest commit d0b6fd5
+  ok    manifest: clean tree
+  ok    run arguments carry --predator-situation current
+  ok    run arguments carry --names-in-match off
+  ok    run arguments carry --assay-health reset
+  ok    run arguments carry --retrieval current
+  ok    the model server was not restarted or replaced
+  ok    it reached its tick limit
+  ok    no breeding failed
+  ok    metadata: predator_situation current
+  ok    metadata: names_in_match off
+  ok    metadata: assay_health reset
+  ok    danger queries: 801 with the new texts, 0 with the 0.6.1 texts, 0 other
+  ok    founders: 14 of the 14 founder genomes seen in the run are among the 30 its seed draws
+  ok    founders: 15 of the 15 founder genomes seen in the paper's h3-conserve-pred-s1 are among them, its "is near" read as "appears"
+  founders seen in either run: 17 of 30
+  physiology, rerun: {'strengths': {'hungry foraging find food eat': 0.8015, 'survive starvation endurance resilience': 0.7094, 'hide conceal stealth avoid detection': 0.8326, 'fight aggression territorial combat': 0.8211, 'mate reproduce offspring eager breed': 0.504}, 'stats': {'speed': 0.5677, 'damage': 0.4453, 'defense': 0.6471, 'attractiveness': 0.6651, 'breed_drive': 0.8663, 'food_finding': 0.599, 'climate_resist': 0.6199, 'aggression': 0.7062, 'sociability': 0.5949, 'exploration_drive': 0.5122}, 'speed_base': 1.4087}
+  physiology, paper: {'strengths': {'hungry foraging find food eat': 0.795, 'survive starvation endurance resilience': 0.7066, 'hide conceal stealth avoid detection': 0.8208, 'fight aggression territorial combat': 0.8012, 'mate reproduce offspring eager breed': 0.556}, 'stats': {'speed': 0.5683, 'damage': 0.4453, 'defense': 0.6476, 'attractiveness': 0.6651, 'breed_drive': 0.8663, 'food_finding': 0.599, 'climate_resist': 0.6199, 'aggression': 0.7036, 'sociability': 0.5949, 'exploration_drive': 0.5128}, 'speed_base': 1.4087}
+
+2 and 3. Run h3-interpret-nopred-s1
+  ok    it is in the smoke manifest
+  ok    manifest commit d0b6fd5
+  ok    manifest: clean tree
+  ok    run arguments carry --predator-situation current
+  ok    run arguments carry --names-in-match off
+  ok    run arguments carry --assay-health reset
+  ok    run arguments carry --retrieval current
+  ok    the model server was not restarted or replaced
+  ok    it reached its tick limit
+  ok    no breeding failed
+  ok    metadata: predator_situation current
+  ok    metadata: names_in_match off
+  ok    metadata: assay_health reset
+  ok    no predator comes, and no danger queries were logged (0 new, 0 0.6.1, 0 other)
+  ok    founders: 18 of the 18 founder genomes seen in the run are among the 30 its seed draws
+  ok    founders: 17 of the 17 founder genomes seen in the paper's h3-interpret-nopred-s1 are among them, its "is near" read as "appears"
+  founders seen in either run: 18 of 30
+  physiology, rerun: {'strengths': {'hungry foraging find food eat': 0.8015, 'survive starvation endurance resilience': 0.7094, 'hide conceal stealth avoid detection': 0.8326, 'fight aggression territorial combat': 0.8211, 'mate reproduce offspring eager breed': 0.504}, 'stats': {'speed': 0.5677, 'damage': 0.4453, 'defense': 0.6471, 'attractiveness': 0.6651, 'breed_drive': 0.8663, 'food_finding': 0.599, 'climate_resist': 0.6199, 'aggression': 0.7062, 'sociability': 0.5949, 'exploration_drive': 0.5122}, 'speed_base': 1.4087}
+  physiology, paper: {'strengths': {'hungry foraging find food eat': 0.795, 'survive starvation endurance resilience': 0.7066, 'hide conceal stealth avoid detection': 0.8208, 'fight aggression territorial combat': 0.8012, 'mate reproduce offspring eager breed': 0.556}, 'stats': {'speed': 0.5683, 'damage': 0.4453, 'defense': 0.6476, 'attractiveness': 0.6651, 'breed_drive': 0.8663, 'food_finding': 0.599, 'climate_resist': 0.6199, 'aggression': 0.7036, 'sociability': 0.5949, 'exploration_drive': 0.5128}, 'speed_base': 1.4087}
+
+2 and 3. Run h3-interpret-pred-s1
+  ok    it is in the smoke manifest
+  ok    manifest commit d0b6fd5
+  ok    manifest: clean tree
+  ok    run arguments carry --predator-situation current
+  ok    run arguments carry --names-in-match off
+  ok    run arguments carry --assay-health reset
+  ok    run arguments carry --retrieval current
+  ok    the model server was not restarted or replaced
+  ok    it reached its tick limit
+  ok    no breeding failed
+  ok    metadata: predator_situation current
+  ok    metadata: names_in_match off
+  ok    metadata: assay_health reset
+  ok    danger queries: 921 with the new texts, 0 with the 0.6.1 texts, 0 other
+  ok    founders: 16 of the 16 founder genomes seen in the run are among the 30 its seed draws
+  ok    founders: 21 of the 21 founder genomes seen in the paper's h3-interpret-pred-s1 are among them, its "is near" read as "appears"
+  founders seen in either run: 23 of 30
+  physiology, rerun: {'strengths': {'hungry foraging find food eat': 0.8015, 'survive starvation endurance resilience': 0.7094, 'hide conceal stealth avoid detection': 0.8326, 'fight aggression territorial combat': 0.8211, 'mate reproduce offspring eager breed': 0.504}, 'stats': {'speed': 0.5677, 'damage': 0.4453, 'defense': 0.6471, 'attractiveness': 0.6651, 'breed_drive': 0.8663, 'food_finding': 0.599, 'climate_resist': 0.6199, 'aggression': 0.7062, 'sociability': 0.5949, 'exploration_drive': 0.5122}, 'speed_base': 1.4087}
+  physiology, paper: {'strengths': {'hungry foraging find food eat': 0.795, 'survive starvation endurance resilience': 0.7066, 'hide conceal stealth avoid detection': 0.8208, 'fight aggression territorial combat': 0.8012, 'mate reproduce offspring eager breed': 0.556}, 'stats': {'speed': 0.5683, 'damage': 0.4453, 'defense': 0.6476, 'attractiveness': 0.6651, 'breed_drive': 0.8663, 'food_finding': 0.599, 'climate_resist': 0.6199, 'aggression': 0.7036, 'sociability': 0.5949, 'exploration_drive': 0.5128}, 'speed_base': 1.4087}
+
+4. Inheritance, under the runs' settings
+  ok    haploid child: no name in any copy's tags (31 copies, 0 with a name)
+  ok    haploid child: no persona entry (0)
+  ok    haploid child: gate tags ['predator_far', 'predator_near']
+  ok    haploid grandchild: no name in any copy's tags (31 copies, 0 with a name)
+  ok    haploid grandchild: no persona entry (0)
+  ok    haploid grandchild: gate tags ['predator_far', 'predator_near']
+  ok    diploid_dominant child: no name in any copy's tags (62 copies, 0 with a name)
+  ok    diploid_dominant child: no persona entry (0)
+  ok    diploid_dominant child: gate tags ['predator_far', 'predator_near']
+  ok    diploid_dominant grandchild: no name in any copy's tags (62 copies, 0 with a name)
+  ok    diploid_dominant grandchild: no persona entry (0)
+  ok    diploid_dominant grandchild: gate tags ['predator_far', 'predator_near']
+  ok    control: with names on, the detector finds them (95 copies)
+  ok    founder predator_defense carries the new sentence or its own condition
+  ok    founder predator_defense does not carry "It acts on this when a predator is near"
+  ok    founder stealth carries the new sentence or its own condition
+  ok    founder stealth does not carry "It acts on this when a predator is near"
+
+PASSED: 0 check(s) failed

@@ -1,0 +1,177 @@
+{
+  "h12-std-hap-s1": {
+    "arm": "std-hap",
+    "seed": 1,
+    "danger_decisions": 8820,
+    "predator_defense_share": 0.999546485260771,
+    "by_locus": {
+      "predator_defense": 8816,
+      "stealth": 4
+    }
+  },
+  "h12-std-hap-s2": {
+    "arm": "std-hap",
+    "seed": 2,
+    "danger_decisions": 9123,
+    "predator_defense_share": 0.9985750301435932,
+    "by_locus": {
+      "predator_defense": 9110,
+      "stealth": 13
+    }
+  },
+  "h12-std-hap-s3": {
+    "arm": "std-hap",
+    "seed": 3,
+    "danger_decisions": 10679,
+    "predator_defense_share": 0.9655398445547336,
+    "by_locus": {
+      "predator_defense": 10311,
+      "stealth": 368
+    }
+  },
+  "h12-std-hap-s4": {
+    "arm": "std-hap",
+    "seed": 4,
+    "danger_decisions": 9596,
+    "predator_defense_share": 0.9886411004585244,
+    "by_locus": {
+      "predator_defense": 9487,
+      "stealth": 109
+    }
+  },
+  "h12-std-hap-s5": {
+    "arm": "std-hap",
+    "seed": 5,
+    "danger_decisions": 8470,
+    "predator_defense_share": 0.9906729634002361,
+    "by_locus": {
+      "predator_defense": 8391,
+      "stealth": 79
+    }
+  },
+  "h12-std-hap-s6": {
+    "arm": "std-hap",
+    "seed": 6,
+    "danger_decisions": 10050,
+    "predator_defense_share": 1.0,
+    "by_locus": {
+      "predator_defense": 10050
+    }
+  },
+  "h12-std-hap-s7": {
+    "arm": "std-hap",
+    "seed": 7,
+    "danger_decisions": 9213,
+    "predator_defense_share": 0.9978291544556604,
+    "by_locus": {
+      "predator_defense": 9193,
+      "stealth": 20
+    }
+  },
+  "h12-std-hap-s8": {
+    "arm": "std-hap",
+    "seed": 8,
+    "danger_decisions": 7621,
+    "predator_defense_share": 1.0,
+    "by_locus": {
+      "predator_defense": 7621
+    }
+  },
+  "h12-std-hap-s9": {
+    "arm": "std-hap",
+    "seed": 9,
+    "danger_decisions": 8957,
+    "predator_defense_share": 1.0,
+    "by_locus": {
+      "predator_defense": 8957
+    }
+  },
+  "h12-std-hap-s10": {
+    "arm": "std-hap",
+    "seed": 10,
+    "danger_decisions": 10878,
+    "predator_defense_share": 0.9928295642581357,
+    "by_locus": {
+      "predator_defense": 10800,
+      "stealth": 78
+    }
+  },
+  "h12-std-hap-s11": {
+    "arm": "std-hap",
+    "seed": 11,
+    "danger_decisions": 8343,
+    "predator_defense_share": 0.9988013903871509,
+    "by_locus": {
+      "predator_defense": 8333,
+      "stealth": 10
+    }
+  },
+  "h12-std-hap-s12": {
+    "arm": "std-hap",
+    "seed": 12,
+    "danger_decisions": 9770,
+    "predator_defense_share": 0.9784032753326509,
+    "by_locus": {
+      "predator_defense": 9559,
+      "stealth": 211
+    }
+  },
+  "h12-std-hap-s13": {
+    "arm": "std-hap",
+    "seed": 13,
+    "danger_decisions": 7175,
+    "predator_defense_share": 0.9973519163763066,
+    "by_locus": {
+      "predator_defense": 7156,
+      "stealth": 19
+    }
+  },
+  "h12-std-hap-s14": {
+    "arm": "std-hap",
+    "seed": 14,
+    "danger_decisions": 10421,
+    "predator_defense_share": 0.9992323193551482,
+    "by_locus": {
+      "predator_defense": 10413,
+      "stealth": 8
+    }
+  },
+  "h12-std-hap-s15": {
+    "arm": "std-hap",
+    "seed": 15,
+    "danger_decisions": 8214,
+    "predator_defense_share": 1.0,
+    "by_locus": {
+      "predator_defense": 8214
+    }
+  },
+  "h12-std-hap-s16": {
+    "arm": "std-hap",
+    "seed": 16,
+    "danger_decisions": 8775,
+    "predator_defense_share": 0.9982905982905983,
+    "by_locus": {
+      "predator_defense": 8760,
+      "stealth": 15
+    }
+  },
+  "h12-std-hap-s17": {
+    "arm": "std-hap",
+    "seed": 17,
+    "danger_decisions": 8288,
+    "predator_defense_share": 1.0,
+    "by_locus": {
+      "predator_defense": 8288
+    }
+  },
+  "h12-std-hap-s18": {
+    "arm": "std-hap",
+    "seed": 18,
+    "danger_decisions": 9004,
+    "predator_defense_share": 0.997001332741004,
+    "by_locus": {
+      "predator_defense": 8977,
+      "stealth": 27
+    }
+  }
+}

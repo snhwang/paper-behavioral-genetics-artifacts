@@ -1,0 +1,4 @@
+label,where,runs,mean,runs_low,runs_high,seeds,cells,balanced,seed_low,seed_high,width_ratio
+"Effective population size of the shadow, haploid runs","known-answer table and text, 49 [45, 54]",77,52.12408384012459,48.838957866114434,55.40920981413475,30,3,False,48.51313731190656,55.217530896755534,1.0204165133833378
+"Misregulated action markers under conserve, real genome","Table tab:h5 and text, 61% [59, 63]",60,0.620209857667738,0.6054611615444401,0.6349585537910358,30,2,True,0.6063068565290249,0.634112858806451,0.9426596780139122
+"Change of on(danger) in the shadow under interpret, share of loci","H5 text, falls by 0.11 [0.09, 0.12]",60,-0.0945694873786531,-0.103562171732112,-0.0855768030251942,30,2,True,-0.10487155857043427,-0.08426741618687193,1.1456057820842596

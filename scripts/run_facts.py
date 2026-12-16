@@ -28,11 +28,18 @@ lists every other manifest line with a reported run's name, such as earlier
 attempts. It is not a check.
 
 Usage: python run_facts.py RUNS_REPO WORK_DIR OUT.json
+       [--list TSV] [--manifest JSONL] [--sets NAME=COUNT ...]
 WORK_DIR holds the log folders the list names (dgx1's ~/Work).
+
+The three options were added on 2026-12-13 for the rerun on BEAR 0.6.2 (ALife
+design/rerun-plan-2026-12-12.md). The rerun's analysis job writes its own list
+of the 180 logs in the same format, and its runs are in
+runs/manifest-rerun.jsonl. The defaults are the paper's.
 """
 
 from __future__ import annotations
 
+import argparse
 import csv
 import hashlib
 import json
@@ -69,10 +76,19 @@ def distinct(values) -> list:
 
 
 def main() -> None:
-    runs_repo, work, path_out = sys.argv[1:4]
-    with open(os.path.join(runs_repo, "release", "zenodo-v3-logs.tsv"), encoding="utf-8") as f:
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap.add_argument("runs_repo")
+    ap.add_argument("work")
+    ap.add_argument("path_out")
+    ap.add_argument("--list", help="default: RUNS_REPO/release/zenodo-v3-logs.tsv")
+    ap.add_argument("--manifest", help="default: RUNS_REPO/runs/manifest.jsonl")
+    ap.add_argument("--sets", nargs="+", metavar="NAME=COUNT", help="default: the paper's three sets")
+    a = ap.parse_args()
+    runs_repo, work, path_out = a.runs_repo, a.work, a.path_out
+    sets = dict(SETS) if not a.sets else {k: int(v) for k, v in (x.split("=") for x in a.sets)}
+    with open(a.list or os.path.join(runs_repo, "release", "zenodo-v3-logs.tsv"), encoding="utf-8") as f:
         listed = list(csv.DictReader(f, delimiter="\t"))
-    with open(os.path.join(runs_repo, "runs", "manifest.jsonl"), encoding="utf-8") as f:
+    with open(a.manifest or os.path.join(runs_repo, "runs", "manifest.jsonl"), encoding="utf-8") as f:
         manifest = [json.loads(line) for line in f if line.strip()]
     by_sha: dict[str, list[dict]] = {}
     for d in manifest:
@@ -103,7 +119,8 @@ def main() -> None:
 
     servers = [r["model_server"] or {} for r in runs]
     checks = {
-        "162 logs, 42 + 96 + 24 by set": len(runs) == 162 and Counter(r["set"] for r in runs) == Counter(SETS),
+        f"{sum(sets.values())} logs, {' + '.join(str(v) for v in sets.values())} by set":
+            len(runs) == sum(sets.values()) and Counter(r["set"] for r in runs) == Counter(sets),
         "one manifest line per log": all(r["manifest_lines"] == 1 for r in runs),
         "size and sha256 as listed": all(r["size_and_sha256_as_listed"] for r in runs),
         "one host": len({r["host"] for r in runs}) == 1,
@@ -139,14 +156,14 @@ def main() -> None:
             "samplings": distinct(r["rewrite_sampling"] for r in runs),
             "model_servers": distinct(servers),
             "founder_files_by_set": {s: dict(Counter(r["founder_file_sha256"] for r in runs if r["set"] == s))
-                                     for s in SETS},
+                                     for s in sets},
             "n_ticks": sorted({r["n_ticks"] for r in runs}),
             "first_started": min(r["started"] or "~" for r in runs),
             "last_finished": max(r["finished"] or "" for r in runs),
         },
         "other_manifest_lines_with_a_reported_name": {
             "note": "For information, not a check: manifest lines that carry a reported run's name "
-                    "but none of the 162 logs, such as earlier attempts or earlier campaigns.",
+                    f"but none of the {len(runs)} logs, such as earlier attempts or earlier campaigns.",
             "count": len(other_lines),
             "by_commit_host_exit": {k: v for k, v in sorted(Counter(
                 f"{(o['bear_dev_commit'] or '')[:7]} {o['host']} exit {o['exit_status']}"

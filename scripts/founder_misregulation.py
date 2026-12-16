@@ -28,9 +28,16 @@ The encoder runs on the CPU here. The runs placed markers on dgx1's GPU, so a
 score may differ in its last places. The output counts the scores within 0.005
 of 0.60, which are the only ones such a difference could move across it.
 
-Usage: python founder_misregulation.py TREE FOUNDERS.json OUT.json
+Usage: python founder_misregulation.py TREE FOUNDERS.json OUT.json [--rerun]
 TREE is a bear-dev tree (the tag alife-final-runs) or the BEAR 0.6.1 release
 candidate. On the release, scripts/release_settings.py sets its three options.
+
+--rerun (added 2026-12-15 for the rerun on BEAR 0.6.2, ALife
+design/rerun-plan-2026-12-12.md) sets the rerun's settings instead
+(release_settings.apply_rerun). The one that changes placement is the
+predator situation: amendment 1A of that plan makes the founder condition
+sentence of the predator-defense and stealth alleles "It acts on this when a
+predator appears", so the founders' condition placements are measured again.
 """
 
 from __future__ import annotations
@@ -44,6 +51,7 @@ from collections import Counter
 from pathlib import Path
 
 tree, path_founders, path_out = sys.argv[1:4]
+RERUN_MODE = "--rerun" in sys.argv[4:]
 path_founders, path_out = os.path.abspath(path_founders), os.path.abspath(path_out)
 os.environ["CUDA_VISIBLE_DEVICES"] = ""
 os.environ["HF_HUB_OFFLINE"] = "1"
@@ -58,7 +66,12 @@ from bear.retriever import Embedder  # noqa: E402
 from examples.evolutionary_ecosystem.server import brain, gene_engine as ge  # noqa: E402
 
 assert os.path.realpath(ge.__file__).startswith(tree), ge.__file__
-WHICH = release_settings.apply(ge, brain)
+if RERUN_MODE:
+    release_settings.apply_rerun(ge, brain)
+    WHICH = "rerun"
+else:
+    WHICH = release_settings.apply(ge, brain)
+SETTINGS = release_settings.settings(ge, brain)
 
 PLAN = "ALife design/untraced-numbers-plan-2026-12-09.md (sha256 66340df5)"
 MODEL = "BAAI/bge-base-en-v1.5"
@@ -112,6 +125,8 @@ def main() -> None:
         "plan": PLAN,
         "file": os.path.basename(path_founders),
         "sha256": hashlib.sha256(Path(path_founders).read_bytes()).hexdigest(),
+        "tree": WHICH,
+        "settings": SETTINGS,
         "encoder": MODEL,
         "device": "cpu",
         "threshold": MISREGULATED,

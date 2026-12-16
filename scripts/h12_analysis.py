@@ -29,7 +29,14 @@ against standard diploid (Welch); H2, standard haploid against fixed haploid
 
 Per-run values go to CSV beside the summary.
 
+Added 2026-12-13 for the rerun on BEAR 0.6.2 (ALife
+design/rerun-plan-2026-12-12.md): --arms picks the arms (the rerun has no fixed
+haploid arm in the original genome, so H2 is left out when that arm is), and
+--h1b raw makes H1b the difference in raw slopes, the plan's change 4. The
+defaults are the paper's.
+
 Usage: scripts/h12_analysis.py [--log-dir DIR] [--out DIR] [--seeds 1 2 3 4 5 6]
+       [--arms std-hap std-dip] [--h1b null|raw]
        scripts/h12_analysis.py --run NAME:ARM:SEED ...   (any logs, for testing)
 """
 
@@ -295,9 +302,13 @@ def main() -> None:
     ap.add_argument("--seeds", type=int, nargs="+", default=[1, 2, 3, 4, 5, 6])
     ap.add_argument("--run", nargs="+", default=None, metavar="NAME:ARM:SEED",
                     help="Analyse these logs instead of the campaign's (for testing).")
+    ap.add_argument("--arms", nargs="+", choices=ARMS, default=list(ARMS))
+    ap.add_argument("--h1b", choices=("null", "raw"), default="null",
+                    help="H1b on the null-corrected slopes (the paper's) or on the raw slopes (the rerun's)")
     a = ap.parse_args()
+    arms = [arm for arm in ARMS if arm in a.arms]
     specs = ([tuple(s.split(":")) for s in a.run] if a.run else
-             [(f"h12-{arm}-s{s}", arm, str(s)) for s in a.seeds for arm in ARMS])
+             [(f"h12-{arm}-s{s}", arm, str(s)) for s in a.seeds for arm in arms])
 
     rows = []
     for name, arm, seed in specs:
@@ -316,20 +327,26 @@ def main() -> None:
         w.writerows(rows)
 
     arm_vals = lambda arm, key: [r.get(key, float("nan")) for r in rows if r["arm"] == arm]
-    s = {"runs": len(rows), "H1 genotype (std-hap)": mean_ci(arm_vals("std-hap", "genotype_diff")),
-         "H1 behavior (std-hap)": {}, "H1 common garden (std-hap)": {}, "H1b (std-hap minus std-dip)": {},
+    # The paper's defaults write the summary as before, key for key.
+    options = {} if (arms == list(ARMS) and a.h1b == "null") else {"arms": arms, "h1b": a.h1b}
+    s = {"runs": len(rows), **options,
+         "H1 genotype (std-hap)": mean_ci(arm_vals("std-hap", "genotype_diff")),
+         "H1 behavior (std-hap)": {}, "H1 common garden (std-hap)": {}, "H1b (std-hap minus std-dip)": {}}
+    if "fixed-hap" in arms:
+        s.update({
          "H2 epoch effect (std-hap minus fixed-hap)": welch(arm_vals("std-hap", "epoch_v"),
                                                             arm_vals("fixed-hap", "epoch_v")),
          "H2 within a creature (std-hap minus fixed-hap)": welch(arm_vals("std-hap", "within_switch"),
                                                                  arm_vals("fixed-hap", "within_switch")),
          "H2 cells": {arm: {"epoch_v": mean_ci(arm_vals(arm, "epoch_v")),
                             "within_switch": mean_ci(arm_vals(arm, "within_switch"))}
-                      for arm in ("std-hap", "fixed-hap")}}
+                      for arm in ("std-hap", "fixed-hap")}})
+    h1b_col = "diff" if a.h1b == "null" else "slope"
     for kind, label in (("behavior", "H1 behavior (std-hap)"), ("assay", "H1 common garden (std-hap)")):
         for b in BEHAVIORS:
             s[label][b] = mean_ci(arm_vals("std-hap", f"{kind}_{b}_diff"))
-            s["H1b (std-hap minus std-dip)"][f"{kind} {b}"] = welch(arm_vals("std-hap", f"{kind}_{b}_diff"),
-                                                                    arm_vals("std-dip", f"{kind}_{b}_diff"))
+            s["H1b (std-hap minus std-dip)"][f"{kind} {b}"] = welch(arm_vals("std-hap", f"{kind}_{b}_{h1b_col}"),
+                                                                    arm_vals("std-dip", f"{kind}_{b}_{h1b_col}"))
         adj = holm({b: s[label][b].get("p_vs_0", float("nan")) for b in BEHAVIORS})
         for b in BEHAVIORS:
             s[label][b]["p_holm_within_behaviors"] = adj.get(b, float("nan"))
@@ -347,9 +364,10 @@ def main() -> None:
         for b in BEHAVIORS:
             print(f"{label} {b}: {fmt(s[label][b])}")
     for k, v in s["H1b (std-hap minus std-dip)"].items():
-        print(f"H1b {k}: {fmt(v)}")
-    print("H2 epoch effect:", fmt(s["H2 epoch effect (std-hap minus fixed-hap)"]))
-    print("H2 within a creature:", fmt(s["H2 within a creature (std-hap minus fixed-hap)"]))
+        print(f"H1b ({a.h1b} slopes) {k}: {fmt(v)}")
+    if "fixed-hap" in arms:
+        print("H2 epoch effect:", fmt(s["H2 epoch effect (std-hap minus fixed-hap)"]))
+        print("H2 within a creature:", fmt(s["H2 within a creature (std-hap minus fixed-hap)"]))
 
 
 if __name__ == "__main__":

@@ -33,6 +33,14 @@ Usage:
 The second form runs steps 2 and 3 on the first set's H2 logs (seeds 1 to 6,
 no sameness step) and compares every per-run value with the committed outputs
 in results-final/h12, to show the code computes what the first set reported.
+
+--rerun (added 2026-12-13) is for the rerun on BEAR 0.6.2 (ALife
+design/rerun-plan-2026-12-12.md). --first is then the rerun's H1 folder, which
+has no fixed haploid arm, so both arms of B are compared with its
+h12-std-hap-s1, and the fixed arm may differ in "expression" too. The
+within-creature share is H2's one test, with its raw p. Its Holm correction is
+across the rerun's family of 24 (scripts/rerun_tests.py), not here. The epoch
+effect is a description, an estimate and interval with no p value.
 """
 
 from __future__ import annotations
@@ -75,14 +83,16 @@ def metadata(path: Path) -> dict:
         return flat(json.load(f).get("metadata") or {})
 
 
-def sameness(first: Path, logs: Path, seeds: list[int], founders_b: Path, expected: Path) -> dict:
+def sameness(first: Path, logs: Path, seeds: list[int], founders_b: Path, expected: Path,
+             rerun: bool = False) -> dict:
     b_sha = lf_sha256(founders_b)
     want = {f"physiology_values.{k}": v["B_here"]
             for k, v in json.loads(expected.read_text(encoding="utf-8"))["physiology"].items()}
     report: dict = {"founders_B_sha256": b_sha, "runs": {}, "physiology": None}
     failed, phys = [], {}
     for arm in ARMS:
-        ref = metadata(first / f"h12-{arm}-s1.json")
+        ref = metadata(first / f"h12-{'std-hap' if rerun else arm}-s1.json")
+        allowed = ALLOWED + (("expression",) if rerun and arm == "fixed-hap" else ())
         for s in seeds:
             name = f"h12-{arm}-s{s}"
             path = logs / f"{name}.json"
@@ -93,10 +103,13 @@ def sameness(first: Path, logs: Path, seeds: list[int], founders_b: Path, expect
             m = metadata(path)
             problems = []
             for k in sorted(set(ref) | set(m)):
-                if k in ALLOWED or k.startswith("physiology_values."):
+                if k in allowed or k.startswith("physiology_values."):
                     continue
                 if ref.get(k, "<missing>") != m.get(k, "<missing>"):
-                    problems.append(f"{k}: first set {ref.get(k, '<missing>')!r}, this run {m.get(k, '<missing>')!r}")
+                    problems.append(f"{k}: {'reference' if rerun else 'first set'} {ref.get(k, '<missing>')!r}, "
+                                    f"this run {m.get(k, '<missing>')!r}")
+            if rerun and m.get("expression") != {"std-hap": "situational", "fixed-hap": "fixed"}[arm]:
+                problems.append(f"expression {m.get('expression')!r} in the {arm} arm")
             if m.get("seed") != s:
                 problems.append(f"seed: name says {s}, metadata says {m.get('seed')!r}")
             if m.get("founder_alleles.sha256") != b_sha:
@@ -136,6 +149,34 @@ def read_runs(logs: Path, seeds: list[int]) -> list[dict]:
 
 def vals(rows, arm, key, skip_seed=None):
     return [r.get(key, float("nan")) for r in rows if r["arm"] == arm and r["seed"] != skip_seed]
+
+
+def analyse_rerun(rows: list[dict], seeds: list[int]) -> dict:
+    """The rerun: the within-creature share as the test, the epoch effect as a description."""
+    out = {}
+    for label, key in TESTS.items():
+        w = welch(vals(rows, "std-hap", key), vals(rows, "fixed-hap", key))
+        loo = [welch(vals(rows, "std-hap", key, s), vals(rows, "fixed-hap", key, s))["estimate"] for s in seeds]
+        out[label] = {**w, "cells": {arm: mean_ci(vals(rows, arm, key)) for arm in ARMS},
+                      "leave_one_seed_out_estimates": loo}
+    epoch = out["H2 epoch effect"]
+    for k in ("p", "df"):
+        epoch.pop(k, None)
+    within = out["H2 within a creature"]
+    within["prediction"] = "above 0"
+    within["note"] = "raw p. Holm across the family of 24 is in rerun_tests.py"
+    return {"tests": {"H2 within a creature": within}, "descriptions": {"H2 epoch effect": epoch},
+            "A2": a2_block(rows)}
+
+
+def a2_block(rows: list[dict]) -> dict:
+    a2 = {}
+    for arm in ARMS:
+        a2[arm] = {"multi": {c: mean_ci(vals(rows, arm, f"multi_{c}")) for c in CHECKS},
+                   "predator_defense_share": mean_ci(vals(rows, arm, "predator_defense_share"))}
+    a2["choice_in_runs"] = {c: bool(a2["std-hap"]["multi"][c].get("ci95", [0])[0] > CHOICE_BOUND)
+                            for c in CHECKS}
+    return a2
 
 
 def analyse(rows: list[dict], seeds: list[int]) -> dict:
@@ -194,6 +235,7 @@ def main() -> None:
     ap.add_argument("--founders-b", type=Path, default=ROOT / "founders" / "founders_B.json")
     ap.add_argument("--expected-physiology", type=Path, default=ROOT / "founders" / "founders_B_check.json")
     ap.add_argument("--known-answer", action="store_true")
+    ap.add_argument("--rerun", action="store_true")
     a = ap.parse_args()
     a.out.mkdir(parents=True, exist_ok=True)
     if a.known_answer:
@@ -203,15 +245,16 @@ def main() -> None:
         seeds = list(range(lo, hi + 1))
         if a.first is None:
             ap.error("--first is needed for the sameness step")
-        same = sameness(a.first, a.logs, seeds, a.founders_b, a.expected_physiology)
+        same = sameness(a.first, a.logs, seeds, a.founders_b, a.expected_physiology, rerun=a.rerun)
         (a.out / "h2b_sameness.json").write_text(json.dumps(same, indent=1), encoding="utf-8")
         for name in same["differing"]:
             print(f"DIFFERS {name}: {same['runs'].get(name)}")
         if same["differing"]:
             print("Stop. Set the differing runs aside and tell Scott before anything is read.")
             sys.exit(1)
-        print(f"sameness: all {len(same['runs'])} logs match the first set's in every field but the seed, "
-              f"the founder file and its physiology. Physiology {same['physiology']}")
+        print(f"sameness: all {len(same['runs'])} logs match the {'reference' if a.rerun else 'first set'}'s in every field but the seed, "
+              f"the founder file and its physiology{' (and expression in the fixed arm)' if a.rerun else ''}. "
+              f"Physiology {same['physiology']}")
 
     rows = read_runs(a.logs, seeds)
     keys = sorted({k for r in rows for k in r}, key=lambda k: (k not in ("run", "arm", "seed"), k))
@@ -219,16 +262,23 @@ def main() -> None:
         w = csv.DictWriter(f, fieldnames=keys)
         w.writeheader()
         w.writerows(rows)
-    result = {"plan": "final-runs plan, amendment 6", "seeds": seeds, "known_answer": a.known_answer,
-              **analyse(rows, seeds)}
+    if a.rerun:
+        result = {"plan": "ALife rerun plan 2026-12-12 (f1538010)", "seeds": seeds, "known_answer": False,
+                  **analyse_rerun(rows, seeds)}
+    else:
+        result = {"plan": "final-runs plan, amendment 6", "seeds": seeds, "known_answer": a.known_answer,
+                  **analyse(rows, seeds)}
     if a.known_answer:
         result["known_answer_mismatches"] = known_answer(rows)
     (a.out / "h2b_summary.json").write_text(json.dumps(result, indent=1), encoding="utf-8")
 
     for label, t in result["tests"].items():
         ci = t.get("ci95", [float("nan")] * 2)
-        print(f"{label}: {t['estimate']:+.4f} [{ci[0]:+.4f}, {ci[1]:+.4f}] p={t.get('p', float('nan')):.3g} "
-              f"Holm p={t['p_holm']:.3g}: {t['reading']}")
+        tail = (f" Holm p={t['p_holm']:.3g}: {t['reading']}" if "p_holm" in t else " (raw p)")
+        print(f"{label}: {t['estimate']:+.4f} [{ci[0]:+.4f}, {ci[1]:+.4f}] p={t.get('p', float('nan')):.3g}{tail}")
+    for label, t in result.get("descriptions", {}).items():
+        ci = t.get("ci95", [float("nan")] * 2)
+        print(f"{label} (description): {t['estimate']:+.4f} [{ci[0]:+.4f}, {ci[1]:+.4f}]")
     for arm in ARMS:
         m = result["A2"][arm]["multi"]
         print(f"A2 {arm}: more than one locus " + ", ".join(

@@ -16,6 +16,11 @@ Usage: scripts/run_table.py [--set first|b] [--log-dir DIR] [--out DIR]
 --set b was added on 2026-12-08 under amendment 7 (configuration B in the runs
 table). It reads the two H2 cells at seeds 31 to 42. The default, --set first,
 reads the first set's seven cells at seeds 1 to 6, as before.
+
+--set rerun-h3 and --set rerun-h12 were added on 2026-12-13 for the rerun on
+BEAR 0.6.2 (ALife design/rerun-plan-2026-12-12.md): the four H3 cells at seeds
+1 to 30, and the standard haploid and diploid arms at seeds 1 to 18. B in the
+rerun is --set b on the rerun's B folder.
 """
 
 from __future__ import annotations
@@ -28,7 +33,9 @@ from pathlib import Path
 CELLS = ([("H3", f"h3-{m}-{a}") for m in ("conserve", "interpret") for a in ("pred", "nopred")]
          + [("H1, H2", f"h12-{a}") for a in ("std-hap", "fixed-hap", "std-dip")])
 CELLS_B = [("H2, configuration B", f"h12-{a}") for a in ("std-hap", "fixed-hap")]
-SETS = {"first": (CELLS, range(1, 7)), "b": (CELLS_B, range(31, 43))}
+SETS = {"first": (CELLS, range(1, 7)), "b": (CELLS_B, range(31, 43)),
+        "rerun-h3": (CELLS[:4], range(1, 31)),
+        "rerun-h12": ([("H1, H1b", f"h12-{a}") for a in ("std-hap", "std-dip")], range(1, 19))}
 
 
 def main() -> None:

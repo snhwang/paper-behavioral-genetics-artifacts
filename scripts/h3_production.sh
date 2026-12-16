@@ -45,6 +45,11 @@ BASE=(--ticks 30000 --creatures 30 --template-defaults off --founder-draw locus
       --sim-param predator_speed=2.5 --sim-param predator_cooldown=3
       --sim-param predator_driveoff_grace=20 --sim-param predator_driveoff_count=5)
 # With the predator, it returns after 0.4 x 75 = 30 s in predator_bloom. Without, never.
+# EXTRA_ARGS adds run.py options to every run, after the ones above, so a later
+# option wins. Empty for the paper's campaigns. The rerun passes BEAR 0.6.2's
+# settings explicitly, so that each run's arguments record them.
+read -r -a EXTRA <<< "${EXTRA_ARGS:-}"
+BASE+=("${EXTRA[@]}")
 PRED=(--sim-param predator_interval=75)
 NOPRED=(--sim-param predator_interval=1e9)
 

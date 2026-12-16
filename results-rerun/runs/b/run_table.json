@@ -1,0 +1,48 @@
+{
+  "h12-std-hap": {
+    "campaign": "H2, configuration B",
+    "generations": [
+      27,
+      33
+    ],
+    "births": [
+      513,
+      595
+    ],
+    "mean_population": [
+      46.13333333333333,
+      48.31666666666667
+    ],
+    "deaths": 6462,
+    "death_share": {
+      "weather": 0.5122253172392448,
+      "starvation": 0.17192819560507583,
+      "age": 0.15428659857629218,
+      "predator": 0.13478799133395233,
+      "fight": 0.02677189724543485
+    }
+  },
+  "h12-fixed-hap": {
+    "campaign": "H2, configuration B",
+    "generations": [
+      28,
+      33
+    ],
+    "births": [
+      527,
+      597
+    ],
+    "mean_population": [
+      46.78333333333333,
+      48.2
+    ],
+    "deaths": 6499,
+    "death_share": {
+      "weather": 0.4948453608247423,
+      "starvation": 0.18849053700569318,
+      "age": 0.16094783812894292,
+      "predator": 0.1312509616864133,
+      "fight": 0.02446530235420834
+    }
+  }
+}

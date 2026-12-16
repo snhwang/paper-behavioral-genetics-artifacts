@@ -42,10 +42,12 @@ def main() -> None:
     ap.add_argument("--log-dir", type=Path, default=Path.home() / "Work/behavioral-genetics-logs")
     ap.add_argument("--out", type=Path, default=Path(__file__).resolve().parents[1] / "results/h12")
     ap.add_argument("--seeds", type=int, nargs="+", default=[1, 2, 3, 4, 5, 6])
+    ap.add_argument("--arms", nargs="+", choices=ARMS, default=list(ARMS),
+                    help="added 2026-12-13: the rerun has the standard haploid arm only")
     a = ap.parse_args()
     out = {}
     for s in a.seeds:
-        for arm in ARMS:
+        for arm in [x for x in ARMS if x in a.arms]:
             run = f"h12-{arm}-s{s}"
             log = json.loads((a.log_dir / f"{run}.json").read_text(encoding="utf-8"))
             out[run] = {"arm": arm, "seed": s, **danger_share(log)}

@@ -1,0 +1,9 @@
+Slurm job 2246, seed 43, port 8003
+runs repo 0be3d27 Rerun analyses: the scripts read the 0.6.2 logs, H4 crosses the worded pairs, and one family of 24 tests
+BEAR v0.6.2 d0b6fd5 Example: the predator loci's founder sentence says "appears"
+GPU driver 580.196.07, kernel 7.0.0-1027-nvidia
+server state in /home/snhwang/Work/alife-scratch/live-viewer-rerun/server-job-2246.json
+GPU processes before start: 
+command: run.py --host 127.0.0.1 --port 8003 --output /home/snhwang/Work/alife-scratch/live-viewer-rerun/h3-conserve-pred-s43-live-job-2246.json --creatures 30 --template-defaults off --founder-draw locus --spontaneous-fraction 0 --physiology fixed --speech off --shadow on --mutation-rate 0.05 --top-p 0.95 --top-k 20 --lock-epoch predator_bloom --model Qwen3.8-27B-Spark-unsloth --base-url http://192.168.1.177:8000/v1 --sim-param metabolism=0.10 --sim-param food_energy=12 --sim-param food_spawn_rate=0.05 --sim-param starvation_damage=2 --sim-param weather_damage=1.2 --sim-param predator_damage=35 --sim-param predator_speed=2.5 --sim-param predator_cooldown=3 --sim-param predator_driveoff_grace=20 --sim-param predator_driveoff_count=5 --predator-situation current --names-in-match off --assay-health reset --retrieval current --sim-param predator_interval=75 --seed 43
+started 2026-12-15T17:48:43-05:00
+finished 2026-12-15T19:03:46-05:00, exit 124

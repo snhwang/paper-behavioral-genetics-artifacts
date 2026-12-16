@@ -1,0 +1,34 @@
+{
+ "founders_B_sha256": "e91ba2432df3be7abeb625f0ea31681394c5193ce5d94cef8ba4eaf8b854997f",
+ "runs": {
+  "h12-std-hap-s31": [],
+  "h12-std-hap-s32": [],
+  "h12-std-hap-s33": [],
+  "h12-std-hap-s34": [],
+  "h12-std-hap-s35": [],
+  "h12-std-hap-s36": [],
+  "h12-std-hap-s37": [],
+  "h12-std-hap-s38": [],
+  "h12-std-hap-s39": [],
+  "h12-std-hap-s40": [],
+  "h12-std-hap-s41": [],
+  "h12-std-hap-s42": [],
+  "h12-fixed-hap-s31": [],
+  "h12-fixed-hap-s32": [],
+  "h12-fixed-hap-s33": [],
+  "h12-fixed-hap-s34": [],
+  "h12-fixed-hap-s35": [],
+  "h12-fixed-hap-s36": [],
+  "h12-fixed-hap-s37": [],
+  "h12-fixed-hap-s38": [],
+  "h12-fixed-hap-s39": [],
+  "h12-fixed-hap-s40": [],
+  "h12-fixed-hap-s41": [],
+  "h12-fixed-hap-s42": []
+ },
+ "physiology": {
+  "same_in_all_B_logs": true,
+  "max_abs_diff_from_check": 0.05690000000000006
+ },
+ "differing": []
+}

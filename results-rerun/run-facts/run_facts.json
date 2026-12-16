@@ -1,0 +1,5100 @@
+{
+ "script": "run_facts.py",
+ "plan": "ALife design/untraced-numbers-plan-2026-12-09.md (sha256 66340df5)",
+ "checks": {
+  "180 logs, 36 + 120 + 24 by set": true,
+  "one manifest line per log": true,
+  "size and sha256 as listed": true,
+  "one host": true,
+  "one bear-dev commit, clean tree": true,
+  "one model": true,
+  "one sampling": true,
+  "one model server container, never restarted": true,
+  "every run exited 0": true,
+  "no failed breeding": true,
+  "no discarded birth": true,
+  "last snapshot at the last tick": true
+ },
+ "all_checks_pass": true,
+ "values": {
+  "hosts": [
+   "spark-94a7"
+  ],
+  "bear_dev_commits": [
+   "d0b6fd5fafb792ae3452587533e95d20b4e876fa"
+  ],
+  "models": [
+   "\"Qwen3.8-27B-Spark-unsloth\""
+  ],
+  "samplings": [
+   "{\"top_k\": 20, \"top_p\": 0.95}"
+  ],
+  "model_servers": [
+   "{\"after\": \"/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627\", \"before\": \"/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627\", \"restarted\": false}"
+  ],
+  "founder_files_by_set": {
+   "h1-h1b": {
+    "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc": 36
+   },
+   "h3": {
+    "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc": 120
+   },
+   "configuration-B": {
+    "e91ba2432df3be7abeb625f0ea31681394c5193ce5d94cef8ba4eaf8b854997f": 24
+   }
+  },
+  "n_ticks": [
+   30000
+  ],
+  "first_started": "2026-12-13T03:34:33-05:00",
+  "last_finished": "2026-12-15T09:32:22-05:00"
+ },
+ "other_manifest_lines_with_a_reported_name": {
+  "note": "For information, not a check: manifest lines that carry a reported run's name but none of the 180 logs, such as earlier attempts or earlier campaigns.",
+  "count": 0,
+  "by_commit_host_exit": {},
+  "lines": []
+ },
+ "runs": [
+  {
+   "set": "h1-h1b",
+   "file": "h12-std-dip-s1.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-dip-s1",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T03:35:33-05:00",
+   "finished": "2026-12-13T04:35:25-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h1-h1b",
+   "file": "h12-std-dip-s10.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-dip-s10",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T07:44:38-05:00",
+   "finished": "2026-12-13T08:42:40-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h1-h1b",
+   "file": "h12-std-dip-s11.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-dip-s11",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T08:43:56-05:00",
+   "finished": "2026-12-13T09:42:21-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h1-h1b",
+   "file": "h12-std-dip-s12.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-dip-s12",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T08:45:56-05:00",
+   "finished": "2026-12-13T09:43:24-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h1-h1b",
+   "file": "h12-std-dip-s13.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-dip-s13",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T09:45:01-05:00",
+   "finished": "2026-12-13T10:44:31-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h1-h1b",
+   "file": "h12-std-dip-s14.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-dip-s14",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T09:47:01-05:00",
+   "finished": "2026-12-13T10:45:13-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h1-h1b",
+   "file": "h12-std-dip-s15.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-dip-s15",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T10:46:14-05:00",
+   "finished": "2026-12-13T11:43:14-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h1-h1b",
+   "file": "h12-std-dip-s16.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-dip-s16",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T10:48:14-05:00",
+   "finished": "2026-12-13T11:46:31-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h1-h1b",
+   "file": "h12-std-dip-s17.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-dip-s17",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T11:47:32-05:00",
+   "finished": "2026-12-13T12:44:20-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h1-h1b",
+   "file": "h12-std-dip-s18.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-dip-s18",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T11:49:32-05:00",
+   "finished": "2026-12-13T12:48:56-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h1-h1b",
+   "file": "h12-std-dip-s2.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-dip-s2",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T03:37:33-05:00",
+   "finished": "2026-12-13T04:37:11-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h1-h1b",
+   "file": "h12-std-dip-s3.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-dip-s3",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T04:38:11-05:00",
+   "finished": "2026-12-13T05:36:21-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h1-h1b",
+   "file": "h12-std-dip-s4.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-dip-s4",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T04:40:11-05:00",
+   "finished": "2026-12-13T05:38:30-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h1-h1b",
+   "file": "h12-std-dip-s5.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-dip-s5",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T05:39:46-05:00",
+   "finished": "2026-12-13T06:37:35-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h1-h1b",
+   "file": "h12-std-dip-s6.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-dip-s6",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T05:41:46-05:00",
+   "finished": "2026-12-13T06:39:40-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h1-h1b",
+   "file": "h12-std-dip-s7.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-dip-s7",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T06:42:22-05:00",
+   "finished": "2026-12-13T07:41:21-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h1-h1b",
+   "file": "h12-std-dip-s8.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-dip-s8",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T06:44:22-05:00",
+   "finished": "2026-12-13T07:41:37-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h1-h1b",
+   "file": "h12-std-dip-s9.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-dip-s9",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T07:42:38-05:00",
+   "finished": "2026-12-13T08:41:53-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h1-h1b",
+   "file": "h12-std-hap-s1.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-hap-s1",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T03:34:33-05:00",
+   "finished": "2026-12-13T04:32:44-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h1-h1b",
+   "file": "h12-std-hap-s10.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-hap-s10",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T07:43:38-05:00",
+   "finished": "2026-12-13T08:42:56-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h1-h1b",
+   "file": "h12-std-hap-s11.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-hap-s11",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T08:42:56-05:00",
+   "finished": "2026-12-13T09:41:09-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h1-h1b",
+   "file": "h12-std-hap-s12.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-hap-s12",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T08:44:56-05:00",
+   "finished": "2026-12-13T09:44:01-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h1-h1b",
+   "file": "h12-std-hap-s13.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-hap-s13",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T09:44:01-05:00",
+   "finished": "2026-12-13T10:44:09-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h1-h1b",
+   "file": "h12-std-hap-s14.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-hap-s14",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T09:46:01-05:00",
+   "finished": "2026-12-13T10:44:39-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h1-h1b",
+   "file": "h12-std-hap-s15.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-hap-s15",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T10:45:14-05:00",
+   "finished": "2026-12-13T11:42:20-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h1-h1b",
+   "file": "h12-std-hap-s16.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-hap-s16",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T10:47:14-05:00",
+   "finished": "2026-12-13T11:45:56-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h1-h1b",
+   "file": "h12-std-hap-s17.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-hap-s17",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T11:46:32-05:00",
+   "finished": "2026-12-13T12:43:16-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h1-h1b",
+   "file": "h12-std-hap-s18.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-hap-s18",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T11:48:32-05:00",
+   "finished": "2026-12-13T12:46:01-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h1-h1b",
+   "file": "h12-std-hap-s2.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-hap-s2",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T03:36:33-05:00",
+   "finished": "2026-12-13T04:36:51-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h1-h1b",
+   "file": "h12-std-hap-s3.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-hap-s3",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T04:37:11-05:00",
+   "finished": "2026-12-13T05:37:03-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h1-h1b",
+   "file": "h12-std-hap-s4.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-hap-s4",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T04:39:11-05:00",
+   "finished": "2026-12-13T05:38:45-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h1-h1b",
+   "file": "h12-std-hap-s5.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-hap-s5",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T05:38:46-05:00",
+   "finished": "2026-12-13T06:36:28-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h1-h1b",
+   "file": "h12-std-hap-s6.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-hap-s6",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T05:40:46-05:00",
+   "finished": "2026-12-13T06:41:22-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h1-h1b",
+   "file": "h12-std-hap-s7.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-hap-s7",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T06:41:22-05:00",
+   "finished": "2026-12-13T07:38:41-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h1-h1b",
+   "file": "h12-std-hap-s8.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-hap-s8",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T06:43:22-05:00",
+   "finished": "2026-12-13T07:41:23-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h1-h1b",
+   "file": "h12-std-hap-s9.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-hap-s9",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T07:41:38-05:00",
+   "finished": "2026-12-13T08:40:01-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-nopred-s1.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-nopred-s1",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T12:50:01-05:00",
+   "finished": "2026-12-13T13:47:43-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-nopred-s10.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-nopred-s10",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T00:25:23-05:00",
+   "finished": "2026-12-14T01:24:33-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-nopred-s11.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-nopred-s11",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T01:27:18-05:00",
+   "finished": "2026-12-14T02:24:55-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-nopred-s12.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-nopred-s12",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T03:18:40-05:00",
+   "finished": "2026-12-14T04:16:15-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-nopred-s13.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-nopred-s13",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T04:19:56-05:00",
+   "finished": "2026-12-14T05:19:21-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-nopred-s14.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-nopred-s14",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T05:20:56-05:00",
+   "finished": "2026-12-14T06:18:47-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-nopred-s15.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-nopred-s15",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T07:10:30-05:00",
+   "finished": "2026-12-14T08:06:42-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-nopred-s16.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-nopred-s16",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T08:13:22-05:00",
+   "finished": "2026-12-14T09:11:18-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-nopred-s17.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-nopred-s17",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T09:13:48-05:00",
+   "finished": "2026-12-14T10:10:55-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-nopred-s18.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-nopred-s18",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T11:05:02-05:00",
+   "finished": "2026-12-14T12:04:08-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-nopred-s19.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-nopred-s19",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T12:05:01-05:00",
+   "finished": "2026-12-14T13:02:32-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-nopred-s2.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-nopred-s2",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T13:48:29-05:00",
+   "finished": "2026-12-13T14:48:33-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-nopred-s20.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-nopred-s20",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T13:08:27-05:00",
+   "finished": "2026-12-14T14:05:58-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-nopred-s21.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-nopred-s21",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T14:59:48-05:00",
+   "finished": "2026-12-14T15:57:37-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-nopred-s22.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-nopred-s22",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T15:59:28-05:00",
+   "finished": "2026-12-14T16:55:48-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-nopred-s23.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-nopred-s23",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T17:00:25-05:00",
+   "finished": "2026-12-14T17:58:09-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-nopred-s24.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-nopred-s24",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T18:50:47-05:00",
+   "finished": "2026-12-14T19:47:01-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-nopred-s25.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-nopred-s25",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T19:50:32-05:00",
+   "finished": "2026-12-14T20:49:27-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-nopred-s26.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-nopred-s26",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T20:51:19-05:00",
+   "finished": "2026-12-14T21:48:31-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-nopred-s27.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-nopred-s27",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T22:41:26-05:00",
+   "finished": "2026-12-14T23:37:02-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-nopred-s28.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-nopred-s28",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T23:42:09-05:00",
+   "finished": "2026-12-15T00:39:55-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-nopred-s29.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-nopred-s29",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-15T00:44:50-05:00",
+   "finished": "2026-12-15T01:43:57-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-nopred-s3.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-nopred-s3",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T15:43:28-05:00",
+   "finished": "2026-12-13T16:41:17-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-nopred-s30.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-nopred-s30",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-15T02:34:18-05:00",
+   "finished": "2026-12-15T03:29:35-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-nopred-s4.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-nopred-s4",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T16:44:59-05:00",
+   "finished": "2026-12-13T17:42:44-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-nopred-s5.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-nopred-s5",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T17:44:17-05:00",
+   "finished": "2026-12-13T18:40:44-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-nopred-s6.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-nopred-s6",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T19:36:23-05:00",
+   "finished": "2026-12-13T20:34:51-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-nopred-s7.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-nopred-s7",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T20:36:04-05:00",
+   "finished": "2026-12-13T21:32:41-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-nopred-s8.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-nopred-s8",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T21:35:40-05:00",
+   "finished": "2026-12-13T22:31:39-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-nopred-s9.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-nopred-s9",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T23:25:51-05:00",
+   "finished": "2026-12-14T00:22:37-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-pred-s1.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-pred-s1",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T12:49:01-05:00",
+   "finished": "2026-12-13T13:46:04-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-pred-s10.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-pred-s10",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T00:22:38-05:00",
+   "finished": "2026-12-14T01:23:39-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-pred-s11.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-pred-s11",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T01:24:33-05:00",
+   "finished": "2026-12-14T02:21:34-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-pred-s12.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-pred-s12",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T02:24:55-05:00",
+   "finished": "2026-12-14T03:23:40-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-pred-s13.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-pred-s13",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T04:16:16-05:00",
+   "finished": "2026-12-14T05:15:29-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-pred-s14.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-pred-s14",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T05:19:22-05:00",
+   "finished": "2026-12-14T06:17:13-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-pred-s15.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-pred-s15",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T06:18:48-05:00",
+   "finished": "2026-12-14T07:15:41-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-pred-s16.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-pred-s16",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T08:12:22-05:00",
+   "finished": "2026-12-14T09:10:14-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-pred-s17.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-pred-s17",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T09:11:18-05:00",
+   "finished": "2026-12-14T10:08:10-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-pred-s18.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-pred-s18",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T10:10:55-05:00",
+   "finished": "2026-12-14T11:10:04-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-pred-s19.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-pred-s19",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T12:04:08-05:00",
+   "finished": "2026-12-14T13:03:50-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-pred-s2.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-pred-s2",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T13:47:43-05:00",
+   "finished": "2026-12-13T14:46:29-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-pred-s20.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-pred-s20",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T13:03:51-05:00",
+   "finished": "2026-12-14T14:03:31-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-pred-s21.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-pred-s21",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T14:05:58-05:00",
+   "finished": "2026-12-14T15:04:44-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-pred-s22.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-pred-s22",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T15:57:38-05:00",
+   "finished": "2026-12-14T16:54:59-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-pred-s23.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-pred-s23",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T16:55:49-05:00",
+   "finished": "2026-12-14T17:54:03-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-pred-s24.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-pred-s24",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T17:58:09-05:00",
+   "finished": "2026-12-14T18:55:06-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-pred-s25.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-pred-s25",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T19:47:02-05:00",
+   "finished": "2026-12-14T20:45:07-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-pred-s26.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-pred-s26",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T20:49:28-05:00",
+   "finished": "2026-12-14T21:46:20-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-pred-s27.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-pred-s27",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T21:48:32-05:00",
+   "finished": "2026-12-14T22:47:53-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-pred-s28.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-pred-s28",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T23:37:03-05:00",
+   "finished": "2026-12-15T00:36:52-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-pred-s29.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-pred-s29",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-15T00:39:56-05:00",
+   "finished": "2026-12-15T01:38:59-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-pred-s3.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-pred-s3",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T14:48:34-05:00",
+   "finished": "2026-12-13T15:47:09-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-pred-s30.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-pred-s30",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-15T01:43:57-05:00",
+   "finished": "2026-12-15T02:41:56-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-pred-s4.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-pred-s4",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T16:41:18-05:00",
+   "finished": "2026-12-13T17:40:13-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-pred-s5.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-pred-s5",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T17:42:44-05:00",
+   "finished": "2026-12-13T18:41:19-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-pred-s6.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-pred-s6",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T18:41:19-05:00",
+   "finished": "2026-12-13T19:39:49-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-pred-s7.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-pred-s7",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T20:34:51-05:00",
+   "finished": "2026-12-13T21:30:31-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-pred-s8.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-pred-s8",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T21:32:42-05:00",
+   "finished": "2026-12-13T22:30:01-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-conserve-pred-s9.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-conserve-pred-s9",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T22:31:39-05:00",
+   "finished": "2026-12-13T23:30:31-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-nopred-s1.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-nopred-s1",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T13:46:04-05:00",
+   "finished": "2026-12-13T14:44:15-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-nopred-s10.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-nopred-s10",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T01:23:40-05:00",
+   "finished": "2026-12-14T02:22:44-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-nopred-s11.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-nopred-s11",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T02:22:45-05:00",
+   "finished": "2026-12-14T03:21:09-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-nopred-s12.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-nopred-s12",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T03:23:41-05:00",
+   "finished": "2026-12-14T04:21:21-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-nopred-s13.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-nopred-s13",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T05:15:29-05:00",
+   "finished": "2026-12-14T06:14:01-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-nopred-s14.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-nopred-s14",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T06:17:14-05:00",
+   "finished": "2026-12-14T07:14:26-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-nopred-s15.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-nopred-s15",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T07:15:41-05:00",
+   "finished": "2026-12-14T08:12:16-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-nopred-s16.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-nopred-s16",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T09:10:14-05:00",
+   "finished": "2026-12-14T10:07:45-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-nopred-s17.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-nopred-s17",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T10:08:11-05:00",
+   "finished": "2026-12-14T11:05:02-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-nopred-s18.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-nopred-s18",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T11:10:05-05:00",
+   "finished": "2026-12-14T12:08:17-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-nopred-s19.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-nopred-s19",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T13:02:33-05:00",
+   "finished": "2026-12-14T14:00:32-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-nopred-s2.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-nopred-s2",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T14:46:30-05:00",
+   "finished": "2026-12-13T15:46:39-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-nopred-s20.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-nopred-s20",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T14:03:31-05:00",
+   "finished": "2026-12-14T15:00:34-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-nopred-s21.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-nopred-s21",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T15:04:45-05:00",
+   "finished": "2026-12-14T16:01:44-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-nopred-s22.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-nopred-s22",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T16:54:59-05:00",
+   "finished": "2026-12-14T17:52:16-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-nopred-s23.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-nopred-s23",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T17:54:04-05:00",
+   "finished": "2026-12-14T18:50:46-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-nopred-s24.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-nopred-s24",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T18:55:07-05:00",
+   "finished": "2026-12-14T19:52:07-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-nopred-s25.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-nopred-s25",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T20:45:08-05:00",
+   "finished": "2026-12-14T21:42:34-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-nopred-s26.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-nopred-s26",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T21:46:20-05:00",
+   "finished": "2026-12-14T22:43:36-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-nopred-s27.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-nopred-s27",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T22:47:54-05:00",
+   "finished": "2026-12-14T23:45:36-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-nopred-s28.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-nopred-s28",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-15T00:36:53-05:00",
+   "finished": "2026-12-15T01:34:20-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-nopred-s29.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-nopred-s29",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-15T01:39:00-05:00",
+   "finished": "2026-12-15T02:37:56-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-nopred-s3.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-nopred-s3",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T15:47:10-05:00",
+   "finished": "2026-12-13T16:44:59-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-nopred-s30.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-nopred-s30",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-15T02:41:56-05:00",
+   "finished": "2026-12-15T03:38:47-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-nopred-s4.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-nopred-s4",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T17:40:13-05:00",
+   "finished": "2026-12-13T18:37:36-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-nopred-s5.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-nopred-s5",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T18:40:44-05:00",
+   "finished": "2026-12-13T19:37:02-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-nopred-s6.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-nopred-s6",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T19:39:49-05:00",
+   "finished": "2026-12-13T20:38:39-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-nopred-s7.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-nopred-s7",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T21:30:32-05:00",
+   "finished": "2026-12-13T22:27:05-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-nopred-s8.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-nopred-s8",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T22:30:02-05:00",
+   "finished": "2026-12-13T23:27:26-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-nopred-s9.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-nopred-s9",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T23:30:31-05:00",
+   "finished": "2026-12-14T00:27:44-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-pred-s1.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-pred-s1",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T12:51:01-05:00",
+   "finished": "2026-12-13T13:48:28-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-pred-s10.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-pred-s10",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T00:27:44-05:00",
+   "finished": "2026-12-14T01:27:18-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-pred-s11.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-pred-s11",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T02:21:35-05:00",
+   "finished": "2026-12-14T03:18:39-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-pred-s12.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-pred-s12",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T03:21:10-05:00",
+   "finished": "2026-12-14T04:19:55-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-pred-s13.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-pred-s13",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T04:21:21-05:00",
+   "finished": "2026-12-14T05:20:55-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-pred-s14.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-pred-s14",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T06:14:02-05:00",
+   "finished": "2026-12-14T07:10:30-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-pred-s15.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-pred-s15",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T07:14:27-05:00",
+   "finished": "2026-12-14T08:12:17-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-pred-s16.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-pred-s16",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T08:14:22-05:00",
+   "finished": "2026-12-14T09:13:48-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-pred-s17.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-pred-s17",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T10:07:46-05:00",
+   "finished": "2026-12-14T11:05:48-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-pred-s18.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-pred-s18",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T11:05:48-05:00",
+   "finished": "2026-12-14T12:05:01-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-pred-s19.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-pred-s19",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T12:08:18-05:00",
+   "finished": "2026-12-14T13:08:26-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-pred-s2.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-pred-s2",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T14:44:16-05:00",
+   "finished": "2026-12-13T15:43:28-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-pred-s20.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-pred-s20",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T14:00:32-05:00",
+   "finished": "2026-12-14T14:59:48-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-pred-s21.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-pred-s21",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T15:00:35-05:00",
+   "finished": "2026-12-14T15:59:27-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-pred-s22.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-pred-s22",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T16:01:44-05:00",
+   "finished": "2026-12-14T17:00:24-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-pred-s23.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-pred-s23",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T17:52:17-05:00",
+   "finished": "2026-12-14T18:51:30-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-pred-s24.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-pred-s24",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T18:51:30-05:00",
+   "finished": "2026-12-14T19:50:32-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-pred-s25.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-pred-s25",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T19:52:07-05:00",
+   "finished": "2026-12-14T20:51:18-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-pred-s26.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-pred-s26",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T21:42:35-05:00",
+   "finished": "2026-12-14T22:41:25-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-pred-s27.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-pred-s27",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T22:43:36-05:00",
+   "finished": "2026-12-14T23:42:09-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-pred-s28.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-pred-s28",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-14T23:45:37-05:00",
+   "finished": "2026-12-15T00:44:49-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-pred-s29.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-pred-s29",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-15T01:34:21-05:00",
+   "finished": "2026-12-15T02:34:17-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-pred-s3.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-pred-s3",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T15:46:39-05:00",
+   "finished": "2026-12-13T16:46:12-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-pred-s30.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-pred-s30",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-15T02:37:56-05:00",
+   "finished": "2026-12-15T03:35:55-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-pred-s4.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-pred-s4",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T16:46:12-05:00",
+   "finished": "2026-12-13T17:44:16-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-pred-s5.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-pred-s5",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T18:37:36-05:00",
+   "finished": "2026-12-13T19:36:22-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-pred-s6.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-pred-s6",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T19:37:03-05:00",
+   "finished": "2026-12-13T20:36:03-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-pred-s7.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-pred-s7",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T20:38:40-05:00",
+   "finished": "2026-12-13T21:35:39-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-pred-s8.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-pred-s8",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T22:27:05-05:00",
+   "finished": "2026-12-13T23:25:50-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "h3",
+   "file": "h3-interpret-pred-s9.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h3-interpret-pred-s9",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+   "started": "2026-12-13T23:27:26-05:00",
+   "finished": "2026-12-14T00:25:23-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "configuration-B",
+   "file": "h12-fixed-hap-s31.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-fixed-hap-s31",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "e91ba2432df3be7abeb625f0ea31681394c5193ce5d94cef8ba4eaf8b854997f",
+   "started": "2026-12-15T03:39:53-05:00",
+   "finished": "2026-12-15T04:32:44-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "configuration-B",
+   "file": "h12-fixed-hap-s32.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-fixed-hap-s32",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "e91ba2432df3be7abeb625f0ea31681394c5193ce5d94cef8ba4eaf8b854997f",
+   "started": "2026-12-15T03:41:53-05:00",
+   "finished": "2026-12-15T04:34:41-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "configuration-B",
+   "file": "h12-fixed-hap-s33.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-fixed-hap-s33",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "e91ba2432df3be7abeb625f0ea31681394c5193ce5d94cef8ba4eaf8b854997f",
+   "started": "2026-12-15T04:37:35-05:00",
+   "finished": "2026-12-15T05:30:30-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "configuration-B",
+   "file": "h12-fixed-hap-s34.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-fixed-hap-s34",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "e91ba2432df3be7abeb625f0ea31681394c5193ce5d94cef8ba4eaf8b854997f",
+   "started": "2026-12-15T04:39:35-05:00",
+   "finished": "2026-12-15T05:32:30-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "configuration-B",
+   "file": "h12-fixed-hap-s35.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-fixed-hap-s35",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "e91ba2432df3be7abeb625f0ea31681394c5193ce5d94cef8ba4eaf8b854997f",
+   "started": "2026-12-15T05:36:11-05:00",
+   "finished": "2026-12-15T06:29:01-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "configuration-B",
+   "file": "h12-fixed-hap-s36.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-fixed-hap-s36",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "e91ba2432df3be7abeb625f0ea31681394c5193ce5d94cef8ba4eaf8b854997f",
+   "started": "2026-12-15T05:38:11-05:00",
+   "finished": "2026-12-15T06:31:09-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "configuration-B",
+   "file": "h12-fixed-hap-s37.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-fixed-hap-s37",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "e91ba2432df3be7abeb625f0ea31681394c5193ce5d94cef8ba4eaf8b854997f",
+   "started": "2026-12-15T06:35:07-05:00",
+   "finished": "2026-12-15T07:27:54-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "configuration-B",
+   "file": "h12-fixed-hap-s38.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-fixed-hap-s38",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "e91ba2432df3be7abeb625f0ea31681394c5193ce5d94cef8ba4eaf8b854997f",
+   "started": "2026-12-15T06:37:07-05:00",
+   "finished": "2026-12-15T07:29:57-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "configuration-B",
+   "file": "h12-fixed-hap-s39.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-fixed-hap-s39",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "e91ba2432df3be7abeb625f0ea31681394c5193ce5d94cef8ba4eaf8b854997f",
+   "started": "2026-12-15T07:35:36-05:00",
+   "finished": "2026-12-15T08:28:24-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "configuration-B",
+   "file": "h12-fixed-hap-s40.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-fixed-hap-s40",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "e91ba2432df3be7abeb625f0ea31681394c5193ce5d94cef8ba4eaf8b854997f",
+   "started": "2026-12-15T07:37:36-05:00",
+   "finished": "2026-12-15T08:30:29-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "configuration-B",
+   "file": "h12-fixed-hap-s41.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-fixed-hap-s41",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "e91ba2432df3be7abeb625f0ea31681394c5193ce5d94cef8ba4eaf8b854997f",
+   "started": "2026-12-15T08:34:39-05:00",
+   "finished": "2026-12-15T09:27:29-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "configuration-B",
+   "file": "h12-fixed-hap-s42.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-fixed-hap-s42",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "e91ba2432df3be7abeb625f0ea31681394c5193ce5d94cef8ba4eaf8b854997f",
+   "started": "2026-12-15T08:36:39-05:00",
+   "finished": "2026-12-15T09:29:41-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "configuration-B",
+   "file": "h12-std-hap-s31.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-hap-s31",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "e91ba2432df3be7abeb625f0ea31681394c5193ce5d94cef8ba4eaf8b854997f",
+   "started": "2026-12-15T03:38:53-05:00",
+   "finished": "2026-12-15T04:35:28-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "configuration-B",
+   "file": "h12-std-hap-s32.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-hap-s32",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "e91ba2432df3be7abeb625f0ea31681394c5193ce5d94cef8ba4eaf8b854997f",
+   "started": "2026-12-15T03:40:53-05:00",
+   "finished": "2026-12-15T04:36:35-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "configuration-B",
+   "file": "h12-std-hap-s33.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-hap-s33",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "e91ba2432df3be7abeb625f0ea31681394c5193ce5d94cef8ba4eaf8b854997f",
+   "started": "2026-12-15T04:36:35-05:00",
+   "finished": "2026-12-15T05:34:14-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "configuration-B",
+   "file": "h12-std-hap-s34.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-hap-s34",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "e91ba2432df3be7abeb625f0ea31681394c5193ce5d94cef8ba4eaf8b854997f",
+   "started": "2026-12-15T04:38:35-05:00",
+   "finished": "2026-12-15T05:35:11-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "configuration-B",
+   "file": "h12-std-hap-s35.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-hap-s35",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "e91ba2432df3be7abeb625f0ea31681394c5193ce5d94cef8ba4eaf8b854997f",
+   "started": "2026-12-15T05:35:11-05:00",
+   "finished": "2026-12-15T06:32:44-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "configuration-B",
+   "file": "h12-std-hap-s36.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-hap-s36",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "e91ba2432df3be7abeb625f0ea31681394c5193ce5d94cef8ba4eaf8b854997f",
+   "started": "2026-12-15T05:37:11-05:00",
+   "finished": "2026-12-15T06:34:07-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "configuration-B",
+   "file": "h12-std-hap-s37.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-hap-s37",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "e91ba2432df3be7abeb625f0ea31681394c5193ce5d94cef8ba4eaf8b854997f",
+   "started": "2026-12-15T06:34:07-05:00",
+   "finished": "2026-12-15T07:29:26-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "configuration-B",
+   "file": "h12-std-hap-s38.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-hap-s38",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "e91ba2432df3be7abeb625f0ea31681394c5193ce5d94cef8ba4eaf8b854997f",
+   "started": "2026-12-15T06:36:07-05:00",
+   "finished": "2026-12-15T07:34:35-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "configuration-B",
+   "file": "h12-std-hap-s39.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-hap-s39",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "e91ba2432df3be7abeb625f0ea31681394c5193ce5d94cef8ba4eaf8b854997f",
+   "started": "2026-12-15T07:34:36-05:00",
+   "finished": "2026-12-15T08:32:11-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "configuration-B",
+   "file": "h12-std-hap-s40.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-hap-s40",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "e91ba2432df3be7abeb625f0ea31681394c5193ce5d94cef8ba4eaf8b854997f",
+   "started": "2026-12-15T07:36:36-05:00",
+   "finished": "2026-12-15T08:33:39-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "configuration-B",
+   "file": "h12-std-hap-s41.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-hap-s41",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "e91ba2432df3be7abeb625f0ea31681394c5193ce5d94cef8ba4eaf8b854997f",
+   "started": "2026-12-15T08:33:39-05:00",
+   "finished": "2026-12-15T09:32:22-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  },
+  {
+   "set": "configuration-B",
+   "file": "h12-std-hap-s42.json",
+   "manifest_lines": 1,
+   "size_and_sha256_as_listed": true,
+   "name": "h12-std-hap-s42",
+   "host": "spark-94a7",
+   "bear_dev_commit": "d0b6fd5fafb792ae3452587533e95d20b4e876fa",
+   "tree_clean": true,
+   "exit_status": 0,
+   "failed_breedings": 0,
+   "model_server": {
+    "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627",
+    "restarted": false
+   },
+   "llm": "Qwen3.8-27B-Spark-unsloth",
+   "rewrite_sampling": {
+    "top_p": 0.95,
+    "top_k": 20
+   },
+   "founder_file_sha256": "e91ba2432df3be7abeb625f0ea31681394c5193ce5d94cef8ba4eaf8b854997f",
+   "started": "2026-12-15T08:35:39-05:00",
+   "finished": "2026-12-15T09:31:45-05:00",
+   "discarded_births": 0,
+   "last_snapshot_tick": 30000,
+   "n_ticks": 30000
+  }
+ ]
+}

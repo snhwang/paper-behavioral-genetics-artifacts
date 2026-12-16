@@ -1,0 +1,747 @@
+rerun analyses, plan f1538010, Slurm job 2079
+runs repo 0be3d27 Rerun analyses: the scripts read the 0.6.2 logs, H4 crosses the worded pairs, and one family of 24 tests
+BEAR v0.6.2 d0b6fd5 Example: the predator loci's founder sentence says "appears"
+python Python 3.12.3, kernel 7.0.0-1027-nvidia
+logs /home/snhwang/Work/behavioral-genetics-logs-rerun (h12 36, h3 120, h2b 24), output /home/snhwang/Work/paper-behavioral-genetics-runs/results-rerun
+started 2026-12-15T09:33:05-05:00
+== /home/snhwang/Work/alife-venv/bin/python scripts/h12_analysis.py --log-dir /home/snhwang/Work/behavioral-genetics-logs-rerun/h12 --seeds 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 --arms std-hap std-dip --h1b raw --out /home/snhwang/Work/paper-behavioral-genetics-runs/results-rerun/h12 started 2026-12-15T09:33:05-05:00
+  h12-std-hap-s1: 519 children linked
+  h12-std-dip-s1: 521 children linked
+  h12-std-hap-s2: 512 children linked
+  h12-std-dip-s2: 531 children linked
+  h12-std-hap-s3: 507 children linked
+  h12-std-dip-s3: 528 children linked
+  h12-std-hap-s4: 537 children linked
+  h12-std-dip-s4: 526 children linked
+  h12-std-hap-s5: 508 children linked
+  h12-std-dip-s5: 536 children linked
+  h12-std-hap-s6: 510 children linked
+  h12-std-dip-s6: 533 children linked
+  h12-std-hap-s7: 528 children linked
+  h12-std-dip-s7: 552 children linked
+  h12-std-hap-s8: 529 children linked
+  h12-std-dip-s8: 511 children linked
+  h12-std-hap-s9: 532 children linked
+  h12-std-dip-s9: 513 children linked
+  h12-std-hap-s10: 554 children linked
+  h12-std-dip-s10: 548 children linked
+  h12-std-hap-s11: 509 children linked
+  h12-std-dip-s11: 543 children linked
+  h12-std-hap-s12: 546 children linked
+  h12-std-dip-s12: 516 children linked
+  h12-std-hap-s13: 536 children linked
+  h12-std-dip-s13: 557 children linked
+  h12-std-hap-s14: 529 children linked
+  h12-std-dip-s14: 517 children linked
+  h12-std-hap-s15: 518 children linked
+  h12-std-dip-s15: 536 children linked
+  h12-std-hap-s16: 525 children linked
+  h12-std-dip-s16: 525 children linked
+  h12-std-hap-s17: 492 children linked
+  h12-std-dip-s17: 527 children linked
+  h12-std-hap-s18: 502 children linked
+  h12-std-dip-s18: 548 children linked
+36 runs. Outputs in /home/snhwang/Work/paper-behavioral-genetics-runs/results-rerun/h12
+H1 genotype, parents minus random breeders: +0.571 [+0.558, +0.584] p=3.42e-24
+H1 behavior (std-hap) flee: +0.698 [+0.610, +0.787] p=5.74e-12
+H1 behavior (std-hap) rally: +0.669 [+0.591, +0.748] p=1.73e-12
+H1 behavior (std-hap) freeze: +0.695 [+0.592, +0.797] p=6.69e-11
+H1 common garden (std-hap) flee: +0.707 [+0.626, +0.787] p=1.04e-12
+H1 common garden (std-hap) rally: +0.680 [+0.608, +0.752] p=3.02e-13
+H1 common garden (std-hap) freeze: +0.685 [+0.589, +0.781] p=2.9e-11
+H1b (raw slopes) behavior flee: +0.262 [+0.150, +0.374] p=5.21e-05
+H1b (raw slopes) behavior rally: +0.269 [+0.194, +0.343] p=8.98e-08
+H1b (raw slopes) behavior freeze: +0.238 [+0.177, +0.298] p=6.64e-09
+H1b (raw slopes) assay flee: +0.254 [+0.186, +0.322] p=2.53e-08
+H1b (raw slopes) assay rally: +0.260 [+0.196, +0.323] p=1.61e-08
+H1b (raw slopes) assay freeze: +0.247 [+0.171, +0.322] p=2.48e-07
+== finished 2026-12-15T09:34:31-05:00
+== /home/snhwang/Work/alife-venv/bin/python scripts/h12_explore.py --log-dir /home/snhwang/Work/behavioral-genetics-logs-rerun/h12 --out /home/snhwang/Work/paper-behavioral-genetics-runs/results-rerun/h12 started 2026-12-15T09:34:31-05:00
+EXPLORATORY.
+1. H1b on raw offspring-on-midparent slopes, haploid minus diploid:
+   behavior flee   +0.262 [+0.150, +0.374] p=5.21e-05
+   behavior rally  +0.269 [+0.194, +0.343] p=8.98e-08
+   behavior freeze +0.238 [+0.177, +0.298] p=6.64e-09
+   assay    flee   +0.254 [+0.186, +0.322] p=2.53e-08
+   assay    rally  +0.260 [+0.196, +0.323] p=1.61e-08
+   assay    freeze +0.247 [+0.171, +0.322] p=2.48e-07
+2. Loci deciding within one check for one creature (std-hap and fixed-hap runs):
+   std-hap   breeding  share of creatures with more than one locus deciding: 0.000 (runs 0.000 to 0.000)
+   std-hap   danger    share of creatures with more than one locus deciding: 0.008 (runs 0.000 to 0.047)
+   std-hap   enraged   share of creatures with more than one locus deciding: 0.000 (runs 0.000 to 0.000)
+   std-hap   general   share of creatures with more than one locus deciding: 0.212 (runs 0.035 to 0.383)
+   std-hap   hunger    share of creatures with more than one locus deciding: 0.000 (runs 0.000 to 0.000)
+   std-hap   weather   share of creatures with more than one locus deciding: 0.000 (runs 0.000 to 0.000)
+== finished 2026-12-15T09:34:46-05:00
+== /home/snhwang/Work/alife-venv/bin/python scripts/a2_danger_share.py --log-dir /home/snhwang/Work/behavioral-genetics-logs-rerun/h12 --seeds 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 --arms std-hap --out /home/snhwang/Work/paper-behavioral-genetics-runs/results-rerun/h12 started 2026-12-15T09:34:46-05:00
+  h12-std-hap-s1     danger decisions   8820  predator-defense share 1.000
+  h12-std-hap-s2     danger decisions   9123  predator-defense share 0.999
+  h12-std-hap-s3     danger decisions  10679  predator-defense share 0.966
+  h12-std-hap-s4     danger decisions   9596  predator-defense share 0.989
+  h12-std-hap-s5     danger decisions   8470  predator-defense share 0.991
+  h12-std-hap-s6     danger decisions  10050  predator-defense share 1.000
+  h12-std-hap-s7     danger decisions   9213  predator-defense share 0.998
+  h12-std-hap-s8     danger decisions   7621  predator-defense share 1.000
+  h12-std-hap-s9     danger decisions   8957  predator-defense share 1.000
+  h12-std-hap-s10    danger decisions  10878  predator-defense share 0.993
+  h12-std-hap-s11    danger decisions   8343  predator-defense share 0.999
+  h12-std-hap-s12    danger decisions   9770  predator-defense share 0.978
+  h12-std-hap-s13    danger decisions   7175  predator-defense share 0.997
+  h12-std-hap-s14    danger decisions  10421  predator-defense share 0.999
+  h12-std-hap-s15    danger decisions   8214  predator-defense share 1.000
+  h12-std-hap-s16    danger decisions   8775  predator-defense share 0.998
+  h12-std-hap-s17    danger decisions   8288  predator-defense share 1.000
+  h12-std-hap-s18    danger decisions   9004  predator-defense share 0.997
+== finished 2026-12-15T09:34:58-05:00
+== /home/snhwang/Work/alife-venv/bin/python scripts/h3_analysis.py --log-dir /home/snhwang/Work/behavioral-genetics-logs-rerun/h3 --seeds 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 --out /home/snhwang/Work/paper-behavioral-genetics-runs/results-rerun/h3 started 2026-12-15T09:34:58-05:00
+120 runs, seeds [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]. Outputs in /home/snhwang/Work/paper-behavioral-genetics-runs/results-rerun/h3
+real-minus-shadow slope of the share carrying a defense marker, per 10,000 ticks:
+  conserve, pred         +0.000 [+0.000, +0.000]  n=30
+  conserve, nopred       +0.000 [+0.000, +0.000]  n=30
+  interpret, pred        -0.030 [-0.067, +0.007]  n=30
+  interpret, nopred      -0.017 [-0.056, +0.022]  n=30
+H3, interpret x predation: -0.013 [-0.065, +0.039], p = 0.614, df = 116
+  unequal variances: -0.013 [-0.066, +0.039], p = 0.615, df = 57.8
+  without seed 1: -0.008 [-0.060, +0.045], p = 0.773
+  without seed 2: -0.014 [-0.068, +0.039], p = 0.604
+  without seed 3: -0.014 [-0.067, +0.040], p = 0.618
+  without seed 4: -0.017 [-0.070, +0.037], p = 0.538
+  without seed 5: -0.018 [-0.069, +0.034], p = 0.497
+  without seed 6: -0.014 [-0.066, +0.039], p = 0.607
+  without seed 7: -0.009 [-0.062, +0.045], p = 0.748
+  without seed 8: -0.013 [-0.067, +0.040], p = 0.621
+  without seed 9: -0.009 [-0.063, +0.044], p = 0.727
+  without seed 10: -0.017 [-0.071, +0.036], p = 0.517
+  without seed 11: -0.009 [-0.062, +0.043], p = 0.732
+  without seed 12: -0.016 [-0.070, +0.037], p = 0.547
+  without seed 13: -0.005 [-0.057, +0.047], p = 0.851
+  without seed 14: -0.025 [-0.073, +0.024], p = 0.322
+  without seed 15: -0.005 [-0.057, +0.047], p = 0.847
+  without seed 16: -0.011 [-0.065, +0.042], p = 0.679
+  without seed 17: -0.021 [-0.073, +0.032], p = 0.438
+  without seed 18: -0.013 [-0.067, +0.040], p = 0.621
+  without seed 19: -0.025 [-0.076, +0.025], p = 0.323
+  without seed 20: -0.015 [-0.068, +0.039], p = 0.592
+  without seed 21: -0.014 [-0.068, +0.040], p = 0.605
+  without seed 22: -0.013 [-0.067, +0.041], p = 0.638
+  without seed 23: -0.013 [-0.067, +0.040], p = 0.621
+  without seed 24: -0.011 [-0.064, +0.042], p = 0.687
+  without seed 25: -0.015 [-0.069, +0.039], p = 0.583
+  without seed 26: -0.005 [-0.056, +0.047], p = 0.857
+  without seed 27: -0.017 [-0.070, +0.037], p = 0.538
+  without seed 28: -0.014 [-0.068, +0.039], p = 0.596
+  without seed 29: -0.006 [-0.057, +0.045], p = 0.818
+  without seed 30: -0.012 [-0.066, +0.041], p = 0.647
+== finished 2026-12-15T09:36:18-05:00
+== /home/snhwang/Work/alife-venv/bin/python scripts/h3_by_marker.py --log-dir /home/snhwang/Work/behavioral-genetics-logs-rerun/h3 --seeds 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 --out /home/snhwang/Work/paper-behavioral-genetics-runs/results-rerun/h3 started 2026-12-15T09:36:18-05:00
+EXPLORATORY. Real-minus-shadow slope of each marker's share, per 10,000 ticks.
+  flee   conserve  predator +0.212 [+0.137, +0.286]  none -0.002 [-0.057, +0.053]  effect +0.214 [+0.123, +0.304] p=1.7e-05
+  flee   interpret predator +0.170 [+0.113, +0.227]  none +0.030 [-0.024, +0.084]  effect +0.140 [+0.063, +0.217] p=0.00055
+  rally  conserve  predator -0.183 [-0.246, -0.119]  none +0.019 [-0.048, +0.085]  effect -0.202 [-0.292, -0.112] p=3.5e-05
+  rally  interpret predator -0.180 [-0.214, -0.145]  none -0.012 [-0.065, +0.040]  effect -0.167 [-0.229, -0.106] p=1.5e-06
+  freeze conserve  predator -0.093 [-0.169, -0.017]  none +0.015 [-0.058, +0.087]  effect -0.108 [-0.211, -0.005] p=0.04
+  freeze interpret predator -0.087 [-0.132, -0.041]  none -0.039 [-0.094, +0.016]  effect -0.048 [-0.118, +0.022] p=0.18
+== finished 2026-12-15T09:37:40-05:00
+== env PYTHONPATH=/home/snhwang/Work/bear-rerun /home/snhwang/Work/alife-venv/bin/python scripts/h5_analysis.py --log-dir /home/snhwang/Work/behavioral-genetics-logs-rerun/h3 --seeds 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 --h3-only --out /home/snhwang/Work/paper-behavioral-genetics-runs/results-rerun/h5 started 2026-12-15T09:37:40-05:00
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/BAAI/bge-base-en-v1.5: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'BAAI/bge-base-en-v1.5'.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4906.95it/s]
+  h3-conserve-pred-s1: 262 real, 268 shadow mutations
+  h3-interpret-pred-s1: 263 real, 276 shadow mutations
+  h3-conserve-nopred-s1: 225 real, 231 shadow mutations
+  h3-interpret-nopred-s1: 220 real, 219 shadow mutations
+  h3-conserve-pred-s2: 267 real, 278 shadow mutations
+  h3-interpret-pred-s2: 255 real, 264 shadow mutations
+  h3-conserve-nopred-s2: 225 real, 242 shadow mutations
+  h3-interpret-nopred-s2: 219 real, 240 shadow mutations
+  h3-conserve-pred-s3: 275 real, 261 shadow mutations
+  h3-interpret-pred-s3: 292 real, 280 shadow mutations
+  h3-conserve-nopred-s3: 247 real, 236 shadow mutations
+  h3-interpret-nopred-s3: 249 real, 235 shadow mutations
+  h3-conserve-pred-s4: 302 real, 287 shadow mutations
+  h3-interpret-pred-s4: 278 real, 271 shadow mutations
+  h3-conserve-nopred-s4: 231 real, 231 shadow mutations
+  h3-interpret-nopred-s4: 248 real, 251 shadow mutations
+  h3-conserve-pred-s5: 256 real, 263 shadow mutations
+  h3-interpret-pred-s5: 275 real, 288 shadow mutations
+  h3-conserve-nopred-s5: 216 real, 223 shadow mutations
+  h3-interpret-nopred-s5: 222 real, 228 shadow mutations
+  h3-conserve-pred-s6: 254 real, 261 shadow mutations
+  h3-interpret-pred-s6: 269 real, 271 shadow mutations
+  h3-conserve-nopred-s6: 224 real, 223 shadow mutations
+  h3-interpret-nopred-s6: 244 real, 250 shadow mutations
+  h3-conserve-pred-s7: 288 real, 269 shadow mutations
+  h3-interpret-pred-s7: 288 real, 267 shadow mutations
+  h3-conserve-nopred-s7: 273 real, 252 shadow mutations
+  h3-interpret-nopred-s7: 260 real, 244 shadow mutations
+  h3-conserve-pred-s8: 260 real, 286 shadow mutations
+  h3-interpret-pred-s8: 270 real, 294 shadow mutations
+  h3-conserve-nopred-s8: 241 real, 271 shadow mutations
+  h3-interpret-nopred-s8: 242 real, 270 shadow mutations
+  h3-conserve-pred-s9: 266 real, 232 shadow mutations
+  h3-interpret-pred-s9: 278 real, 240 shadow mutations
+  h3-conserve-nopred-s9: 245 real, 214 shadow mutations
+  h3-interpret-nopred-s9: 246 real, 216 shadow mutations
+  h3-conserve-pred-s10: 247 real, 258 shadow mutations
+  h3-interpret-pred-s10: 276 real, 284 shadow mutations
+  h3-conserve-nopred-s10: 224 real, 230 shadow mutations
+  h3-interpret-nopred-s10: 246 real, 247 shadow mutations
+  h3-conserve-pred-s11: 258 real, 273 shadow mutations
+  h3-interpret-pred-s11: 251 real, 261 shadow mutations
+  h3-conserve-nopred-s11: 211 real, 211 shadow mutations
+  h3-interpret-nopred-s11: 229 real, 229 shadow mutations
+  h3-conserve-pred-s12: 273 real, 259 shadow mutations
+  h3-interpret-pred-s12: 285 real, 270 shadow mutations
+  h3-conserve-nopred-s12: 251 real, 238 shadow mutations
+  h3-interpret-nopred-s12: 252 real, 240 shadow mutations
+  h3-conserve-pred-s13: 271 real, 279 shadow mutations
+  h3-interpret-pred-s13: 297 real, 311 shadow mutations
+  h3-conserve-nopred-s13: 248 real, 249 shadow mutations
+  h3-interpret-nopred-s13: 259 real, 264 shadow mutations
+  h3-conserve-pred-s14: 282 real, 284 shadow mutations
+  h3-interpret-pred-s14: 259 real, 265 shadow mutations
+  h3-conserve-nopred-s14: 238 real, 240 shadow mutations
+  h3-interpret-nopred-s14: 238 real, 243 shadow mutations
+  h3-conserve-pred-s15: 290 real, 259 shadow mutations
+  h3-interpret-pred-s15: 297 real, 272 shadow mutations
+  h3-conserve-nopred-s15: 284 real, 256 shadow mutations
+  h3-interpret-nopred-s15: 265 real, 236 shadow mutations
+  h3-conserve-pred-s16: 272 real, 283 shadow mutations
+  h3-interpret-pred-s16: 280 real, 291 shadow mutations
+  h3-conserve-nopred-s16: 225 real, 239 shadow mutations
+  h3-interpret-nopred-s16: 241 real, 261 shadow mutations
+  h3-conserve-pred-s17: 274 real, 278 shadow mutations
+  h3-interpret-pred-s17: 274 real, 279 shadow mutations
+  h3-conserve-nopred-s17: 231 real, 235 shadow mutations
+  h3-interpret-nopred-s17: 240 real, 241 shadow mutations
+  h3-conserve-pred-s18: 286 real, 291 shadow mutations
+  h3-interpret-pred-s18: 275 real, 280 shadow mutations
+  h3-conserve-nopred-s18: 230 real, 232 shadow mutations
+  h3-interpret-nopred-s18: 232 real, 238 shadow mutations
+  h3-conserve-pred-s19: 276 real, 272 shadow mutations
+  h3-interpret-pred-s19: 257 real, 257 shadow mutations
+  h3-conserve-nopred-s19: 221 real, 214 shadow mutations
+  h3-interpret-nopred-s19: 226 real, 217 shadow mutations
+  h3-conserve-pred-s20: 262 real, 220 shadow mutations
+  h3-interpret-pred-s20: 286 real, 239 shadow mutations
+  h3-conserve-nopred-s20: 223 real, 183 shadow mutations
+  h3-interpret-nopred-s20: 234 real, 191 shadow mutations
+  h3-conserve-pred-s21: 280 real, 252 shadow mutations
+  h3-interpret-pred-s21: 288 real, 256 shadow mutations
+  h3-conserve-nopred-s21: 249 real, 226 shadow mutations
+  h3-interpret-nopred-s21: 254 real, 230 shadow mutations
+  h3-conserve-pred-s22: 284 real, 268 shadow mutations
+  h3-interpret-pred-s22: 282 real, 264 shadow mutations
+  h3-conserve-nopred-s22: 254 real, 245 shadow mutations
+  h3-interpret-nopred-s22: 241 real, 236 shadow mutations
+  h3-conserve-pred-s23: 296 real, 277 shadow mutations
+  h3-interpret-pred-s23: 284 real, 265 shadow mutations
+  h3-conserve-nopred-s23: 271 real, 246 shadow mutations
+  h3-interpret-nopred-s23: 260 real, 241 shadow mutations
+  h3-conserve-pred-s24: 249 real, 239 shadow mutations
+  h3-interpret-pred-s24: 265 real, 273 shadow mutations
+  h3-conserve-nopred-s24: 233 real, 222 shadow mutations
+  h3-interpret-nopred-s24: 224 real, 216 shadow mutations
+  h3-conserve-pred-s25: 305 real, 252 shadow mutations
+  h3-interpret-pred-s25: 314 real, 259 shadow mutations
+  h3-conserve-nopred-s25: 263 real, 212 shadow mutations
+  h3-interpret-nopred-s25: 262 real, 210 shadow mutations
+  h3-conserve-pred-s26: 256 real, 299 shadow mutations
+  h3-interpret-pred-s26: 265 real, 305 shadow mutations
+  h3-conserve-nopred-s26: 212 real, 252 shadow mutations
+  h3-interpret-nopred-s26: 243 real, 285 shadow mutations
+  h3-conserve-pred-s27: 312 real, 279 shadow mutations
+  h3-interpret-pred-s27: 305 real, 274 shadow mutations
+  h3-conserve-nopred-s27: 257 real, 212 shadow mutations
+  h3-interpret-nopred-s27: 276 real, 248 shadow mutations
+  h3-conserve-pred-s28: 279 real, 298 shadow mutations
+  h3-interpret-pred-s28: 282 real, 301 shadow mutations
+  h3-conserve-nopred-s28: 240 real, 249 shadow mutations
+  h3-interpret-nopred-s28: 240 real, 250 shadow mutations
+  h3-conserve-pred-s29: 259 real, 256 shadow mutations
+  h3-interpret-pred-s29: 261 real, 258 shadow mutations
+  h3-conserve-nopred-s29: 238 real, 230 shadow mutations
+  h3-interpret-nopred-s29: 229 real, 223 shadow mutations
+  h3-conserve-pred-s30: 268 real, 290 shadow mutations
+  h3-interpret-pred-s30: 269 real, 288 shadow mutations
+  h3-conserve-nopred-s30: 222 real, 249 shadow mutations
+  h3-interpret-nopred-s30: 224 real, 251 shadow mutations
+== conserve, 60 runs
+  real: action changed 0.000 [0.000, 0.000], condition changed 0.000 [0.000, 0.000], left with no action 0.000 [0.000, 0.000]
+     misregulated placements: action 0.620 [0.605, 0.635], condition 0.360 [0.344, 0.376]
+     mutants carried at the end: lost n/a, gained n/a, kept 0.274 [0.264, 0.284]
+     variety: distinct texts end/founders 1.132 [1.107, 1.157], pairwise distance change -0.026 [-0.031, -0.020]
+     most lost []; most gained []
+  shadow: action changed 0.000 [0.000, 0.000], condition changed 0.000 [0.000, 0.000], left with no action 0.000 [0.000, 0.000]
+     misregulated placements: action 0.606 [0.592, 0.621], condition 0.360 [0.346, 0.374]
+     mutants carried at the end: lost n/a, gained n/a, kept 0.284 [0.273, 0.295]
+     variety: distinct texts end/founders 1.171 [1.136, 1.207], pairwise distance change -0.014 [-0.020, -0.008]
+     most lost []; most gained []
+== interpret, 60 runs
+  real: action changed 0.590 [0.576, 0.604], condition changed 0.348 [0.338, 0.358], left with no action 0.155 [0.147, 0.164]
+     misregulated placements: action n/a, condition n/a
+     mutants carried at the end: lost 0.209 [0.197, 0.221], gained 0.195 [0.179, 0.211], kept 0.272 [0.260, 0.285]
+     variety: distinct texts end/founders 1.010 [0.981, 1.039], pairwise distance change -0.050 [-0.056, -0.045]
+     most lost [('[!on(danger)]', 2249), ('[!on(breeding)]', 1324), ('[!on(hunger)]', 986), ('[!rally]', 863)]; most gained [('[!freeze]', 2126), ('[!flee]', 868), ('[!rally]', 704), ('[!sprint]', 626)]
+  shadow: action changed 0.607 [0.596, 0.617], condition changed 0.328 [0.320, 0.336], left with no action 0.179 [0.171, 0.186]
+     misregulated placements: action n/a, condition n/a
+     mutants carried at the end: lost 0.254 [0.242, 0.267], gained 0.263 [0.245, 0.280], kept 0.268 [0.256, 0.280]
+     variety: distinct texts end/founders 1.119 [1.088, 1.150], pairwise distance change -0.019 [-0.026, -0.013]
+     most lost [('[!on(danger)]', 2172), ('[!rally]', 1121), ('[!on(breeding)]', 995), ('[!on(hunger)]', 984)]; most gained [('[!freeze]', 2097), ('[!flee]', 880), ('[!rally]', 644), ('[!sprint]', 485)]
+== finished 2026-12-15T09:59:52-05:00
+== /home/snhwang/Work/alife-venv/bin/python scripts/mutation_direction.py --log-dir /home/snhwang/Work/behavioral-genetics-logs-rerun/h3 --out /home/snhwang/Work/paper-behavioral-genetics-runs/results-rerun/mutation_direction started 2026-12-15T09:59:52-05:00
+h3-interpret-nopred-s1: 220 real, 219 shadow mutations, without text 0 and 0
+h3-interpret-nopred-s10: 246 real, 247 shadow mutations, without text 1 and 1
+h3-interpret-nopred-s11: 229 real, 229 shadow mutations, without text 0 and 0
+h3-interpret-nopred-s12: 252 real, 240 shadow mutations, without text 0 and 0
+h3-interpret-nopred-s13: 259 real, 264 shadow mutations, without text 0 and 0
+h3-interpret-nopred-s14: 238 real, 243 shadow mutations, without text 0 and 0
+h3-interpret-nopred-s15: 265 real, 236 shadow mutations, without text 2 and 0
+h3-interpret-nopred-s16: 241 real, 261 shadow mutations, without text 0 and 0
+h3-interpret-nopred-s17: 240 real, 241 shadow mutations, without text 0 and 1
+h3-interpret-nopred-s18: 232 real, 238 shadow mutations, without text 0 and 0
+h3-interpret-nopred-s19: 226 real, 217 shadow mutations, without text 0 and 0
+h3-interpret-nopred-s2: 219 real, 240 shadow mutations, without text 0 and 0
+h3-interpret-nopred-s20: 234 real, 191 shadow mutations, without text 0 and 0
+h3-interpret-nopred-s21: 254 real, 230 shadow mutations, without text 1 and 2
+h3-interpret-nopred-s22: 241 real, 236 shadow mutations, without text 1 and 0
+h3-interpret-nopred-s23: 260 real, 241 shadow mutations, without text 0 and 0
+h3-interpret-nopred-s24: 224 real, 216 shadow mutations, without text 1 and 0
+h3-interpret-nopred-s25: 262 real, 210 shadow mutations, without text 1 and 0
+h3-interpret-nopred-s26: 243 real, 285 shadow mutations, without text 2 and 0
+h3-interpret-nopred-s27: 276 real, 248 shadow mutations, without text 0 and 0
+h3-interpret-nopred-s28: 240 real, 250 shadow mutations, without text 0 and 0
+h3-interpret-nopred-s29: 229 real, 223 shadow mutations, without text 0 and 0
+h3-interpret-nopred-s3: 249 real, 235 shadow mutations, without text 1 and 0
+h3-interpret-nopred-s30: 224 real, 251 shadow mutations, without text 0 and 0
+h3-interpret-nopred-s4: 248 real, 251 shadow mutations, without text 0 and 0
+h3-interpret-nopred-s5: 222 real, 228 shadow mutations, without text 2 and 0
+h3-interpret-nopred-s6: 244 real, 250 shadow mutations, without text 0 and 0
+h3-interpret-nopred-s7: 260 real, 244 shadow mutations, without text 0 and 0
+h3-interpret-nopred-s8: 242 real, 270 shadow mutations, without text 0 and 0
+h3-interpret-nopred-s9: 246 real, 216 shadow mutations, without text 0 and 0
+h3-interpret-pred-s1: 263 real, 276 shadow mutations, without text 0 and 0
+h3-interpret-pred-s10: 276 real, 284 shadow mutations, without text 0 and 0
+h3-interpret-pred-s11: 251 real, 261 shadow mutations, without text 2 and 0
+h3-interpret-pred-s12: 285 real, 270 shadow mutations, without text 0 and 0
+h3-interpret-pred-s13: 297 real, 311 shadow mutations, without text 0 and 0
+h3-interpret-pred-s14: 259 real, 265 shadow mutations, without text 0 and 0
+h3-interpret-pred-s15: 297 real, 272 shadow mutations, without text 0 and 0
+h3-interpret-pred-s16: 280 real, 291 shadow mutations, without text 0 and 2
+h3-interpret-pred-s17: 274 real, 279 shadow mutations, without text 0 and 0
+h3-interpret-pred-s18: 275 real, 280 shadow mutations, without text 0 and 0
+h3-interpret-pred-s19: 257 real, 257 shadow mutations, without text 0 and 0
+h3-interpret-pred-s2: 255 real, 264 shadow mutations, without text 0 and 0
+h3-interpret-pred-s20: 286 real, 239 shadow mutations, without text 0 and 0
+h3-interpret-pred-s21: 288 real, 256 shadow mutations, without text 1 and 0
+h3-interpret-pred-s22: 282 real, 264 shadow mutations, without text 0 and 0
+h3-interpret-pred-s23: 284 real, 265 shadow mutations, without text 1 and 0
+h3-interpret-pred-s24: 265 real, 273 shadow mutations, without text 1 and 0
+h3-interpret-pred-s25: 314 real, 259 shadow mutations, without text 0 and 0
+h3-interpret-pred-s26: 265 real, 305 shadow mutations, without text 0 and 0
+h3-interpret-pred-s27: 305 real, 274 shadow mutations, without text 0 and 0
+h3-interpret-pred-s28: 282 real, 301 shadow mutations, without text 1 and 0
+h3-interpret-pred-s29: 261 real, 258 shadow mutations, without text 0 and 0
+h3-interpret-pred-s3: 292 real, 280 shadow mutations, without text 0 and 0
+h3-interpret-pred-s30: 269 real, 288 shadow mutations, without text 0 and 0
+h3-interpret-pred-s4: 278 real, 271 shadow mutations, without text 0 and 0
+h3-interpret-pred-s5: 275 real, 288 shadow mutations, without text 0 and 1
+h3-interpret-pred-s6: 269 real, 271 shadow mutations, without text 0 and 0
+h3-interpret-pred-s7: 288 real, 267 shadow mutations, without text 0 and 0
+h3-interpret-pred-s8: 270 real, 294 shadow mutations, without text 0 and 0
+h3-interpret-pred-s9: 278 real, 240 shadow mutations, without text 0 and 0
+== 60 runs, seeds [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]. The seed is the unit.
+== real genome: 15585 mutations, 18 without a text
+  D1 loss rate of each condition: danger +0.842 [+0.828, +0.857] (n 30), weather +0.478 [+0.450, +0.505] (n 30), hunger +0.763 [+0.736, +0.791] (n 30), breeding +0.878 [+0.862, +0.895] (n 30)
+  D1 danger minus: weather +0.365 [+0.332, +0.398] (n 30), hunger +0.079 [+0.052, +0.106] (n 30), breeding -0.036 [-0.055, -0.017] (n 30)
+  D1 reading: conditions are lost at similar rates, or the rates cannot be told apart
+  D2 loss rate by form: founder +0.771 [+0.754, +0.787] (n 30), other +0.749 [+0.716, +0.782] (n 30)
+  D2 founder minus other: +0.021 [-0.020, +0.063] (n 30), other-form mutations per run 25.9
+  D2 reading: too thin to read
+  D3 gain rate, highest first: [!freeze] +0.150 [+0.141, +0.159] (n 30), [!flee] +0.060 [+0.056, +0.064] (n 30), [!rally] +0.050 [+0.045, +0.055] (n 30), [!sprint] +0.040 [+0.036, +0.045] (n 30), [!hide] +0.034 [+0.031, +0.036] (n 30), [!challenge(nearest)] +0.026 [+0.023, +0.028] (n 30), [!breed(high)] +0.025 [+0.021, +0.029] (n 30), [!sneak] +0.023 [+0.020, +0.025] (n 30)
+  D3 reading: freeze is gained at a higher rate than each other action marker
+  D4 sentences (parent, mutant): lost +2.432 [+2.388, +2.475] (n 30) to +1.371 [+1.350, +1.392] (n 30), kept +2.640 [+2.584, +2.695] (n 30) to +1.616 [+1.576, +1.655] (n 30)
+== shadow genome: 15353 mutations, 7 without a text
+  D1 loss rate of each condition: danger +0.861 [+0.845, +0.877] (n 30), weather +0.513 [+0.475, +0.551] (n 30), hunger +0.739 [+0.711, +0.766] (n 30), breeding +0.882 [+0.862, +0.901] (n 30)
+  D1 danger minus: weather +0.349 [+0.303, +0.394] (n 30), hunger +0.123 [+0.095, +0.151] (n 30), breeding -0.020 [-0.041, +0.001] (n 30)
+  D1 reading: conditions are lost at similar rates, or the rates cannot be told apart
+  D2 loss rate by form: founder +0.771 [+0.757, +0.785] (n 30), other +0.752 [+0.724, +0.781] (n 30)
+  D2 founder minus other: +0.019 [-0.014, +0.051] (n 30), other-form mutations per run 27.4
+  D2 reading: too thin to read
+  D3 gain rate, highest first: [!freeze] +0.155 [+0.146, +0.163] (n 30), [!flee] +0.061 [+0.057, +0.065] (n 30), [!rally] +0.047 [+0.043, +0.052] (n 30), [!sprint] +0.032 [+0.029, +0.036] (n 30), [!hide] +0.032 [+0.028, +0.035] (n 30), [!breed(high)] +0.024 [+0.021, +0.027] (n 30), [!challenge(nearest)] +0.024 [+0.022, +0.027] (n 30), [!sneak] +0.021 [+0.020, +0.023] (n 30)
+  D3 reading: freeze is gained at a higher rate than each other action marker
+  D4 sentences (parent, mutant): lost +2.491 [+2.451, +2.532] (n 30) to +1.369 [+1.353, +1.385] (n 30), kept +2.633 [+2.582, +2.684] (n 30) to +1.605 [+1.571, +1.639] (n 30)
+wrote /home/snhwang/Work/paper-behavioral-genetics-runs/results-rerun/mutation_direction
+== finished 2026-12-15T10:00:33-05:00
+== /home/snhwang/Work/alife-venv/bin/python scripts/known_answer.py --log-dir /tmp/tmp.OAe6L8dnwn --h3-seeds 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 --h12-seeds 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 --h12-arms std-hap std-dip --out /home/snhwang/Work/paper-behavioral-genetics-runs/results-rerun/known_answer started 2026-12-15T10:00:33-05:00
+/home/snhwang/Work/paper-behavioral-genetics-runs/scripts/h12_analysis.py:210: RuntimeWarning: Mean of empty slice
+  out[f"{kind}_{beh}_null"] = float(np.nanmean(null_slopes)) if null_slopes else float("nan")
+  h3-conserve-pred-s1: done
+  h3-conserve-nopred-s1: done
+  h3-interpret-pred-s1: done
+  h3-interpret-nopred-s1: done
+  h12-std-hap-s1: done
+  h12-std-dip-s1: done
+  h3-conserve-pred-s2: done
+  h3-conserve-nopred-s2: done
+  h3-interpret-pred-s2: done
+  h3-interpret-nopred-s2: done
+  h12-std-hap-s2: done
+  h12-std-dip-s2: done
+  h3-conserve-pred-s3: done
+  h3-conserve-nopred-s3: done
+  h3-interpret-pred-s3: done
+  h3-interpret-nopred-s3: done
+  h12-std-hap-s3: done
+  h12-std-dip-s3: done
+  h3-conserve-pred-s4: done
+  h3-conserve-nopred-s4: done
+  h3-interpret-pred-s4: done
+  h3-interpret-nopred-s4: done
+  h12-std-hap-s4: done
+  h12-std-dip-s4: done
+  h3-conserve-pred-s5: done
+  h3-conserve-nopred-s5: done
+  h3-interpret-pred-s5: done
+  h3-interpret-nopred-s5: done
+  h12-std-hap-s5: done
+  h12-std-dip-s5: done
+  h3-conserve-pred-s6: done
+  h3-conserve-nopred-s6: done
+  h3-interpret-pred-s6: done
+  h3-interpret-nopred-s6: done
+  h12-std-hap-s6: done
+  h12-std-dip-s6: done
+  h3-conserve-pred-s7: done
+  h3-conserve-nopred-s7: done
+  h3-interpret-pred-s7: done
+  h3-interpret-nopred-s7: done
+  h12-std-hap-s7: done
+  h12-std-dip-s7: done
+  h3-conserve-pred-s8: done
+  h3-conserve-nopred-s8: done
+  h3-interpret-pred-s8: done
+  h3-interpret-nopred-s8: done
+  h12-std-hap-s8: done
+  h12-std-dip-s8: done
+  h3-conserve-pred-s9: done
+  h3-conserve-nopred-s9: done
+  h3-interpret-pred-s9: done
+  h3-interpret-nopred-s9: done
+  h12-std-hap-s9: done
+  h12-std-dip-s9: done
+  h3-conserve-pred-s10: done
+  h3-conserve-nopred-s10: done
+  h3-interpret-pred-s10: done
+  h3-interpret-nopred-s10: done
+  h12-std-hap-s10: done
+  h12-std-dip-s10: done
+  h3-conserve-pred-s11: done
+  h3-conserve-nopred-s11: done
+  h3-interpret-pred-s11: done
+  h3-interpret-nopred-s11: done
+  h12-std-hap-s11: done
+  h12-std-dip-s11: done
+  h3-conserve-pred-s12: done
+  h3-conserve-nopred-s12: done
+  h3-interpret-pred-s12: done
+  h3-interpret-nopred-s12: done
+  h12-std-hap-s12: done
+  h12-std-dip-s12: done
+  h3-conserve-pred-s13: done
+  h3-conserve-nopred-s13: done
+  h3-interpret-pred-s13: done
+  h3-interpret-nopred-s13: done
+  h12-std-hap-s13: done
+  h12-std-dip-s13: done
+  h3-conserve-pred-s14: done
+  h3-conserve-nopred-s14: done
+  h3-interpret-pred-s14: done
+  h3-interpret-nopred-s14: done
+  h12-std-hap-s14: done
+  h12-std-dip-s14: done
+  h3-conserve-pred-s15: done
+  h3-conserve-nopred-s15: done
+  h3-interpret-pred-s15: done
+  h3-interpret-nopred-s15: done
+  h12-std-hap-s15: done
+  h12-std-dip-s15: done
+  h3-conserve-pred-s16: done
+  h3-conserve-nopred-s16: done
+  h3-interpret-pred-s16: done
+  h3-interpret-nopred-s16: done
+  h12-std-hap-s16: done
+  h12-std-dip-s16: done
+  h3-conserve-pred-s17: done
+  h3-conserve-nopred-s17: done
+  h3-interpret-pred-s17: done
+  h3-interpret-nopred-s17: done
+  h12-std-hap-s17: done
+  h12-std-dip-s17: done
+  h3-conserve-pred-s18: done
+  h3-conserve-nopred-s18: done
+  h3-interpret-pred-s18: done
+  h3-interpret-nopred-s18: done
+  h12-std-hap-s18: done
+  h12-std-dip-s18: done
+  h3-conserve-pred-s19: done
+  h3-conserve-nopred-s19: done
+  h3-interpret-pred-s19: done
+  h3-interpret-nopred-s19: done
+  h3-conserve-pred-s20: done
+  h3-conserve-nopred-s20: done
+  h3-interpret-pred-s20: done
+  h3-interpret-nopred-s20: done
+  h3-conserve-pred-s21: done
+  h3-conserve-nopred-s21: done
+  h3-interpret-pred-s21: done
+  h3-interpret-nopred-s21: done
+  h3-conserve-pred-s22: done
+  h3-conserve-nopred-s22: done
+  h3-interpret-pred-s22: done
+  h3-interpret-nopred-s22: done
+  h3-conserve-pred-s23: done
+  h3-conserve-nopred-s23: done
+  h3-interpret-pred-s23: done
+  h3-interpret-nopred-s23: done
+  h3-conserve-pred-s24: done
+  h3-conserve-nopred-s24: done
+  h3-interpret-pred-s24: done
+  h3-interpret-nopred-s24: done
+  h3-conserve-pred-s25: done
+  h3-conserve-nopred-s25: done
+  h3-interpret-pred-s25: done
+  h3-interpret-nopred-s25: done
+  h3-conserve-pred-s26: done
+  h3-conserve-nopred-s26: done
+  h3-interpret-pred-s26: done
+  h3-interpret-nopred-s26: done
+  h3-conserve-pred-s27: done
+  h3-conserve-nopred-s27: done
+  h3-interpret-pred-s27: done
+  h3-interpret-nopred-s27: done
+  h3-conserve-pred-s28: done
+  h3-conserve-nopred-s28: done
+  h3-interpret-pred-s28: done
+  h3-interpret-nopred-s28: done
+  h3-conserve-pred-s29: done
+  h3-conserve-nopred-s29: done
+  h3-interpret-pred-s29: done
+  h3-interpret-nopred-s29: done
+  h3-conserve-pred-s30: done
+  h3-conserve-nopred-s30: done
+  h3-interpret-pred-s30: done
+  h3-interpret-nopred-s30: done
+== Hardy-Weinberg, F = 1 - Ho/He (diploid runs)
+   founder_alleles_per_locus    [2]
+   real_id_F_born               +0.001 [-0.004, +0.005]
+   real_id_F_founders           +0.014 [+0.004, +0.024]
+   real_id_F_generation1        -0.017 [-0.024, -0.009]
+   real_markers_F_born          +0.013 [+0.002, +0.024]
+   real_markers_F_founders      -0.005 [-0.029, +0.018]
+   real_markers_F_generation1   +0.004 [-0.020, +0.027]
+   shadow_id_F_born             -0.005 [-0.009, -0.000]
+   shadow_id_F_founders         -0.008 [-0.017, +0.001]
+   shadow_id_F_generation1      -0.019 [-0.029, -0.008]
+   shadow_markers_F_born        -0.009 [-0.015, -0.003]
+   shadow_markers_F_founders    -0.015 [-0.036, +0.006]
+   shadow_markers_F_generation1 -0.030 [-0.048, -0.012]
+== Neutral drift, effective population size from the conserve shadow
+   haploid: Ne corrected +82.471 [+75.230, +89.711], uncorrected +52.124 [+48.839, +55.409], census +48.617 [+48.522, +48.712], Ne/census +1.697 [+1.547, +1.846]
+   diploid: Ne corrected +54.847 [+46.911, +62.782], uncorrected +41.455 [+36.195, +46.716], census +47.704 [+47.450, +47.957], Ne/census +1.150 [+0.983, +1.316]
+== Breeder's equation, realized heritability (slope of R on S) against parent-offspring
+   h12-std-hap          flee   realized +0.832 [+0.679, +0.986]  parent-offspring +0.955 [+0.918, +0.992]  mean S +0.012 [+0.002, +0.023]
+   h12-std-hap          rally  realized +0.724 [+0.607, +0.841]  parent-offspring +0.965 [+0.941, +0.990]  mean S -0.028 [-0.035, -0.021]
+   h12-std-hap          freeze realized +0.763 [+0.671, +0.854]  parent-offspring +0.946 [+0.904, +0.988]  mean S +0.008 [-0.004, +0.020]
+   h3-conserve-pred     flee   realized +0.928 [+0.824, +1.032]  parent-offspring +0.990 [+0.969, +1.011]  mean S +0.027 [+0.019, +0.035]
+   h3-conserve-pred     rally  realized +0.811 [+0.728, +0.894]  parent-offspring +0.972 [+0.937, +1.006]  mean S -0.030 [-0.037, -0.024]
+   h3-conserve-pred     freeze realized +0.851 [+0.786, +0.916]  parent-offspring +0.978 [+0.963, +0.992]  mean S -0.002 [-0.011, +0.006]
+   h3-conserve-nopred   flee   realized +0.796 [+0.630, +0.963]  parent-offspring +0.960 [+0.912, +1.008]  mean S +0.001 [-0.005, +0.006]
+   h3-conserve-nopred   rally  realized +0.716 [+0.598, +0.834]  parent-offspring +0.961 [+0.930, +0.992]  mean S -0.004 [-0.011, +0.003]
+   h3-conserve-nopred   freeze realized +0.820 [+0.704, +0.936]  parent-offspring +0.946 [+0.920, +0.972]  mean S +0.006 [-0.001, +0.012]
+== Price equation, selection and transmission per generation
+   h3-conserve-pred     flee      real sel +0.027 [+0.018, +0.035] trans +0.002 [-0.001, +0.005] | shadow sel -0.002 [-0.008, +0.003] trans -0.002 [-0.006, +0.002]
+   h3-conserve-pred     rally     real sel -0.034 [-0.040, -0.028] trans -0.000 [-0.004, +0.003] | shadow sel +0.001 [-0.004, +0.005] trans -0.003 [-0.007, +0.002]
+   h3-conserve-pred     freeze    real sel +0.001 [-0.007, +0.010] trans -0.001 [-0.004, +0.002] | shadow sel +0.003 [-0.003, +0.009] trans +0.004 [+0.000, +0.008]
+   h3-conserve-pred     on_danger real sel +0.000 trans +0.000 | shadow sel +0.000 trans +0.000
+   h3-conserve-nopred   flee      real sel -0.000 [-0.005, +0.005] trans -0.000 [-0.004, +0.004] | shadow sel -0.002 [-0.007, +0.002] trans +0.003 [-0.002, +0.007]
+   h3-conserve-nopred   rally     real sel -0.003 [-0.010, +0.003] trans +0.001 [-0.003, +0.005] | shadow sel -0.003 [-0.009, +0.002] trans -0.003 [-0.009, +0.003]
+   h3-conserve-nopred   freeze    real sel +0.005 [-0.002, +0.012] trans -0.001 [-0.005, +0.004] | shadow sel -0.002 [-0.008, +0.004] trans +0.001 [-0.004, +0.006]
+   h3-conserve-nopred   on_danger real sel +0.000 trans +0.000 | shadow sel +0.000 trans +0.000
+   h3-interpret-pred    flee      real sel +0.041 [+0.031, +0.051] trans -0.014 [-0.018, -0.009] | shadow sel -0.004 [-0.011, +0.002] trans +0.002 [-0.001, +0.005]
+   h3-interpret-pred    rally     real sel -0.033 [-0.037, -0.029] trans -0.009 [-0.012, -0.006] | shadow sel +0.008 [+0.002, +0.015] trans -0.016 [-0.020, -0.012]
+   h3-interpret-pred    freeze    real sel -0.011 [-0.019, -0.004] trans +0.004 [-0.001, +0.010] | shadow sel -0.003 [-0.008, +0.002] trans +0.001 [-0.002, +0.004]
+   h3-interpret-pred    on_danger real sel +0.021 [+0.013, +0.028] trans -0.038 [-0.041, -0.035] | shadow sel +0.004 [-0.002, +0.009] trans -0.031 [-0.035, -0.027]
+   h3-interpret-nopred  flee      real sel +0.000 [-0.004, +0.005] trans -0.001 [-0.004, +0.003] | shadow sel -0.003 [-0.008, +0.003] trans +0.000 [-0.005, +0.005]
+   h3-interpret-nopred  rally     real sel +0.007 [+0.001, +0.013] trans -0.018 [-0.022, -0.015] | shadow sel +0.005 [-0.001, +0.012] trans -0.016 [-0.021, -0.011]
+   h3-interpret-nopred  freeze    real sel -0.004 [-0.010, +0.002] trans +0.006 [+0.002, +0.010] | shadow sel +0.002 [-0.005, +0.009] trans +0.002 [-0.003, +0.007]
+   h3-interpret-nopred  on_danger real sel +0.010 [+0.004, +0.015] trans -0.036 [-0.040, -0.032] | shadow sel -0.001 [-0.006, +0.005] trans -0.030 [-0.035, -0.025]
+== finished 2026-12-15T10:04:22-05:00
+== /home/snhwang/Work/alife-venv/bin/python scripts/h2b_analysis.py --rerun --first /home/snhwang/Work/behavioral-genetics-logs-rerun/h12 --logs /home/snhwang/Work/behavioral-genetics-logs-rerun/h2b --seeds 31-42 --out /home/snhwang/Work/paper-behavioral-genetics-runs/results-rerun/h2b started 2026-12-15T10:04:22-05:00
+sameness: all 24 logs match the reference's in every field but the seed, the founder file and its physiology (and expression in the fixed arm). Physiology {'same_in_all_B_logs': True, 'max_abs_diff_from_check': 0.05690000000000006}
+  h12-std-hap-s31: epoch V 0.1704, within 0.0744
+  h12-fixed-hap-s31: epoch V 0.2383, within 0.0054
+  h12-std-hap-s32: epoch V 0.1428, within 0.0354
+  h12-fixed-hap-s32: epoch V 0.1628, within 0.0000
+  h12-std-hap-s33: epoch V 0.1708, within 0.0462
+  h12-fixed-hap-s33: epoch V 0.1903, within 0.0047
+  h12-std-hap-s34: epoch V 0.2027, within 0.0532
+  h12-fixed-hap-s34: epoch V 0.2253, within 0.0013
+  h12-std-hap-s35: epoch V 0.1897, within 0.0393
+  h12-fixed-hap-s35: epoch V 0.1819, within 0.0014
+  h12-std-hap-s36: epoch V 0.2027, within 0.0635
+  h12-fixed-hap-s36: epoch V 0.2137, within 0.0000
+  h12-std-hap-s37: epoch V 0.1496, within 0.0166
+  h12-fixed-hap-s37: epoch V 0.2029, within 0.0000
+  h12-std-hap-s38: epoch V 0.1519, within 0.0227
+  h12-fixed-hap-s38: epoch V 0.1823, within 0.0000
+  h12-std-hap-s39: epoch V 0.1737, within 0.0815
+  h12-fixed-hap-s39: epoch V 0.1552, within 0.0061
+  h12-std-hap-s40: epoch V 0.2093, within 0.0632
+  h12-fixed-hap-s40: epoch V 0.1755, within 0.0119
+  h12-std-hap-s41: epoch V 0.2062, within 0.0629
+  h12-fixed-hap-s41: epoch V 0.1507, within 0.0024
+  h12-std-hap-s42: epoch V 0.1908, within 0.0585
+  h12-fixed-hap-s42: epoch V 0.1876, within 0.0012
+H2 within a creature: +0.0486 [+0.0358, +0.0614] p=2.98e-06 (raw p)
+H2 epoch effect (description): -0.0088 [-0.0304, +0.0128]
+A2 std-hap: more than one locus danger 0.165, hunger 0.217, weather 0.000, breeding 0.000, general 0.144; predator-defense share 0.757
+A2 fixed-hap: more than one locus danger 0.000, hunger 0.014, weather 0.000, breeding 0.000, general 0.080; predator-defense share 0.914
+A2 choice in the runs (lower bound above 5%, expression by situation): {'danger': True, 'hunger': True, 'weather': False, 'breeding': False, 'general': True}
+== finished 2026-12-15T10:05:03-05:00
+== /home/snhwang/Work/alife-venv/bin/python scripts/h4_crosses_062.py --out /home/snhwang/Work/paper-behavioral-genetics-runs/results-rerun/h4 started 2026-12-15T10:05:03-05:00
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/BAAI/bge-base-en-v1.5: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'BAAI/bge-base-en-v1.5'.
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/BAAI/bge-base-en-v1.5: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'BAAI/bge-base-en-v1.5'.
+settings: {'names_in_match': False, 'retrieval': 'current', 'assay_health': 'reset', 'predator_situation': 'current', 'template_defaults': False, 'mode': 'rerun'}
+== H4a and the tied cross
+dominant: F2 genotypes {'FR': 104, 'RR': 48, 'FF': 48}  1:2:1 chi2=0.32 p=0.852
+  predator_near: {'flee': 152, 'rally': 48}  3:1 chi2=0.1067 p=0.744
+  predator_far: {'flee': 152, 'rally': 48}  3:1 chi2=0.1067 p=0.744
+tied: F2 genotypes {'RR': 51, 'FF': 59, 'FR': 90}  1:2:1 chi2=2.64 p=0.267
+  predator_near: {'rally': 141, 'flee': 59}
+  predator_far: {'rally': 141, 'flee': 59}
+  heterozygotes, predator_near: {'rally': 90}
+  heterozygotes, predator_far: {'rally': 90}
+  heterozygotes, cold: {'locus:territorial': 90}
+  heterozygotes, storm: {'locus:territorial': 90}
+  heterozygotes, hungry: {'locus:foraging': 90}
+  heterozygotes, breed_ready: {'locus:mating': 90}
+  heterozygotes, idle: {'locus:territorial': 90}
+pairs: 0/10 situational, 95% CI [0.0, 0.2775]
+== H4b, founder pairs: situational in both orders 0/10, 95% CI [0.0, 0.2775]; order changes the deciding allele 0/10
+    pair 0 (b76491f424a3 x 483c5231c80d): {'flee_first': ('rally', 'rally'), 'rally_first': ('rally', 'rally')}
+    pair 1 (b76491f424a3 x 5ca62f95891d): {'flee_first': ('flee', 'flee'), 'rally_first': ('flee', 'flee')}
+    pair 2 (b76491f424a3 x 82135c1535c9): {'flee_first': ('flee', 'flee'), 'rally_first': ('flee', 'flee')}
+    pair 3 (b76491f424a3 x a6fff04e994c): {'flee_first': ('flee', 'flee'), 'rally_first': ('flee', 'flee')}
+    pair 4 (b76491f424a3 x 30857213798d): {'flee_first': ('rally', 'rally'), 'rally_first': ('rally', 'rally')}
+    pair 5 (c1e38fbfb894 x 483c5231c80d): {'flee_first': ('rally', 'rally'), 'rally_first': ('rally', 'rally')}
+    pair 6 (c1e38fbfb894 x 5ca62f95891d): {'flee_first': ('flee', 'flee'), 'rally_first': ('flee', 'flee')}
+    pair 7 (c1e38fbfb894 x 82135c1535c9): {'flee_first': ('flee', 'flee'), 'rally_first': ('flee', 'flee')}
+    pair 8 (c1e38fbfb894 x a6fff04e994c): {'flee_first': ('flee', 'flee'), 'rally_first': ('flee', 'flee')}
+    pair 9 (c1e38fbfb894 x 30857213798d): {'flee_first': ('rally', 'rally'), 'rally_first': ('rally', 'rally')}
+== H4b, worded pairs: situational in both orders 2/10, 95% CI [0.0567, 0.5098]; order changes the deciding allele 0/10
+    pair 0 (de741b310bd9 x 956089b7dc6b): {'flee_first': ('flee', 'flee'), 'rally_first': ('flee', 'flee')}
+    pair 1 (de741b310bd9 x 710f7ca1c530): {'flee_first': ('flee', 'flee'), 'rally_first': ('flee', 'flee')}
+    pair 2 (de741b310bd9 x 001266e3055b): {'flee_first': ('flee', 'flee'), 'rally_first': ('flee', 'flee')}
+    pair 3 (de741b310bd9 x e68cb0097425): {'flee_first': ('flee', 'flee'), 'rally_first': ('flee', 'flee')}
+    pair 4 (de741b310bd9 x f06ae157a3e0): {'flee_first': ('rally', 'flee'), 'rally_first': ('rally', 'flee')}
+    pair 5 (897dacc2ea04 x 956089b7dc6b): {'flee_first': ('flee', 'flee'), 'rally_first': ('flee', 'flee')}
+    pair 6 (897dacc2ea04 x 710f7ca1c530): {'flee_first': ('flee', 'flee'), 'rally_first': ('flee', 'flee')}
+    pair 7 (897dacc2ea04 x 001266e3055b): {'flee_first': ('flee', 'flee'), 'rally_first': ('flee', 'flee')}
+    pair 8 (897dacc2ea04 x e68cb0097425): {'flee_first': ('flee', 'flee'), 'rally_first': ('flee', 'flee')}
+    pair 9 (897dacc2ea04 x f06ae157a3e0): {'flee_first': ('rally', 'flee'), 'rally_first': ('rally', 'flee')}
+wrote /home/snhwang/Work/paper-behavioral-genetics-runs/results-rerun/h4/crosses.json
+== finished 2026-12-15T10:05:25-05:00
+== /home/snhwang/Work/alife-venv/bin/python scripts/cluster_intervals.py --self-test started 2026-12-15T10:05:25-05:00
+self-test passed
+== finished 2026-12-15T10:05:26-05:00
+== /home/snhwang/Work/alife-venv/bin/python scripts/cluster_intervals.py --results /home/snhwang/Work/paper-behavioral-genetics-runs/results-rerun --without-name-effect --out /home/snhwang/Work/paper-behavioral-genetics-runs/results-rerun/cluster_intervals started 2026-12-15T10:05:26-05:00
+== Effective population size of the shadow, haploid runs (known-answer table and text, 49 [45, 54])
+   across 78 runs: nan [nan, nan]
+   by seed (30 seeds, 3 cells, balanced False): nan [nan, nan], nan times as wide
+== Misregulated action markers under conserve, real genome (Table tab:h5 and text, 61% [59, 63])
+   across 60 runs: 0.6202 [0.6055, 0.6350]
+   by seed (30 seeds, 2 cells, balanced True): 0.6202 [0.6063, 0.6341], 0.94 times as wide
+== Change of on(danger) in the shadow under interpret, share of loci (H5 text, falls by 0.11 [0.09, 0.12])
+   across 60 runs: -0.0946 [-0.1036, -0.0856]
+   by seed (30 seeds, 2 cells, balanced True): -0.0946 [-0.1049, -0.0843], 1.15 times as wide
+wrote /home/snhwang/Work/paper-behavioral-genetics-runs/results-rerun/cluster_intervals
+== finished 2026-12-15T10:05:27-05:00
+== /home/snhwang/Work/alife-venv/bin/python scripts/rerun_tests.py --results /home/snhwang/Work/paper-behavioral-genetics-runs/results-rerun --out /home/snhwang/Work/paper-behavioral-genetics-runs/results-rerun/tests started 2026-12-15T10:05:27-05:00
+The rerun's tests, one family of 24, Holm at 0.05. Plan f1538010 (ALife design/rerun-plan-2026-12-12.md), amendments b0c7eea0 and 5f9b219b.
+  H1 genotype                  +0.571 [+0.558, +0.584]  p=3.42e-24  holm=8.21e-23  pred above 0  -> supported
+  H1 behavior flee             +0.698 [+0.610, +0.787]  p=5.74e-12  holm=1.15e-10  pred above 0  -> supported
+  H1 behavior rally            +0.669 [+0.591, +0.748]  p=1.73e-12  holm=3.63e-11  pred above 0  -> supported
+  H1 behavior freeze           +0.695 [+0.592, +0.797]  p=6.69e-11  holm=1.2e-09  pred above 0  -> supported
+  H1 common garden flee        +0.707 [+0.626, +0.787]  p=1.04e-12  holm=2.28e-11  pred above 0  -> supported
+  H1 common garden rally       +0.680 [+0.608, +0.752]  p=3.02e-13  holm=6.95e-12  pred above 0  -> supported
+  H1 common garden freeze      +0.685 [+0.589, +0.781]  p=2.9e-11  holm=5.51e-10  pred above 0  -> supported
+  H1b behavior flee            +0.262 [+0.150, +0.374]  p=5.21e-05  holm=0.000261  pred above 0  -> supported
+  H1b behavior rally           +0.269 [+0.194, +0.343]  p=8.98e-08  holm=1.08e-06  pred above 0  -> supported
+  H1b behavior freeze          +0.238 [+0.177, +0.298]  p=6.64e-09  holm=1.06e-07  pred above 0  -> supported
+  H1b assay flee               +0.254 [+0.186, +0.322]  p=2.53e-08  holm=3.55e-07  pred above 0  -> supported
+  H1b assay rally              +0.260 [+0.196, +0.323]  p=1.61e-08  holm=2.41e-07  pred above 0  -> supported
+  H1b assay freeze             +0.247 [+0.171, +0.322]  p=2.48e-07  holm=2.48e-06  pred above 0  -> supported
+  H2 within a creature         +0.049 [+0.036, +0.061]  p=2.98e-06  holm=2.38e-05  pred above 0  -> supported
+  H3 flee conserve             +0.214 [+0.123, +0.304]  p=1.69e-05  holm=0.000118  pred above 0  -> supported
+  H3 rally conserve            -0.202 [-0.292, -0.112]  p=3.48e-05  holm=0.000209  pred below 0  -> supported
+  H3 flee interpret            +0.140 [+0.063, +0.217]  p=0.000551  holm=0.0022  pred above 0  -> supported
+  H3 rally interpret           -0.167 [-0.229, -0.106]  p=1.49e-06  holm=1.34e-05  pred below 0  -> supported
+  H4a 3:1 predator_near        +0.107 [n/a]  p=0.744  holm=1  pred fit      -> supported
+  H4a 3:1 predator_far         +0.107 [n/a]  p=0.744  holm=1  pred fit      -> supported
+  A5 lost                      -0.046 [-0.061, -0.030]  p=1.82e-07  holm=2e-06  pred below 0  -> supported
+  A5 gained                    -0.068 [-0.089, -0.046]  p=2.93e-08  holm=3.82e-07  pred below 0  -> supported
+  A5 kept                      +0.004 [-0.010, +0.018]  p=0.531  holm=1  pred zero     -> supported
+  A5 distance                  -0.031 [-0.039, -0.023]  p=3.89e-10  holm=6.61e-09  pred below 0  -> supported
+  H3 freeze conserve           -0.108 [-0.211, -0.005]  p=0.04  not in the family  pred none     -> 
+  H3 freeze interpret          -0.048 [-0.118, +0.022]  p=0.179  not in the family  pred none     -> 
+A2, standard haploid arm, 18 runs (descriptive):
+  danger predator-defense share 0.995 [0.9900448099787786, 0.9991457428006119]
+  breeding  more than one locus 0.000 [0.0, 0.0]
+  danger    more than one locus 0.008 [0.0018774030754004486, 0.014961397939322208]
+  enraged   more than one locus 0.000 None
+  general   more than one locus 0.212 [0.17125537323813209, 0.2534099185603592]
+  hunger    more than one locus 0.000 [0.0, 0.0]
+  weather   more than one locus 0.000 [0.0, 0.0]
+wrote /home/snhwang/Work/paper-behavioral-genetics-runs/results-rerun/tests
+== finished 2026-12-15T10:05:28-05:00
+== /home/snhwang/Work/alife-venv/bin/python scripts/run_table.py --set rerun-h12 --log-dir /home/snhwang/Work/behavioral-genetics-logs-rerun/h12 --out /home/snhwang/Work/paper-behavioral-genetics-runs/results-rerun/runs/h12 started 2026-12-15T10:05:28-05:00
+h12-std-hap            gen 28-31  births 501-564  pop 47.4-48.8  deaths 9266: weather 48%, age 21%, starvation 15%, predator 14%, fight 2%
+h12-std-dip            gen 28-33  births 518-565  pop 46.7-48.6  deaths 9424: weather 48%, age 19%, starvation 16%, predator 13%, fight 4%
+== finished 2026-12-15T10:05:52-05:00
+== /home/snhwang/Work/alife-venv/bin/python scripts/run_table.py --set rerun-h3 --log-dir /home/snhwang/Work/behavioral-genetics-logs-rerun/h3 --out /home/snhwang/Work/paper-behavioral-genetics-runs/results-rerun/runs/h3 started 2026-12-15T10:05:52-05:00
+h3-conserve-pred       gen 26-32  births 493-582  pop 47.9-49.0  deaths 15488: weather 31%, starvation 24%, predator 23%, age 19%, fight 2%
+h3-conserve-nopred     gen 23-31  births 430-512  pop 48.5-49.4  deaths 13382: weather 38%, age 34%, starvation 25%, fight 3%
+h3-interpret-pred      gen 26-34  births 516-575  pop 47.2-48.7  deaths 15762: weather 32%, starvation 24%, predator 23%, age 19%, fight 3%
+h3-interpret-nopred    gen 25-30  births 452-506  pop 47.8-49.1  deaths 13670: weather 38%, age 31%, starvation 27%, fight 4%
+== finished 2026-12-15T10:07:10-05:00
+== /home/snhwang/Work/alife-venv/bin/python scripts/run_table.py --set b --log-dir /home/snhwang/Work/behavioral-genetics-logs-rerun/h2b --out /home/snhwang/Work/paper-behavioral-genetics-runs/results-rerun/runs/b started 2026-12-15T10:07:10-05:00
+h12-std-hap            gen 27-33  births 513-595  pop 46.1-48.3  deaths 6462: weather 51%, starvation 17%, age 15%, predator 13%, fight 3%
+h12-fixed-hap          gen 28-33  births 527-597  pop 46.8-48.2  deaths 6499: weather 49%, starvation 19%, age 16%, predator 13%, fight 2%
+== finished 2026-12-15T10:07:26-05:00
+== /home/snhwang/Work/alife-venv/bin/python scripts/run_facts.py /home/snhwang/Work/paper-behavioral-genetics-runs /home/snhwang/Work /home/snhwang/Work/paper-behavioral-genetics-runs/results-rerun/run-facts/run_facts.json --list /home/snhwang/Work/paper-behavioral-genetics-runs/results-rerun/run-facts/rerun-logs.tsv --manifest /home/snhwang/Work/paper-behavioral-genetics-runs/runs/manifest-rerun.jsonl --sets h1-h1b=36 h3=120 configuration-B=24 started 2026-12-15T10:07:36-05:00
+PASS  180 logs, 36 + 120 + 24 by set
+PASS  one manifest line per log
+PASS  size and sha256 as listed
+PASS  one host
+PASS  one bear-dev commit, clean tree
+PASS  one model
+PASS  one sampling
+PASS  one model server container, never restarted
+PASS  every run exited 0
+PASS  no failed breeding
+PASS  no discarded birth
+PASS  last snapshot at the last tick
+  hosts: ['spark-94a7']
+  bear_dev_commits: ['d0b6fd5fafb792ae3452587533e95d20b4e876fa']
+  models: ['"Qwen3.8-27B-Spark-unsloth"']
+  samplings: ['{"top_k": 20, "top_p": 0.95}']
+  model_servers: ['{"after": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627", "before": "/qwen38_solo 2026-10-19T12:44:01.711112033Z restarts=0 on spark-3627", "restarted": false}']
+  founder_files_by_set: {'h1-h1b': {'5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc': 36}, 'h3': {'5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc': 120}, 'configuration-B': {'e91ba2432df3be7abeb625f0ea31681394c5193ce5d94cef8ba4eaf8b854997f': 24}}
+  n_ticks: [30000]
+  first_started: 2026-12-13T03:34:33-05:00
+  last_finished: 2026-12-15T09:32:22-05:00
+other manifest lines with a reported name: 0, {}
+all checks pass: True
+wrote /home/snhwang/Work/paper-behavioral-genetics-runs/results-rerun/run-facts/run_facts.json
+== finished 2026-12-15T10:08:11-05:00
+all rerun analyses finished 2026-12-15T10:08:11-05:00

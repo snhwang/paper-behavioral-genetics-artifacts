@@ -58,6 +58,13 @@ FOUNDER_SENTENCE = {
     "hunger": "It acts on this when hungry",
     "breeding": "It acts on this when a partner is ready to mate",
 }
+# BEAR 0.6.2 words the danger sentence for its predator situation "current",
+# the rerun's (ALife design/rerun-plan-2026-12-12.md, change 1). A log records
+# its predator situation in its metadata. The paper's logs have none and keep
+# the sentence above. Added 2026-12-13.
+DANGER_SENTENCE = {None: "It acts on this when a predator is near",
+                   "0.6.1": "It acts on this when a predator is near",
+                   "current": "It acts on this when a predator appears"}
 MARKER = re.compile(r"\[![a-z_]+(?:\([^)]*\))?\]")
 THIN = 30          # D2 is too thin to read below this many other-form mutations per run on average
 GENOMES = (("real", "genotype"), ("shadow", "shadow_genotype"))
@@ -67,9 +74,18 @@ def cond(check: str) -> str:
     return f"[!on({check})]"
 
 
-def founder_form(text: str, check: str) -> bool:
+def founder_form(text: str, check: str, sentences: dict | None = None) -> bool:
     """The allele ends with the founder sentence for this check and its marker."""
-    return " ".join(text.split()).endswith(f"{FOUNDER_SENTENCE[check]} {cond(check)}.")
+    sentence = (sentences or FOUNDER_SENTENCE)[check]
+    return " ".join(text.split()).endswith(f"{sentence} {cond(check)}.")
+
+
+def founder_sentences(log: dict) -> dict:
+    """The founder sentences of this log's code, from its predator situation."""
+    situation = (log.get("metadata") or {}).get("predator_situation")
+    if situation not in DANGER_SENTENCE:
+        raise SystemExit(f"unknown predator situation {situation!r} in a log's metadata")
+    return {**FOUNDER_SENTENCE, "danger": DANGER_SENTENCE[situation]}
 
 
 def sentences(text: str) -> int:
@@ -95,7 +111,10 @@ def rate(lost: int, n: int):
 
 def analyse(log: dict) -> dict:
     text = texts_by_id(log)
-    out: dict = {}
+    founder = founder_sentences(log)
+    # A paper log (no predator situation recorded) gives the same output as before.
+    out: dict = ({"danger_founder_sentence": founder["danger"]}
+                 if (log.get("metadata") or {}).get("predator_situation") else {})
     for genome, _ in GENOMES:
         muts = [m for m in log.get("mutation_log") or [] if m.get("genome", "real") == genome]
         carry, lost = Counter(), Counter()                 # D1, by check
@@ -116,7 +135,7 @@ def analyse(log: dict) -> dict:
                 gone = cond(c) not in after
                 carry[c] += 1
                 lost[c] += gone
-                form = "unknown" if t0 is None else ("founder" if founder_form(t0, c) else "other")
+                form = "unknown" if t0 is None else ("founder" if founder_form(t0, c, founder) else "other")
                 f_carry[form] += 1
                 f_lost[form] += gone
                 cf_carry[(c, form)] += 1
@@ -192,6 +211,9 @@ def main() -> None:
 
     summary: dict = {"plan": "final-runs plan, amendment 5, part D", "runs": len(rows), "seeds": seeds,
                      "cells": sorted({r["cell"] for r in rows})}
+    if any("danger_founder_sentence" in r for r in rows):
+        summary["danger_founder_sentences"] = sorted({r.get("danger_founder_sentence", FOUNDER_SENTENCE["danger"])
+                                                      for r in rows})
     for genome, _ in GENOMES:
         s: dict = {}
         # D1

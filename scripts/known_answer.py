@@ -26,6 +26,12 @@ Named 2026-10-18 before any was computed (paper repo design/experiments.md,
   Real and shadow.
 
 Usage: scripts/known_answer.py [--log-dir DIR] [--out DIR]
+       [--h3-seeds 1 ... 30] [--h12-seeds 1 ... 18] [--h12-arms std-hap std-dip]
+
+The seed and arm options were added 2026-12-13 for the rerun on BEAR 0.6.2
+(ALife design/rerun-plan-2026-12-12.md), which has the H3 cells at seeds 1 to
+30 and the standard haploid and diploid arms at seeds 1 to 18, and no fixed
+haploid arm. The defaults are the paper's first set (seeds 1 to 6, every arm).
 """
 
 from __future__ import annotations
@@ -303,14 +309,21 @@ def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--log-dir", type=Path, default=Path.home() / "Work/behavioral-genetics-logs")
     ap.add_argument("--out", type=Path, default=Path(__file__).resolve().parents[1] / "results/known_answer")
+    ap.add_argument("--h3-seeds", type=int, nargs="+", default=list(range(1, 7)))
+    ap.add_argument("--h12-seeds", type=int, nargs="+", default=list(range(1, 7)))
+    ap.add_argument("--h12-arms", nargs="+", choices=("std-hap", "fixed-hap", "std-dip"),
+                    default=["std-hap", "fixed-hap", "std-dip"])
     a = ap.parse_args()
     runs = []
-    for s in range(1, 7):
-        for mode in ("conserve", "interpret"):
-            for arm in ("pred", "nopred"):
-                runs.append((f"h3-{mode}-{arm}-s{s}", f"h3-{mode}-{arm}", s))
-        for arm in ("std-hap", "fixed-hap", "std-dip"):
-            runs.append((f"h12-{arm}-s{s}", f"h12-{arm}", s))
+    for s in sorted(set(a.h3_seeds) | set(a.h12_seeds)):
+        if s in a.h3_seeds:
+            for mode in ("conserve", "interpret"):
+                for arm in ("pred", "nopred"):
+                    runs.append((f"h3-{mode}-{arm}-s{s}", f"h3-{mode}-{arm}", s))
+        if s in a.h12_seeds:
+            for arm in ("std-hap", "fixed-hap", "std-dip"):
+                if arm in a.h12_arms:
+                    runs.append((f"h12-{arm}-s{s}", f"h12-{arm}", s))
     rows = []
     for name, cell, seed in runs:
         log = json.loads((a.log_dir / f"{name}.json").read_text(encoding="utf-8"))

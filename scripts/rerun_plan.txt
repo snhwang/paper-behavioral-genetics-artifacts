@@ -1,0 +1,4 @@
+f1538010
+# The approved rerun plan, paper repo design/rerun-plan-2026-12-12.md, revision 1 (commit 35e3c9c),
+# sha256 f1538010b8a0bc4c91687e06ef9bc35f3412d041511b0cd0d572c88042b1d7ec, approved by Scott on 13 Dec 2026.
+# Amendment 1: design/rerun-plan-2026-12-12-amendment-1.md, sha256 b0c7eea0115a1348f0c3eb84795e2e187f18f0314c020b6075832c4c92b599cc.

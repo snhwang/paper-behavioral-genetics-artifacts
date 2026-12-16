@@ -1,11 +1,14 @@
 """Crop the manuscript's viewer figure from the captured frame.
 
 Usage: python crop.py FRAME OUT
-FRAME is frame_010_004828_full.jpg (7680 by 4320 pixels, taken by capture2.py
-at four times the pixel density during the live run, job 1959). OUT is the
-figure, sim_viewer_world.jpg.
+FRAME is a still of 7680 by 4320 pixels, taken at four times the pixel density.
+The current figure, sim_viewer_world.jpg, was cut from
+frame_418_215704_thin.jpg, which capture3.py took during the live run of job
+2248 (15 Dec 2026). The same box cut the earlier figure from
+frame_010_004828_full.jpg (capture2.py, job 1959).
 The box keeps the whole field and drops the empty sky and the viewer's edges.
-See README.md, Figures.
+Records: design/sim-capture-2026-12-09.md and design/results-register.md
+("Figure 2 and the Zenodo video from job 2248").
 """
 import sys
 
