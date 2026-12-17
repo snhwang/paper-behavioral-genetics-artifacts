@@ -1,0 +1,1158 @@
+{
+ "script": "founder_drawn.py",
+ "plan": "ALife design/founder-drawn-plan-2026-12-16.md",
+ "tree": "/home/snhwang/Work/bear-rerun",
+ "settings": {
+  "names_in_match": false,
+  "retrieval": "current",
+  "assay_health": "reset",
+  "predator_situation": "current",
+  "template_defaults": true,
+  "mode": "rerun"
+ },
+ "founder_draw": "locus",
+ "archetypes": 8,
+ "mating_alleles": 5,
+ "left_out": "movement_style",
+ "rule": "can act = carries a marker outside brain.NON_BEHAVIORAL_MARKERS ['effect', 'mood', 'on', 'thought'], as brain.decision_text",
+ "original": {
+  "file": "founders_reviewed.json",
+  "sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+  "alleles": 86,
+  "drawn": 77,
+  "can_act": 43,
+  "not_drawn": [
+   {
+    "category": "personality",
+    "index": 8,
+    "sources": [
+     "fallback[personality]"
+    ],
+    "can_act": false
+   },
+   {
+    "category": "social_style",
+    "index": 8,
+    "sources": [
+     "fallback[social_style]"
+    ],
+    "can_act": true
+   },
+   {
+    "category": "reaction_pattern",
+    "index": 8,
+    "sources": [
+     "fallback[reaction_pattern]"
+    ],
+    "can_act": false
+   },
+   {
+    "category": "foraging",
+    "index": 8,
+    "sources": [
+     "fallback[foraging]"
+    ],
+    "can_act": true
+   },
+   {
+    "category": "predator_defense",
+    "index": 8,
+    "sources": [
+     "fallback[predator_defense]"
+    ],
+    "can_act": true
+   },
+   {
+    "category": "climate_survival",
+    "index": 8,
+    "sources": [
+     "fallback[climate_survival]"
+    ],
+    "can_act": true
+   },
+   {
+    "category": "territorial",
+    "index": 8,
+    "sources": [
+     "fallback[territorial]"
+    ],
+    "can_act": false
+   },
+   {
+    "category": "stealth",
+    "index": 8,
+    "sources": [
+     "fallback[stealth]"
+    ],
+    "can_act": true
+   },
+   {
+    "category": "sensory",
+    "index": 8,
+    "sources": [
+     "fallback[sensory]"
+    ],
+    "can_act": false
+   }
+  ],
+  "code_and_sources_disagree": [],
+  "by_locus": {
+   "climate_survival": {
+    "check": "weather",
+    "drawn": 8,
+    "can_act": 4,
+    "can_act_by_condition": {
+     "weather": 4
+    }
+   },
+   "foraging": {
+    "check": "hunger",
+    "drawn": 8,
+    "can_act": 7,
+    "can_act_by_condition": {
+     "hunger": 7
+    }
+   },
+   "mating": {
+    "check": "breeding",
+    "drawn": 5,
+    "can_act": 5,
+    "can_act_by_condition": {
+     "breeding": 5
+    }
+   },
+   "personality": {
+    "check": "general",
+    "drawn": 8,
+    "can_act": 0,
+    "can_act_by_condition": {}
+   },
+   "predator_defense": {
+    "check": "danger",
+    "drawn": 8,
+    "can_act": 8,
+    "can_act_by_condition": {
+     "danger": 8
+    }
+   },
+   "reaction_pattern": {
+    "check": "general",
+    "drawn": 8,
+    "can_act": 4,
+    "can_act_by_condition": {
+     "none": 4
+    }
+   },
+   "sensory": {
+    "check": "general",
+    "drawn": 8,
+    "can_act": 0,
+    "can_act_by_condition": {}
+   },
+   "social_style": {
+    "check": "general",
+    "drawn": 8,
+    "can_act": 4,
+    "can_act_by_condition": {
+     "none": 4
+    }
+   },
+   "stealth": {
+    "check": "danger",
+    "drawn": 8,
+    "can_act": 6,
+    "can_act_by_condition": {
+     "danger": 6
+    }
+   },
+   "territorial": {
+    "check": "general",
+    "drawn": 8,
+    "can_act": 5,
+    "can_act_by_condition": {
+     "none": 5
+    }
+   }
+  },
+  "drawn_keys": [
+   [
+    "personality",
+    0
+   ],
+   [
+    "social_style",
+    0
+   ],
+   [
+    "reaction_pattern",
+    0
+   ],
+   [
+    "foraging",
+    0
+   ],
+   [
+    "predator_defense",
+    0
+   ],
+   [
+    "climate_survival",
+    0
+   ],
+   [
+    "territorial",
+    0
+   ],
+   [
+    "stealth",
+    0
+   ],
+   [
+    "sensory",
+    0
+   ],
+   [
+    "personality",
+    1
+   ],
+   [
+    "social_style",
+    1
+   ],
+   [
+    "reaction_pattern",
+    1
+   ],
+   [
+    "foraging",
+    1
+   ],
+   [
+    "predator_defense",
+    1
+   ],
+   [
+    "climate_survival",
+    1
+   ],
+   [
+    "territorial",
+    1
+   ],
+   [
+    "stealth",
+    1
+   ],
+   [
+    "sensory",
+    1
+   ],
+   [
+    "personality",
+    2
+   ],
+   [
+    "social_style",
+    2
+   ],
+   [
+    "reaction_pattern",
+    2
+   ],
+   [
+    "foraging",
+    2
+   ],
+   [
+    "predator_defense",
+    2
+   ],
+   [
+    "climate_survival",
+    2
+   ],
+   [
+    "territorial",
+    2
+   ],
+   [
+    "stealth",
+    2
+   ],
+   [
+    "sensory",
+    2
+   ],
+   [
+    "personality",
+    3
+   ],
+   [
+    "social_style",
+    3
+   ],
+   [
+    "reaction_pattern",
+    3
+   ],
+   [
+    "foraging",
+    3
+   ],
+   [
+    "predator_defense",
+    3
+   ],
+   [
+    "climate_survival",
+    3
+   ],
+   [
+    "territorial",
+    3
+   ],
+   [
+    "stealth",
+    3
+   ],
+   [
+    "sensory",
+    3
+   ],
+   [
+    "personality",
+    4
+   ],
+   [
+    "social_style",
+    4
+   ],
+   [
+    "reaction_pattern",
+    4
+   ],
+   [
+    "foraging",
+    4
+   ],
+   [
+    "predator_defense",
+    4
+   ],
+   [
+    "climate_survival",
+    4
+   ],
+   [
+    "territorial",
+    4
+   ],
+   [
+    "stealth",
+    4
+   ],
+   [
+    "sensory",
+    4
+   ],
+   [
+    "personality",
+    5
+   ],
+   [
+    "social_style",
+    5
+   ],
+   [
+    "reaction_pattern",
+    5
+   ],
+   [
+    "foraging",
+    5
+   ],
+   [
+    "predator_defense",
+    5
+   ],
+   [
+    "climate_survival",
+    5
+   ],
+   [
+    "territorial",
+    5
+   ],
+   [
+    "stealth",
+    5
+   ],
+   [
+    "sensory",
+    5
+   ],
+   [
+    "personality",
+    6
+   ],
+   [
+    "social_style",
+    6
+   ],
+   [
+    "reaction_pattern",
+    6
+   ],
+   [
+    "foraging",
+    6
+   ],
+   [
+    "predator_defense",
+    6
+   ],
+   [
+    "climate_survival",
+    6
+   ],
+   [
+    "territorial",
+    6
+   ],
+   [
+    "stealth",
+    6
+   ],
+   [
+    "sensory",
+    6
+   ],
+   [
+    "personality",
+    7
+   ],
+   [
+    "social_style",
+    7
+   ],
+   [
+    "reaction_pattern",
+    7
+   ],
+   [
+    "foraging",
+    7
+   ],
+   [
+    "predator_defense",
+    7
+   ],
+   [
+    "climate_survival",
+    7
+   ],
+   [
+    "territorial",
+    7
+   ],
+   [
+    "stealth",
+    7
+   ],
+   [
+    "sensory",
+    7
+   ],
+   [
+    "mating",
+    0
+   ],
+   [
+    "mating",
+    1
+   ],
+   [
+    "mating",
+    2
+   ],
+   [
+    "mating",
+    3
+   ],
+   [
+    "mating",
+    4
+   ]
+  ]
+ },
+ "B": {
+  "file": "founders_B.json",
+  "sha256": "e91ba2432df3be7abeb625f0ea31681394c5193ce5d94cef8ba4eaf8b854997f",
+  "alleles": 86,
+  "drawn": 77,
+  "can_act": 50,
+  "not_drawn": [
+   {
+    "category": "personality",
+    "index": 8,
+    "sources": [
+     "fallback[personality]"
+    ],
+    "can_act": false
+   },
+   {
+    "category": "social_style",
+    "index": 8,
+    "sources": [
+     "fallback[social_style]"
+    ],
+    "can_act": true
+   },
+   {
+    "category": "reaction_pattern",
+    "index": 8,
+    "sources": [
+     "fallback[reaction_pattern]"
+    ],
+    "can_act": false
+   },
+   {
+    "category": "foraging",
+    "index": 8,
+    "sources": [
+     "fallback[foraging]"
+    ],
+    "can_act": true
+   },
+   {
+    "category": "predator_defense",
+    "index": 8,
+    "sources": [
+     "fallback[predator_defense]"
+    ],
+    "can_act": true
+   },
+   {
+    "category": "climate_survival",
+    "index": 8,
+    "sources": [
+     "fallback[climate_survival]"
+    ],
+    "can_act": true
+   },
+   {
+    "category": "territorial",
+    "index": 8,
+    "sources": [
+     "fallback[territorial]"
+    ],
+    "can_act": false
+   },
+   {
+    "category": "stealth",
+    "index": 8,
+    "sources": [
+     "fallback[stealth]"
+    ],
+    "can_act": true
+   },
+   {
+    "category": "sensory",
+    "index": 8,
+    "sources": [
+     "fallback[sensory]"
+    ],
+    "can_act": false
+   }
+  ],
+  "code_and_sources_disagree": [],
+  "by_locus": {
+   "climate_survival": {
+    "check": "weather",
+    "drawn": 8,
+    "can_act": 4,
+    "can_act_by_condition": {
+     "weather": 4
+    }
+   },
+   "foraging": {
+    "check": "hunger",
+    "drawn": 8,
+    "can_act": 7,
+    "can_act_by_condition": {
+     "hunger": 7
+    }
+   },
+   "mating": {
+    "check": "breeding",
+    "drawn": 5,
+    "can_act": 5,
+    "can_act_by_condition": {
+     "breeding": 5
+    }
+   },
+   "personality": {
+    "check": "general",
+    "drawn": 8,
+    "can_act": 0,
+    "can_act_by_condition": {}
+   },
+   "predator_defense": {
+    "check": "danger",
+    "drawn": 8,
+    "can_act": 8,
+    "can_act_by_condition": {
+     "danger": 8
+    }
+   },
+   "reaction_pattern": {
+    "check": "general",
+    "drawn": 8,
+    "can_act": 4,
+    "can_act_by_condition": {
+     "none": 4
+    }
+   },
+   "sensory": {
+    "check": "general",
+    "drawn": 8,
+    "can_act": 5,
+    "can_act_by_condition": {
+     "danger": 5
+    }
+   },
+   "social_style": {
+    "check": "general",
+    "drawn": 8,
+    "can_act": 4,
+    "can_act_by_condition": {
+     "none": 4
+    }
+   },
+   "stealth": {
+    "check": "danger",
+    "drawn": 8,
+    "can_act": 6,
+    "can_act_by_condition": {
+     "danger": 6
+    }
+   },
+   "territorial": {
+    "check": "general",
+    "drawn": 8,
+    "can_act": 7,
+    "can_act_by_condition": {
+     "hunger": 4,
+     "none": 3
+    }
+   }
+  },
+  "drawn_keys": [
+   [
+    "personality",
+    0
+   ],
+   [
+    "social_style",
+    0
+   ],
+   [
+    "reaction_pattern",
+    0
+   ],
+   [
+    "foraging",
+    0
+   ],
+   [
+    "predator_defense",
+    0
+   ],
+   [
+    "climate_survival",
+    0
+   ],
+   [
+    "territorial",
+    0
+   ],
+   [
+    "stealth",
+    0
+   ],
+   [
+    "sensory",
+    0
+   ],
+   [
+    "personality",
+    1
+   ],
+   [
+    "social_style",
+    1
+   ],
+   [
+    "reaction_pattern",
+    1
+   ],
+   [
+    "foraging",
+    1
+   ],
+   [
+    "predator_defense",
+    1
+   ],
+   [
+    "climate_survival",
+    1
+   ],
+   [
+    "territorial",
+    1
+   ],
+   [
+    "stealth",
+    1
+   ],
+   [
+    "sensory",
+    1
+   ],
+   [
+    "personality",
+    2
+   ],
+   [
+    "social_style",
+    2
+   ],
+   [
+    "reaction_pattern",
+    2
+   ],
+   [
+    "foraging",
+    2
+   ],
+   [
+    "predator_defense",
+    2
+   ],
+   [
+    "climate_survival",
+    2
+   ],
+   [
+    "territorial",
+    2
+   ],
+   [
+    "stealth",
+    2
+   ],
+   [
+    "sensory",
+    2
+   ],
+   [
+    "personality",
+    3
+   ],
+   [
+    "social_style",
+    3
+   ],
+   [
+    "reaction_pattern",
+    3
+   ],
+   [
+    "foraging",
+    3
+   ],
+   [
+    "predator_defense",
+    3
+   ],
+   [
+    "climate_survival",
+    3
+   ],
+   [
+    "territorial",
+    3
+   ],
+   [
+    "stealth",
+    3
+   ],
+   [
+    "sensory",
+    3
+   ],
+   [
+    "personality",
+    4
+   ],
+   [
+    "social_style",
+    4
+   ],
+   [
+    "reaction_pattern",
+    4
+   ],
+   [
+    "foraging",
+    4
+   ],
+   [
+    "predator_defense",
+    4
+   ],
+   [
+    "climate_survival",
+    4
+   ],
+   [
+    "territorial",
+    4
+   ],
+   [
+    "stealth",
+    4
+   ],
+   [
+    "sensory",
+    4
+   ],
+   [
+    "personality",
+    5
+   ],
+   [
+    "social_style",
+    5
+   ],
+   [
+    "reaction_pattern",
+    5
+   ],
+   [
+    "foraging",
+    5
+   ],
+   [
+    "predator_defense",
+    5
+   ],
+   [
+    "climate_survival",
+    5
+   ],
+   [
+    "territorial",
+    5
+   ],
+   [
+    "stealth",
+    5
+   ],
+   [
+    "sensory",
+    5
+   ],
+   [
+    "personality",
+    6
+   ],
+   [
+    "social_style",
+    6
+   ],
+   [
+    "reaction_pattern",
+    6
+   ],
+   [
+    "foraging",
+    6
+   ],
+   [
+    "predator_defense",
+    6
+   ],
+   [
+    "climate_survival",
+    6
+   ],
+   [
+    "territorial",
+    6
+   ],
+   [
+    "stealth",
+    6
+   ],
+   [
+    "sensory",
+    6
+   ],
+   [
+    "personality",
+    7
+   ],
+   [
+    "social_style",
+    7
+   ],
+   [
+    "reaction_pattern",
+    7
+   ],
+   [
+    "foraging",
+    7
+   ],
+   [
+    "predator_defense",
+    7
+   ],
+   [
+    "climate_survival",
+    7
+   ],
+   [
+    "territorial",
+    7
+   ],
+   [
+    "stealth",
+    7
+   ],
+   [
+    "sensory",
+    7
+   ],
+   [
+    "mating",
+    0
+   ],
+   [
+    "mating",
+    1
+   ],
+   [
+    "mating",
+    2
+   ],
+   [
+    "mating",
+    3
+   ],
+   [
+    "mating",
+    4
+   ]
+  ]
+ },
+ "misregulation": {
+  "file": "founder_misregulation.json",
+  "sha256": "eceae38a32475925e574417fcb79ef93af9736f6e76a5e40881a9df98379d54a",
+  "measured_file_sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc",
+  "settings": {
+   "names_in_match": false,
+   "retrieval": "current",
+   "assay_health": "reset",
+   "predator_situation": "current",
+   "template_defaults": true,
+   "mode": "rerun"
+  },
+  "threshold": 0.6,
+  "action": {
+   "placements": 54,
+   "misregulated": 16,
+   "share_misregulated": 0.2962962962962963,
+   "within_0.005_of_threshold": 5,
+   "all_86": {
+    "placements": 60,
+    "misregulated": 17
+   }
+  },
+  "condition": {
+   "placements": 39,
+   "misregulated": 1,
+   "share_misregulated": 0.02564102564102564,
+   "within_0.005_of_threshold": 0,
+   "all_86": {
+    "placements": 43,
+    "misregulated": 1
+   }
+  }
+ },
+ "paper": {
+  "drawn": 77,
+  "can_act": {
+   "original": 43,
+   "B": 50
+  },
+  "table_7": {
+   "predator_defense": [
+    "danger",
+    8,
+    8,
+    8
+   ],
+   "stealth": [
+    "danger",
+    8,
+    6,
+    6
+   ],
+   "climate_survival": [
+    "weather",
+    8,
+    4,
+    4
+   ],
+   "foraging": [
+    "hunger",
+    8,
+    7,
+    7
+   ],
+   "mating": [
+    "breeding",
+    5,
+    5,
+    5
+   ],
+   "social_style": [
+    "general",
+    8,
+    4,
+    4
+   ],
+   "reaction_pattern": [
+    "general",
+    8,
+    4,
+    4
+   ],
+   "territorial": [
+    "general",
+    8,
+    5,
+    7
+   ],
+   "personality": [
+    "general",
+    8,
+    0,
+    0
+   ],
+   "sensory": [
+    "general",
+    8,
+    0,
+    5
+   ]
+  },
+  "table_7_B_conditions": {
+   "territorial": {
+    "hunger": 4
+   },
+   "sensory": {
+    "danger": 5
+   }
+  },
+  "misregulated_percent": {
+   "action": 30,
+   "condition": 3
+  }
+ },
+ "script_values": {
+  "drawn": 77,
+  "can_act": {
+   "original": 43,
+   "B": 50
+  },
+  "table_7": {
+   "predator_defense": [
+    "danger",
+    8,
+    8,
+    8
+   ],
+   "stealth": [
+    "danger",
+    8,
+    6,
+    6
+   ],
+   "climate_survival": [
+    "weather",
+    8,
+    4,
+    4
+   ],
+   "foraging": [
+    "hunger",
+    8,
+    7,
+    7
+   ],
+   "mating": [
+    "breeding",
+    5,
+    5,
+    5
+   ],
+   "social_style": [
+    "general",
+    8,
+    4,
+    4
+   ],
+   "reaction_pattern": [
+    "general",
+    8,
+    4,
+    4
+   ],
+   "territorial": [
+    "general",
+    8,
+    5,
+    7
+   ],
+   "personality": [
+    "general",
+    8,
+    0,
+    0
+   ],
+   "sensory": [
+    "general",
+    8,
+    0,
+    5
+   ]
+  },
+  "table_7_B_conditions": {
+   "territorial": {
+    "hunger": 4
+   },
+   "sensory": {
+    "danger": 5
+   }
+  },
+  "misregulated_percent": {
+   "action": 30,
+   "condition": 3
+  }
+ },
+ "matches_paper": true
+}

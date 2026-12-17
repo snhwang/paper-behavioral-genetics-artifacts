@@ -148,6 +148,8 @@ python scripts/run_table.py --set rerun-h12 --log-dir $L/h1-set --out $OUT/runs/
 python scripts/run_table.py --set rerun-h3 --log-dir $L/h3-set --out $OUT/runs/h3
 python scripts/run_table.py --set b --log-dir $L/configuration-B --out $OUT/runs/b
 python scripts/founder_misregulation.py $BEAR_TREE founders/founders_reviewed.json $OUT/founders/founder_misregulation.json --rerun
+python scripts/founder_drawn.py $BEAR_TREE founders/founders_reviewed.json founders/founders_B.json \
+  $OUT/founders/founder_misregulation.json $OUT/founders/founder_drawn.json
 ```
 
 `h5_analysis.py` embeds text on the CPU. `h4_crosses_062.py` and
@@ -187,7 +189,7 @@ the row names.
 | Result | Script and job | Output |
 |---|---|---|
 | Configuration B's fixed physiology is the same in both arms of B, though not the same as that of the original founder genome | `founders_b_check.py`, outside Slurm, and `h2b_analysis.py` | `founders/founders_B_check.json` (`physiology`, field `B_minus_A`), and `results-rerun/h2b/h2b_sameness.json` (`physiology`), which compares the logs of the two arms |
-| Founder alleles that can act, 43 and 50 of the 77 that founders draw, and Table 7 | `founder_counts.py`, job 1931 | `results-check/founders/founder_counts.json` (`original` and `B`, fields `can_act` and `by_locus`). An allele can act if its text, as the runs build it, carries a marker other than `mood`, `effect`, `thought`, and `on`. The gait locus (`movement_style`) is left out. `can_act` counts all 86 alleles in the file (48 and 55). The paper counts the 77 that founders draw, leaving out the generic allele (`index` 8) of each non-mating locus, which no founder draws. |
+| Founder alleles that can act, 43 and 50 of the 77 that founders draw, and Table 7 | `founder_drawn.py`, job 2271 | `results-rerun/founders/founder_drawn.json` (`original` and `B`, fields `drawn`, `can_act`, and `by_locus`). The script takes the 77 from the code that draws founders, which at each of nine loci draws the allele of one of the eight gene-bank archetypes and at mating one of the five mating alleles. An allele can act if its text, as the runs build it, carries a marker other than `mood`, `effect`, `thought`, and `on`. The gait locus (`movement_style`) is left out. |
 
 ### Section 5.1, Runs and analysis, and Table 8
 
@@ -254,7 +256,7 @@ the row names.
 | Table 11, every cell | `h5_analysis.py` | `results-rerun/h5/h5_summary.json` (`conserve` and `interpret`, fields `*_action_changed`, `*_condition_changed`, `*_left_no_action`, `*_misregulated_action`, and `*_misregulated_condition`) |
 | Mutations per genome in a run, 211 to 314 in the real genome and 183 to 311 in the shadow | `h5_analysis.py` | per run in `results-rerun/h5/h5_runs.csv` |
 | 62% [61, 63] of action-marker placements misregulated under conserve, interval across seeds | `cluster_intervals.py`, job 2232 | `cluster_intervals.json` (second item, `by_seed`) |
-| The founders' 28% and 2%, and 30% and 3% for the 77 alleles the founders draw | `founder_misregulation.py`, job 2245 | `results-rerun/founders/founder_misregulation.json` (`summary`, `action` and `condition`, field `share_misregulated`, 17 of 60 and 1 of 43). For the 77, leave out the placements of the generic allele (`index` 8) of each non-mating locus in `per_placement`, which gives 16 of 54 and 1 of 39. |
+| The founders' 28% and 2%, and 30% and 3% for the 77 alleles the founders draw | `founder_misregulation.py`, job 2245, and `founder_drawn.py`, job 2271 | `results-rerun/founders/founder_misregulation.json` (`summary`, `action` and `condition`, field `share_misregulated`, 17 of 60 and 1 of 43) for all 86 alleles, and `results-rerun/founders/founder_drawn.json` (`misregulation`, `action` and `condition`, field `share_misregulated`, 16 of 54 and 1 of 39) for the 77 |
 | `on(danger)` falls by 9.5 points [8.4, 10.5] in the shadow under interpret | `cluster_intervals.py`, job 2232 | `cluster_intervals.json` (third item, `by_seed`) |
 | `on(breeding)`, `on(hunger)`, and `on(weather)` fall by 5.5, 4.2, and 2.7 points, and `freeze` rises by 6.4 | `h5_analysis.py` | `h5_summary.json` (`interpret`, `shadow_marker_change`) |
 | Share of mutations that remove each condition (86, 88, 74, and 51%), by the form of the condition (77 against 75%), and `freeze` gained in 15% against 6% for `flee` | `mutation_direction.py` | `results-rerun/mutation_direction/mutation_direction_summary.json` (`shadow`, fields `d1_rate`, `d2_rate`, `d2_founder_minus_other`, `d3_rate`, and `d3_freeze_minus`) |
@@ -307,6 +309,9 @@ These need a BEAR 0.6.2 source tree and the sentence encoder
 - `founder_misregulation.py` imports the simulator's `brain` and `gene_engine`,
   builds each founder's text as the runs did, and places the founders' markers
   with the encoder, on the CPU.
+- `founder_drawn.py` imports the simulator's `brain` and `gene_engine` and
+  applies the rerun settings from `release_settings.py`. It reads the encoder's
+  scores from the output of `founder_misregulation.py` and loads no model.
 - `founder_counts.py` and `founders_b_check.py` import the simulator's code. Job
   1931 ran `founder_counts.py` on the development tag `alife-final-runs`
   (commit `73bb685`). It was not run again on 0.6.2, since the founder files did
