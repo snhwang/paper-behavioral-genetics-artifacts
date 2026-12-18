@@ -239,6 +239,14 @@ the row names.
 | Change in each marker's slope with the predator, under each rule, and the adjusted $p$ | `h3_by_marker.py` and `rerun_tests.py` | `results-rerun/h3/h3_by_marker_summary.json` (`predation effect`), and `p_holm` of `H3 <marker> <rule>` in `rerun_tests.json`. `freeze` is in `outside_the_family`. |
 | The same, paired by seed | `seed_paired_tests.py`, job 2258 | `seed_paired_tests.json` (`tests` and `outside_the_family`) |
 | Victims minus other deaths, for `rally`, `flee`, `freeze`, and no defense marker | `h3_analysis.py` | `results-rerun/h3/h3_summary.json` (`secondary, victims minus other deaths`) |
+| Pooled over the three defenses, no effect of the predator. The share stays at 1 under conserve, and the predator changes its slope by $-0.013$ [$-0.050$, $+0.023$] under interpret, real minus shadow | `h3_analysis.py` | `results-rerun/h3/h3_summary.json` (`cells, real minus shadow slope`, and `model`, field `predation within interpret`) |
+
+In the 180 runs, the four tests of `h3_by_marker.py` (flee and rally under each
+rule) are the tests of H3, written into the rerun plan before the runs. The
+script's docstring and the `exploratory` field of its output describe the
+earlier runs, for which the per-marker measure was added after their results.
+`h3_analysis.py` calls its pooled model "the H3 test", as it was for those
+earlier runs. Both scripts are kept as job 2079 ran them.
 
 ### Section 5.6, H4
 
@@ -246,7 +254,7 @@ the row names.
 |---|---|---|
 | H4a, F2 genotypes (1:2:1) and phenotypes (3:1) in each predator situation | `h4_crosses_062.py` and `rerun_tests.py` | `results-rerun/h4/crosses.json` (`crosses`, `dominant`), and `p_holm` of `H4a 3:1 predator_near` and `H4a 3:1 predator_far` in `rerun_tests.json` |
 | The tied cross, with all 90 heterozygotes rallying in both situations | `h4_crosses_062.py` | `crosses.json` (`crosses`, `tied`) |
-| The ten founder pairs in both orders, none switching with the situation (0 of 10) | `h4_crosses_062.py` | `crosses.json` (`founder_pairs`, fields `situational_both_orders`, `situational_ci95`, `order_dependent`, and `pairs`) |
+| The ten pairs of the founder file in both orders, five of them with its generic allele, which no founder draws, none switching with the situation (0 of 10) | `h4_crosses_062.py` | `crosses.json` (`founder_pairs`, fields `situational_both_orders`, `situational_ci95`, `order_dependent`, and `pairs`) |
 | The ten worded pairs, 2 of 10 switching with the situation | `h4_crosses_062.py` | `crosses.json` (`worded_pairs`, fields `situational`, `situational_ci95`, `rows`, and `summary`). The worded alleles are in `founders/h4_worded_alleles.json`. |
 
 ### Section 5.7, H5, and Table 11
