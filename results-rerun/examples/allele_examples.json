@@ -1,0 +1,144 @@
+{
+ "script": "allele_examples.py",
+ "script_sha256": "1d06cb3811d834df093ef5e07fabb918b7750d96bf07f4a158b72b7d74affada",
+ "plan": "ALife design/allele-examples-plan-2026-12-18.md",
+ "inputs": {
+  "founders": {
+   "path": "/home/snhwang/Work/behavioral-genetics-logs-rerun/examples-src/founders/founders_reviewed.json",
+   "sha256": "5cf25718c8ac5dbc16a64c4842da34b474a884faecfee47e9d3ca83d70347edc"
+  },
+  "misregulation": {
+   "path": "/home/snhwang/Work/behavioral-genetics-logs-rerun/examples-src/results-rerun/founders/founder_misregulation.json",
+   "sha256": "eceae38a32475925e574417fcb79ef93af9736f6e76a5e40881a9df98379d54a"
+  },
+  "worded": {
+   "path": "/home/snhwang/Work/behavioral-genetics-logs-rerun/examples-src/founders/h4_worded_alleles.json",
+   "sha256": "d9bd5825e58d5d567f366b6b636d1ade7db53453876933fb14912f758b7abf12"
+  },
+  "crosses": {
+   "path": "/home/snhwang/Work/behavioral-genetics-logs-rerun/examples-src/results-rerun/h4/crosses.json",
+   "sha256": "391df5b8b1a84b7886847b43a5bb17e76571abad661a87526561e2c812c23f71"
+  }
+ },
+ "log_dir": "/home/snhwang/Work/behavioral-genetics-logs-rerun/h3",
+ "threshold": 0.6,
+ "A_conserve": {
+  "log": "h3-conserve-pred-s1.json",
+  "log_sha256": "9ba2116fd7eab3165d0a424d344700047f2e8af048713298d561b50a0eb84956",
+  "seed": 1,
+  "mutation_index": 7,
+  "mutation": {
+   "locus": "predator_defense",
+   "op": "mutated",
+   "marker_mode": "conserve",
+   "genome": "real",
+   "from": "a6fff04e994c",
+   "to": "e0077a3d90d8",
+   "markers_before": [
+    "[!rally]",
+    "[!rally]",
+    "[!on(danger)]"
+   ],
+   "markers_after": [
+    "[!rally]",
+    "[!on(danger)]"
+   ],
+   "placements": [
+    {
+     "marker": "[!rally]",
+     "fit": 0.6568,
+     "meaning": 0.5975,
+     "source": 0.7161
+    },
+    {
+     "marker": "[!on(danger)]",
+     "fit": 0.6789,
+     "meaning": 0.6676,
+     "source": 0.6903
+    }
+   ]
+  },
+  "founder_file_index": 5,
+  "founder_file_sources": [
+   "gene_bank[5]"
+  ],
+  "founder_file_text": "Shields others with own body during predator attacks, deliberately drawing predator attention away from the group. Willingly accepts risk to ensure the safety of vulnerable members. [!rally]",
+  "parent_text": "Shields others with own body during predator attacks, deliberately drawing predator attention away from the group [!rally]. Willingly accepts risk to ensure the safety of vulnerable members [!rally]. It acts on this when a predator appears [!on(danger)].",
+  "mutant_text": "Instead of physically shielding, it emits a blinding, high-frequency flash that disorients the predator and simultaneously marks the group’s location, forcing the attacker to target the flash rather than the vulnerable members [!rally] [!on(danger)]. This self-inflicted sensory overload sacrifices its own vision for a few seconds to buy the group time to flee.",
+  "why": [
+   {
+    "marker": "[!rally]",
+    "founder_meaning": 0.7446,
+    "mutant_meaning": 0.5975
+   }
+  ]
+ },
+ "B_interpret": {
+  "log": "h3-interpret-pred-s1.json",
+  "log_sha256": "732e210c55c0a90c69ee5f9ef00f7528f4ff577fcab7460068f6af61046216a4",
+  "seed": 1,
+  "mutation_index": 6,
+  "mutation": {
+   "locus": "predator_defense",
+   "op": "mutated",
+   "marker_mode": "interpret",
+   "genome": "real",
+   "from": "7e5ba9fec908",
+   "to": "03611cb1f611",
+   "markers_before": [
+    "[!freeze]",
+    "[!freeze]",
+    "[!on(danger)]"
+   ],
+   "markers_after": [
+    "[!hide]",
+    "[!sprint]"
+   ]
+  },
+  "founder_file_index": 1,
+  "founder_file_sources": [
+   "gene_bank[1]"
+  ],
+  "founder_file_text": "Freezes and plays dead when sensing danger, relying on masterful camouflage and absolute stillness. Flattens against the ground and controls breathing until the predator passes. [!flee] [!sneak]",
+  "parent_text": "Freezes and plays dead when sensing danger, relying on masterful camouflage and absolute stillness [!freeze]. Flattens against the ground and controls breathing until the predator passes [!freeze]. It acts on this when a predator appears [!on(danger)].",
+  "mutant_text": "Instead of freezing, it mimics the distress calls of a rival species to lure the predator away while dashing toward cover, using a burst of speed rather than stillness for escape [!hide] [!sprint].",
+  "why": {
+   "lost": "[!on(danger)]",
+   "gained": [
+    "[!hide]",
+    "[!sprint]"
+   ],
+   "lost_all": [
+    "[!freeze]",
+    "[!on(danger)]"
+   ]
+  }
+ },
+ "C_worded_pair": {
+  "pair": 4,
+  "decided": {
+   "flee_first": {
+    "predator_far": "flee",
+    "predator_near": "rally"
+   },
+   "rally_first": {
+    "predator_far": "flee",
+    "predator_near": "rally"
+   }
+  },
+  "flee": {
+   "key": "F1",
+   "id": "de741b310bd9",
+   "founder_id": "b8778928abce",
+   "founder_text": "Outpaces predators through pure speed and unpredictable zigzag fleeing patterns [!flee]. Relies entirely on outrunning threats rather than hiding or fighting, burning maximum energy to escape [!flee]. It acts on this when a predator is near [!on(danger)].",
+   "text": "Spots predators while they are still far off and outpaces them through pure speed and unpredictable zigzag fleeing patterns [!flee]. Relies entirely on putting distance between itself and a threat long before it can close in, burning maximum energy to escape [!flee]. It acts on this when a predator is still far off [!on(danger)]."
+  },
+  "rally": {
+   "key": "R5",
+   "id": "f06ae157a3e0",
+   "founder_id": "088f60a2c860",
+   "founder_text": "Response to predators depends entirely on current mood. Sometimes charges recklessly with terrifying aggression, sometimes panics and freezes, sometimes ignores the threat completely [!rally] [!freeze]. It acts on this when a predator is near [!on(danger)].",
+   "text": "Response to a predator within reach depends entirely on current mood. Sometimes charges recklessly at close quarters with terrifying aggression, sometimes panics and freezes, sometimes ignores the threat completely [!rally] [!freeze]. It acts on this when a predator is close enough to strike [!on(danger)]."
+  }
+ }
+}
