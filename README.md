@@ -191,7 +191,7 @@ the row names.
 
 | Result | Script and job | Output |
 |---|---|---|
-| Table 3, the alleles as logged: a conserve mutant whose `[!rally]` scores 0.74 in the founder and 0.5975 in the mutant, an interpret mutant that lost `[!on(danger)]`, and the worded pair that switched | `allele_examples.py`, job 2281 | `results-rerun/examples/allele_examples.json` (`A_conserve`, `B_interpret`, and `C_worded_pair`). Each case is the first in the logs to meet a rule fixed before the logs were read, given in the script's docstring. |
+| Table 3, the alleles as logged: a conserve mutant whose `[!rally]` scores 0.7446 in the founder and 0.5975 in the mutant, an interpret mutant that lost `[!on(danger)]`, and the worded pair that switched | `allele_examples.py`, job 2281 | `results-rerun/examples/allele_examples.json` (`A_conserve`, `B_interpret`, and `C_worded_pair`). Each case is the first of its kind, in the order of the logs or of the crosses, by the rule in the script's docstring. |
 
 ### Section 4.3, Loci and founders
 
@@ -273,7 +273,7 @@ earlier runs. Both scripts are kept as job 2079 ran them.
 | Table 12, every cell | `h5_analysis.py` | `results-rerun/h5/h5_summary.json` (`conserve` and `interpret`, fields `*_action_changed`, `*_condition_changed`, `*_left_no_action`, `*_misregulated_action`, and `*_misregulated_condition`) |
 | Mutations per genome in a run, 211 to 314 in the real genome and 183 to 311 in the shadow | `h5_analysis.py` | per run in `results-rerun/h5/h5_runs.csv` |
 | 62% [61, 63] of action-marker placements misregulated under conserve, interval across seeds | `cluster_intervals.py`, job 2232 | `cluster_intervals.json` (second item, `by_seed`) |
-| The founders' 28% and 2%, and 30% and 3% for the 77 alleles the founders draw | `founder_misregulation.py`, job 2245, and `founder_drawn.py`, job 2271 | `results-rerun/founders/founder_misregulation.json` (`summary`, `action` and `condition`, field `share_misregulated`, 17 of 60 and 1 of 43) for all 86 alleles, and `results-rerun/founders/founder_drawn.json` (`misregulation`, `action` and `condition`, field `share_misregulated`, 16 of 54 and 1 of 39) for the 77 |
+| 30% and 3% misregulated for the 77 alleles the founders draw, in Table 12's caption | `founder_misregulation.py`, job 2245, and `founder_drawn.py`, job 2271 | `results-rerun/founders/founder_drawn.json` (`misregulation`, `action` and `condition`, field `share_misregulated`, 16 of 54 and 1 of 39), from the placements of all 86 alleles in `results-rerun/founders/founder_misregulation.json` |
 | `on(danger)` falls by 9.5 points [8.4, 10.5] in the shadow under interpret | `cluster_intervals.py`, job 2232 | `cluster_intervals.json` (third item, `by_seed`) |
 | `on(breeding)`, `on(hunger)`, and `on(weather)` fall by 5.5, 4.2, and 2.7 points, and `freeze` rises by 6.4 | `h5_analysis.py` | `h5_summary.json` (`interpret`, `shadow_marker_change`) |
 | Share of mutations that remove each condition (86, 88, 74, and 51%), by the form of the condition (77 against 75%), and `freeze` gained in 15% against 6% for `flee` | `mutation_direction.py` | `results-rerun/mutation_direction/mutation_direction_summary.json` (`shadow`, fields `d1_rate`, `d2_rate`, `d2_founder_minus_other`, `d3_rate`, and `d3_freeze_minus`) |
